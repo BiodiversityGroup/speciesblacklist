@@ -1,24 +1,24 @@
 {
-"built": "2026-11-27",
+"built": "2026-11-28",
 "counts": {
-"stories": 215,
-"raw_items": 578,
+"stories": 216,
+"raw_items": 580,
 "with_species": 129,
 "distinct_species": 259,
 "distinct_species_firm": 51,
 "multi_species_cards": 54,
-"with_image": 201,
-"syndicated": 86,
-"on_tbg_list": 34,
+"with_image": 202,
+"syndicated": 87,
+"on_tbg_list": 35,
 "on_list_breakdown": {
-"on our lost-species list": 26,
+"on our lost-species list": 27,
 "on the Black List": 8
 },
 "undated": 0,
 "newest": "Mon, 09 Nov 2026",
-"tracked_names": 8042,
-"image_local": 195,
-"archived": 140,
+"tracked_names": 8069,
+"image_local": 197,
+"archived": 142,
 "expected_finds": 1,
 "expected_species": [
 "Nilopegamys plumbeus"
@@ -1874,7 +1874,7 @@
 "ts": 1772784000,
 "first_seen": "2026-11-23",
 "link": "https://www.iflscience.com/two-tiny-marsupials-thought-extinct-for-6000-years-discovered-alive-and-well-in-new-guinea-82771",
-"image": "http://web.archive.org/web/20260722053621im_/https://assets.iflscience.com/assets/articleNo/82771/aImg/89418/marsupials-meta.png",
+"image": "/rd-img/bc6617e44458cc21.jpg",
 "wayback": "http://web.archive.org/web/20260722053621/https://www.iflscience.com/two-tiny-marsupials-thought-extinct-for-6000-years-discovered-alive-and-well-in-new-guinea-82771",
 "desc": "Note to self: don\u2019t ever play hide and seek with these guys.",
 "citation": "",
@@ -1988,8 +1988,8 @@
 "Ranoidea piperata"
 ],
 "species_firm": [],
-"on_list": "",
-"detail": "",
+"on_list": "Lost Species",
+"detail": "Amphibian, lost, last seen 2007",
 "publisher": "Smithsonian Magazine",
 "date": "Tue, 10 Feb 2026",
 "ts": 1770710400,
@@ -2666,8 +2666,8 @@
 "title": "Rediscovery of Lost Fish Species Offers New Hope for Conservation Efforts",
 "species": [
 "Aphyolebias claudiae",
-"Moema claudiae",
-"Bombyx mori"
+"Bombyx mori",
+"Moema claudiae"
 ],
 "species_firm": [
 "Aphyolebias claudiae"
@@ -2677,16 +2677,20 @@
 "publisher": "BIOENGINEER.ORG",
 "date": "Sat, 15 Nov 2025",
 "ts": 1763193600,
-"first_seen": "2026-08-10",
+"first_seen": "2026-08-16",
 "link": "https://bioengineer.org/rediscovery-of-lost-fish-species-offers-new-hope-for-conservation-efforts/",
-"image": "/rd-img/b73e2fd705e4740e.jpg",
-"wayback": "http://web.archive.org/web/20260111170137/https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html",
-"desc": "Researchers have announced the rediscovery of Moema claudiae, a species of seasonal killifish in Bolivia that was previously thought to be possibly extinct. This rediscovery provides new hope for the conservation of this unique fish and the diverse wetland hab",
+"image": "/rd-img/bf92591b41aa53d3.jpg",
+"wayback": "http://web.archive.org/web/20231104172858/https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435",
+"desc": "In a remarkable development for biodiversity conservation, researchers have triumphantly announced the rediscovery of Moema claudiae, a seasonal killifish species endemic to Bolivia that had for",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 6,
 "also": [
+{
+"publisher": "kidsnews.com.au",
+"link": "https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435"
+},
 {
 "publisher": "Phys.org",
 "link": "https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html"
@@ -2698,10 +2702,6 @@
 {
 "publisher": "GK Today",
 "link": "https://www.gktoday.in/rediscovery-of-moema-claudiae-in-bolivia-after-two-decades/"
-},
-{
-"publisher": "The Times of India",
-"link": "https://timesofindia.indiatimes.com/etimes/trending/rediscovery-of-moema-claudiae-a-second-chance-for-a-lost-fish-species-and-its-fragile-bolivian-habitat/articleshow/125361048.cms"
 }
 ],
 "top100": 0
@@ -2822,13 +2822,18 @@
 "first_seen": "2026-10-15",
 "link": "https://www.thecooldown.com/outdoors/rediscovery-omiltemi-cottontail-rabbit-elusive-species/",
 "image": "/rd-img/c204b2daf0a413c5.jpg",
-"wayback": "",
+"wayback": "http://web.archive.org/web/20260607052923/https://www.earthtouchnews.com/discoveries/discoveries/mexicos-lost-rabbit-resurfaces-after-more-than-a-century/",
 "desc": "After 120 years, scientists in Mexico have rediscovered the Omiltemi cottontail rabbit, an elusive species thought to be extinct.",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
+"outlets": 2,
+"also": [
+{
+"publisher": "Earth Touch News Network",
+"link": "https://www.earthtouchnews.com/discoveries/discoveries/mexicos-lost-rabbit-resurfaces-after-more-than-a-century"
+}
+],
 "top100": 0
 },
 {
@@ -3867,6 +3872,27 @@
 "image": "/rd-img/29732d77ec41fab7.jpg",
 "wayback": "",
 "desc": "The pygmy bluetongue lizard, once thought to be extinct, is the focus of a unique conservation effort in the Mid North of South Australia.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "Remembering the Re-Discovery of North America\u2019s Ferret",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Defenders of Wildlife",
+"date": "Thu, 26 Sep 2024",
+"ts": 1727334000,
+"first_seen": "2026-11-28",
+"link": "https://defenders.org/blog/2024/09/remembering-re-discovery-of-north-americas-ferret",
+"image": "/rd-img/8cbb7dc90def2e33.jpg",
+"wayback": "http://web.archive.org/web/20260711205641/https://defenders.org/blog/2024/09/remembering-re-discovery-of-north-americas-ferret",
+"desc": "North America\u2019s only native ferret was rediscovered over 40 years ago. Burrow into seven fun facts about black-footed ferrets and their all-important food, prairie dogs.",
 "citation": "",
 "kind": "",
 "note": "",
@@ -5966,7 +5992,7 @@
 "Dibamus somsaki": "Somsak\u2019s Dibamid Lizard",
 "Dracaena draco": "Canary Island Dragon Tree",
 "Ducula mindorensis": "Mindoro Imperial-pigeon",
-"Ecnomiohyla rabborum": "Rabb\u2019s Fringe-limbed Treefrog",
+"Ecnomiohyla rabborum": "Rabb's Fringe-limbed Treefrog",
 "Emmochliophis fugleri": "Pinchinda snake",
 "Epipedobates darwinwallacei": "Darwin Wallace Poison-Frog",
 "Eremitalpa granti": "Grant's Golden Mole",
