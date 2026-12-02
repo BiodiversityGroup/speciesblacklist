@@ -1,30 +1,53 @@
 {
-"built": "2026-12-01",
+"built": "2026-12-02",
 "counts": {
-"stories": 216,
-"raw_items": 581,
-"with_species": 129,
-"distinct_species": 259,
+"stories": 218,
+"raw_items": 584,
+"with_species": 130,
+"distinct_species": 260,
 "distinct_species_firm": 51,
 "multi_species_cards": 54,
-"with_image": 202,
-"syndicated": 87,
+"with_image": 204,
+"syndicated": 88,
 "on_tbg_list": 35,
 "on_list_breakdown": {
 "on our lost-species list": 27,
 "on the Black List": 8
 },
 "undated": 0,
-"newest": "Mon, 09 Nov 2026",
+"newest": "Wed, 02 Dec 2026",
 "tracked_names": 8069,
-"image_local": 197,
-"archived": 142,
+"image_local": 199,
+"archived": 143,
 "expected_finds": 1,
 "expected_species": [
 "Nilopegamys plumbeus"
 ]
 },
 "cards": [
+{
+"title": "Jamaica celebrates milestone in effort to bring its native iguana back from extinction",
+"species": [
+"Cyclura collei"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Conservation news",
+"date": "Wed, 02 Dec 2026",
+"ts": 1796177700,
+"first_seen": "2026-12-02",
+"link": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
+"image": "/rd-img/c0d043de790c15fc.jpg",
+"wayback": "",
+"desc": "Once thought to be extinct, more than 1,000 Jamaican rock iguanas have been reintroduced to their native island habitat under a conservation program that has spanned more than a decade. On Nov. 14, conservationists released 33 Jamaican rock iguanas into Jamaic",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
 {
 "title": "Scientists Thought This Amphibious Mouse Was Extinct. After Almost a Century, It's Reappeared.",
 "species": [
@@ -366,16 +389,20 @@
 "publisher": "New Scientist",
 "date": "Wed, 07 Oct 2026",
 "ts": 1791385273,
-"first_seen": "2026-08-31",
+"first_seen": "2026-10-08",
 "link": "https://www.newscientist.com/article/2590861-why-rediscovering-extinct-species-can-actually-be-a-bad-thing/",
-"image": "/rd-img/0135710740ad6cf4.jpg",
-"wayback": "http://web.archive.org/web/20250908131753/https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032",
-"desc": "A number of breathtaking creatures have recently been rediscovered in the British Isles",
+"image": "/rd-img/25e43637f5b271a5.jpg",
+"wayback": "http://web.archive.org/web/20251018175425/https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/",
+"desc": "Finding that long-lost plants and animals are still alive often isn\u2019t an unmitigated cause for celebration, says evolutionary biologist Aelys Humphreys. To get to grips with the true scale of species loss, we need to completely change how we think about extinc",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 4,
 "also": [
+{
+"publisher": "SciTechDaily",
+"link": "https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/"
+},
 {
 "publisher": "SussexWorld",
 "link": "https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032"
@@ -383,10 +410,6 @@
 {
 "publisher": "news.uct.ac.za",
 "link": "https://www.news.uct.ac.za/article/-2019-11-15-extinct-plant-rediscovered-after-200-years"
-},
-{
-"publisher": "SciTechDaily",
-"link": "https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/"
 }
 ],
 "top100": 0
@@ -893,8 +916,13 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
+"outlets": 2,
+"also": [
+{
+"publisher": "Mongabay",
+"link": "https://news.mongabay.com/short-article/rare-palm-tree-rediscovered-in-madagascar-after-nearly-100-years/"
+}
+],
 "top100": 0
 },
 {
@@ -1554,16 +1582,20 @@
 "publisher": "SciTechDaily",
 "date": "Sat, 25 Apr 2026",
 "ts": 1777100400,
-"first_seen": "2026-11-19",
+"first_seen": "2026-08-10",
 "link": "https://scitechdaily.com/scientists-stunned-after-finding-plant-thought-extinct-for-60-years/",
-"image": "/rd-img/0f6dc7eabd03d1df.jpg",
-"wayback": "http://web.archive.org/web/20260928093206/https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html",
-"desc": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+"image": "/rd-img/378fe96dccb976db.jpg",
+"wayback": "http://web.archive.org/web/20260209175711/https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years",
+"desc": "\u2018Extinct\u2019 Queensland plant rediscovered after 58 years A plant species presumed extinct in the wild has been rediscovered in northern Queensland\u2014thanks to a sharp-eyed observer, a smartpho",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 10,
 "also": [
+{
+"publisher": "scimex.org",
+"link": "https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years"
+},
 {
 "publisher": "The Independent",
 "link": "https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html"
@@ -1575,10 +1607,6 @@
 {
 "publisher": "InDaily South Australia",
 "link": "https://www.indailysa.com.au/news/just-in/2026/01/19/photo-leads-to-rediscovery-of-extinct-aussie-plant"
-},
-{
-"publisher": "Yahoo News Australia",
-"link": "https://au.news.yahoo.com/photo-leads-to-rediscovery-of-aussie-plant-species-almost-60-years-after-extinction-130150844.html"
 }
 ],
 "top100": 0
@@ -5369,6 +5397,27 @@
 "top100": 0
 },
 {
+"title": "Raised from the dead: Species assumed extinct rediscovered on Norfolk Island",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "The Australian Museum",
+"date": "Tue, 07 Apr 2020",
+"ts": 1586242800,
+"first_seen": "2026-12-02",
+"link": "https://australian.museum/blog/amri-news/species-assumed-extinct-rediscovered-on-norfolk-island/",
+"image": "/rd-img/f41e85ba3655e484.jpg",
+"wayback": "http://web.archive.org/web/20260815144524/https://australian.museum/blog/amri-news/species-assumed-extinct-rediscovered-on-norfolk-island/",
+"desc": "Introduced rats and chickens on Norfolk Island love to eat native animals as snacks, and were thought to have wiped out the endemic Campbell\u2019s Keeled Glass Snail \u2026 until we recently found a few individuals alive.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
 "title": "\u2018Never Say Die\u2019: Genetic Sleuths Rediscover Extinct Species (Published 2020)",
 "species": [],
 "species_firm": [],
@@ -5982,6 +6031,7 @@
 "Correlophus ciliatus": "Crested Gecko",
 "Cryptochloris wintoni": "De Winton's Golden Mole",
 "Cryptochloris zyli": "Van Zyl's Golden Mole",
+"Cyclura collei": "Jamaican Rock Iguana",
 "Cynopoecilus melanotaenia": "Killifish",
 "Cyornis camarinensis": "Rufous-breasted Blue Flycatcher",
 "Cyornis herioti": "Blue-breasted Blue Flycatcher",
