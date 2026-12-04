@@ -1,12 +1,12 @@
 {
-"built": "2026-12-02",
+"built": "2026-12-04",
 "counts": {
 "stories": 218,
-"raw_items": 584,
-"with_species": 130,
-"distinct_species": 260,
-"distinct_species_firm": 51,
-"multi_species_cards": 54,
+"raw_items": 586,
+"with_species": 131,
+"distinct_species": 265,
+"distinct_species_firm": 52,
+"multi_species_cards": 55,
 "with_image": 204,
 "syndicated": 88,
 "on_tbg_list": 35,
@@ -389,20 +389,16 @@
 "publisher": "New Scientist",
 "date": "Wed, 07 Oct 2026",
 "ts": 1791385273,
-"first_seen": "2026-10-08",
+"first_seen": "2026-08-31",
 "link": "https://www.newscientist.com/article/2590861-why-rediscovering-extinct-species-can-actually-be-a-bad-thing/",
-"image": "/rd-img/25e43637f5b271a5.jpg",
-"wayback": "http://web.archive.org/web/20251018175425/https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/",
-"desc": "Finding that long-lost plants and animals are still alive often isn\u2019t an unmitigated cause for celebration, says evolutionary biologist Aelys Humphreys. To get to grips with the true scale of species loss, we need to completely change how we think about extinc",
+"image": "/rd-img/0135710740ad6cf4.jpg",
+"wayback": "http://web.archive.org/web/20250908131753/https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032",
+"desc": "A number of breathtaking creatures have recently been rediscovered in the British Isles",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 4,
 "also": [
-{
-"publisher": "SciTechDaily",
-"link": "https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/"
-},
 {
 "publisher": "SussexWorld",
 "link": "https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032"
@@ -410,6 +406,10 @@
 {
 "publisher": "news.uct.ac.za",
 "link": "https://www.news.uct.ac.za/article/-2019-11-15-extinct-plant-rediscovered-after-200-years"
+},
+{
+"publisher": "SciTechDaily",
+"link": "https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/"
 }
 ],
 "top100": 0
@@ -477,6 +477,31 @@
 "top100": 0
 },
 {
+"title": "Rediscovery and redescription of Placosoma cipoense Cunha, 1966 (Squamata: Gymnophthalmidae)",
+"species": [
+"Placosoma cipoense"
+],
+"species_firm": [
+"Placosoma cipoense"
+],
+"on_list": "",
+"detail": "",
+"publisher": "Zootaxa",
+"date": "Thu, 01 Oct 2026",
+"ts": 1790766000,
+"first_seen": "2026-10-01",
+"link": "https://www.mapress.com/zt/article/view/zootaxa.5886.1.3",
+"image": "/rd-img/709bdb94557f4b89.jpg",
+"wayback": "",
+"desc": "The lizard genus Placosoma currently comprises five species: Placosoma champsonotus , P. cipoense , P. cordylinum , P. glabellum , and P. limaverdorum . Placosoma cipoense was originally described from Serra do Cip\u00f3, in the southern portion of the Espinha\u00e7o Ra",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
 "title": "Gorgeous Lost Bird Species The Ghana Cuckooshrike Rediscovered In Forests Of The Cote d'Ivoire",
 "species": [],
 "species_firm": [],
@@ -520,8 +545,12 @@
 },
 {
 "title": "Integrative taxonomy of Parastrachia nagaensis Distant (Hemiptera: Heteroptera: Parastrachiidae) from Nagaland, India",
-"species": [],
-"species_firm": [],
+"species": [
+"Idionyx nadganiensis"
+],
+"species_firm": [
+"Idionyx nadganiensis"
+],
 "on_list": "",
 "detail": "",
 "publisher": "Zootaxa",
@@ -535,8 +564,13 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
+"outlets": 2,
+"also": [
+{
+"publisher": "Zootaxa",
+"link": "https://www.mapress.com/zt/article/view/zootaxa.5911.4.3"
+}
+],
 "top100": 0
 },
 {
@@ -601,31 +635,6 @@
 "image": "/rd-img/91f7946a19a4e139.jpg",
 "wayback": "",
 "desc": "Alfred\u2019s blind skink, Dibamus alfredi Taylor, 1962, and Somsak\u2019s blind skink, Dibamus somsaki Honda, Nabhitabhata, Ota & Hikida, 1997, are two poorly known and rarely recorded members of the family Dibamidae endemic to Thailand. Since their original descriptio",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "Rediscovery and taxonomic reassessment of Rana montivaga Smith, 1921 (Anura: Ranidae) with transfer to the genus Odorrana Fei, Ye & Huang, 1990, based on morphology and molecular data",
-"species": [
-"Hylarana montivaga"
-],
-"species_firm": [
-"Hylarana montivaga"
-],
-"on_list": "",
-"detail": "",
-"publisher": "Zootaxa",
-"date": "Mon, 07 Sep 2026",
-"ts": 1788696000,
-"first_seen": "2026-09-07",
-"link": "https://www.mapress.com/zt/article/view/zootaxa.5875.4.4",
-"image": "/rd-img/b5219f166159e0c3.jpg",
-"wayback": "",
-"desc": "Rana montivaga Smith, 1921, is a poorly known ranid frog originally described from the Langbian Plateau in southern Vietnam, whose taxonomic status and generic placement have long remained unresolved due to the absence of molecular data and limited examination",
 "citation": "",
 "kind": "",
 "note": "",
@@ -713,10 +722,14 @@
 {
 "title": "Rediscovery of Ypthima albipuncta Lee, 1985 (Lepidoptera, Nymphalidae, Satyrinae), with revision of its taxonomic status",
 "species": [
-"Placosoma cipoense"
+"Hylarana montivaga",
+"Spheterista pleonectes",
+"Pararrhaptica capucina",
+"Pararrhaptica longiplicatus",
+"Pararrhaptica punctiferanus"
 ],
 "species_firm": [
-"Placosoma cipoense"
+"Hylarana montivaga"
 ],
 "on_list": "",
 "detail": "",
@@ -731,11 +744,15 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
+"outlets": 3,
 "also": [
 {
 "publisher": "Zootaxa",
-"link": "https://www.mapress.com/zt/article/view/zootaxa.5886.1.3"
+"link": "https://www.mapress.com/zt/article/view/zootaxa.5875.4.4"
+},
+{
+"publisher": "Zootaxa",
+"link": "https://www.mapress.com/zt/article/view/zootaxa.5911.3.1"
 }
 ],
 "top100": 0
@@ -916,13 +933,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Mongabay",
-"link": "https://news.mongabay.com/short-article/rare-palm-tree-rediscovered-in-madagascar-after-nearly-100-years/"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -2694,8 +2706,8 @@
 "title": "Rediscovery of Lost Fish Species Offers New Hope for Conservation Efforts",
 "species": [
 "Aphyolebias claudiae",
-"Moema claudiae",
-"Bombyx mori"
+"Bombyx mori",
+"Moema claudiae"
 ],
 "species_firm": [
 "Aphyolebias claudiae"
@@ -2705,16 +2717,20 @@
 "publisher": "BIOENGINEER.ORG",
 "date": "Sat, 15 Nov 2025",
 "ts": 1763193600,
-"first_seen": "2026-08-10",
+"first_seen": "2026-08-16",
 "link": "https://bioengineer.org/rediscovery-of-lost-fish-species-offers-new-hope-for-conservation-efforts/",
-"image": "/rd-img/b73e2fd705e4740e.jpg",
-"wayback": "http://web.archive.org/web/20260111170137/https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html",
-"desc": "Researchers have announced the rediscovery of Moema claudiae, a species of seasonal killifish in Bolivia that was previously thought to be possibly extinct. This rediscovery provides new hope for the conservation of this unique fish and the diverse wetland hab",
+"image": "/rd-img/bf92591b41aa53d3.jpg",
+"wayback": "http://web.archive.org/web/20231104172858/https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435",
+"desc": "In a remarkable development for biodiversity conservation, researchers have triumphantly announced the rediscovery of Moema claudiae, a seasonal killifish species endemic to Bolivia that had for",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 6,
 "also": [
+{
+"publisher": "kidsnews.com.au",
+"link": "https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435"
+},
 {
 "publisher": "Phys.org",
 "link": "https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html"
@@ -2726,10 +2742,6 @@
 {
 "publisher": "GK Today",
 "link": "https://www.gktoday.in/rediscovery-of-moema-claudiae-in-bolivia-after-two-decades/"
-},
-{
-"publisher": "The Times of India",
-"link": "https://timesofindia.indiatimes.com/etimes/trending/rediscovery-of-moema-claudiae-a-second-chance-for-a-lost-fish-species-and-its-fragile-bolivian-habitat/articleshow/125361048.cms"
 }
 ],
 "top100": 0
