@@ -1,13 +1,13 @@
 {
-"built": "2026-12-04",
+"built": "2026-12-06",
 "counts": {
-"stories": 218,
-"raw_items": 586,
+"stories": 219,
+"raw_items": 587,
 "with_species": 131,
 "distinct_species": 265,
 "distinct_species_firm": 52,
 "multi_species_cards": 55,
-"with_image": 204,
+"with_image": 205,
 "syndicated": 88,
 "on_tbg_list": 35,
 "on_list_breakdown": {
@@ -17,7 +17,7 @@
 "undated": 0,
 "newest": "Wed, 02 Dec 2026",
 "tracked_names": 8069,
-"image_local": 199,
+"image_local": 200,
 "archived": 143,
 "expected_finds": 1,
 "expected_species": [
@@ -1594,20 +1594,16 @@
 "publisher": "SciTechDaily",
 "date": "Sat, 25 Apr 2026",
 "ts": 1777100400,
-"first_seen": "2026-08-10",
+"first_seen": "2026-11-19",
 "link": "https://scitechdaily.com/scientists-stunned-after-finding-plant-thought-extinct-for-60-years/",
-"image": "/rd-img/378fe96dccb976db.jpg",
-"wayback": "http://web.archive.org/web/20260209175711/https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years",
-"desc": "\u2018Extinct\u2019 Queensland plant rediscovered after 58 years A plant species presumed extinct in the wild has been rediscovered in northern Queensland\u2014thanks to a sharp-eyed observer, a smartpho",
+"image": "/rd-img/0f6dc7eabd03d1df.jpg",
+"wayback": "http://web.archive.org/web/20260928093206/https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html",
+"desc": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 10,
 "also": [
-{
-"publisher": "scimex.org",
-"link": "https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years"
-},
 {
 "publisher": "The Independent",
 "link": "https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html"
@@ -1619,6 +1615,10 @@
 {
 "publisher": "InDaily South Australia",
 "link": "https://www.indailysa.com.au/news/just-in/2026/01/19/photo-leads-to-rediscovery-of-extinct-aussie-plant"
+},
+{
+"publisher": "Yahoo News Australia",
+"link": "https://au.news.yahoo.com/photo-leads-to-rediscovery-of-aussie-plant-species-almost-60-years-after-extinction-130150844.html"
 }
 ],
 "top100": 0
@@ -1771,6 +1771,27 @@
 "image": "/rd-img/6ba5090634c695d2.jpg",
 "wayback": "http://web.archive.org/web/20260812132525/https://india.mongabay.com/2026/04/rare-assassin-bug-rediscovered-after-a-century/",
 "desc": "A rare assassin bug, Myiophanes kempi, has been rediscovered in the limestone caves of the Andaman Islands, nearly a century after its first record in the Siju cave, Meghalaya.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "Javan tiger rediscovered: Conservation responds",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Wild beim Wild",
+"date": "Fri, 10 Apr 2026",
+"ts": 1775864732,
+"first_seen": "2026-12-06",
+"link": "https://wildbeimwild.com/en/rediscovery-of-java-tiger-triggers-conservation-measures/",
+"image": "/rd-img/e89d17c048ed9315.jpg",
+"wayback": "",
+"desc": "A DNA study links an analyzed hair to the Javan tiger, considered extinct. Indonesia initiates protective measures.",
 "citation": "",
 "kind": "",
 "note": "",
@@ -2706,8 +2727,8 @@
 "title": "Rediscovery of Lost Fish Species Offers New Hope for Conservation Efforts",
 "species": [
 "Aphyolebias claudiae",
-"Bombyx mori",
-"Moema claudiae"
+"Moema claudiae",
+"Bombyx mori"
 ],
 "species_firm": [
 "Aphyolebias claudiae"
@@ -2717,20 +2738,16 @@
 "publisher": "BIOENGINEER.ORG",
 "date": "Sat, 15 Nov 2025",
 "ts": 1763193600,
-"first_seen": "2026-08-16",
+"first_seen": "2026-08-10",
 "link": "https://bioengineer.org/rediscovery-of-lost-fish-species-offers-new-hope-for-conservation-efforts/",
-"image": "/rd-img/bf92591b41aa53d3.jpg",
-"wayback": "http://web.archive.org/web/20231104172858/https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435",
-"desc": "In a remarkable development for biodiversity conservation, researchers have triumphantly announced the rediscovery of Moema claudiae, a seasonal killifish species endemic to Bolivia that had for",
+"image": "/rd-img/b73e2fd705e4740e.jpg",
+"wayback": "http://web.archive.org/web/20260111170137/https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html",
+"desc": "Researchers have announced the rediscovery of Moema claudiae, a species of seasonal killifish in Bolivia that was previously thought to be possibly extinct. This rediscovery provides new hope for the conservation of this unique fish and the diverse wetland hab",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 6,
 "also": [
-{
-"publisher": "kidsnews.com.au",
-"link": "https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435"
-},
 {
 "publisher": "Phys.org",
 "link": "https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html"
@@ -2742,6 +2759,10 @@
 {
 "publisher": "GK Today",
 "link": "https://www.gktoday.in/rediscovery-of-moema-claudiae-in-bolivia-after-two-decades/"
+},
+{
+"publisher": "The Times of India",
+"link": "https://timesofindia.indiatimes.com/etimes/trending/rediscovery-of-moema-claudiae-a-second-chance-for-a-lost-fish-species-and-its-fragile-bolivian-habitat/articleshow/125361048.cms"
 }
 ],
 "top100": 0

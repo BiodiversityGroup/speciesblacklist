@@ -198,7 +198,7 @@
   },
   "feed_recent_share": {
    "t": "64%",
-   "v": 63.76146788990825,
+   "v": 63.926940639269404,
    "src": "rediscoveries.json: share of cards dated in the two most recent years"
   },
   "feed_recent_y1": {
@@ -943,7 +943,7 @@
   },
   "red_list_cents_per_100usd": {
    "t": "3",
-   "v": 3.243816015374542,
+   "v": 3.2315632403049475,
    "src": "Red List budget $5M a year (literature, the tile beside it) / C&C figures.json us_revenue_2022_usd_b, per $100, in cents"
   },
   "redlist_accessed_nb": {
@@ -1133,17 +1133,17 @@
   },
   "us_conservation_revenue_2022_busd": {
    "t": "15",
-   "v": 15.413944491,
+   "v": 15.472387907,
    "src": "C&C figures.json us_revenue_2022_usd_b (CnC_root_long.csv, 2022 Revenue rows with an EIN, summed)"
   },
   "us_gifts_2022_busd": {
    "t": "8.8",
-   "v": 8.804986477204814,
+   "v": 8.838925601947155,
    "src": "C&C figures.json us_gifts_2022_usd_b2 (2022 revenue x each organization's Form 990 private-contributions share)"
   },
   "us_giving_share_2022_pct": {
    "t": "1.8%",
-   "v": 1.76336,
+   "v": 1.770157,
    "src": "C&C figures.json us_giving_share_2022_pct (us_gifts_2022 / all US giving in 2022, Giving USA 2023 edition)"
   },
   "validation_fisher_p": {
