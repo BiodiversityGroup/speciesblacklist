@@ -1,21 +1,21 @@
 {
-"built": "2026-12-06",
+"built": "2026-12-07",
 "counts": {
 "stories": 219,
-"raw_items": 587,
+"raw_items": 588,
 "with_species": 131,
-"distinct_species": 265,
+"distinct_species": 266,
 "distinct_species_firm": 52,
-"multi_species_cards": 55,
+"multi_species_cards": 56,
 "with_image": 205,
-"syndicated": 88,
+"syndicated": 89,
 "on_tbg_list": 35,
 "on_list_breakdown": {
 "on our lost-species list": 27,
 "on the Black List": 8
 },
 "undated": 0,
-"newest": "Wed, 02 Dec 2026",
+"newest": "Mon, 07 Dec 2026",
 "tracked_names": 8069,
 "image_local": 200,
 "archived": 143,
@@ -25,6 +25,38 @@
 ]
 },
 "cards": [
+{
+"title": "Keralam researchers rediscover two dragonfly species in Western Ghats",
+"species": [
+"Idionyx nadganiensis",
+"Idionyx periyashola",
+"Lepidagathis clavata"
+],
+"species_firm": [
+"Lepidagathis clavata"
+],
+"on_list": "",
+"detail": "",
+"publisher": "The New Indian Express",
+"date": "Mon, 07 Dec 2026",
+"ts": 1796607070,
+"first_seen": "2026-12-07",
+"link": "https://www.newindianexpress.com/states/kerala/2026/Dec/07/keralam-researchers-rediscover-two-dragonfly-species-in-western-ghats",
+"image": "/rd-img/51ad20ec432e2c6a.jpg",
+"wayback": "http://web.archive.org/web/20261207014457/https://www.newindianexpress.com/states/kerala/2026/Dec/07/keralam-researchers-rediscover-two-dragonfly-species-in-western-ghats",
+"desc": "KOCHI: A team of researchers from Keralam has made a significant rediscovery of two species of dragonflies endemic to the Western Ghats nearly a century after t",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 2,
+"also": [
+{
+"publisher": "The Times of India",
+"link": "https://timesofindia.indiatimes.com/city/goa/endangered-herb-lepidagathis-clavata-rediscovered-after-166-years-in-western-ghats/articleshow/126470153.cms"
+}
+],
+"top100": 0
+},
 {
 "title": "Jamaica celebrates milestone in effort to bring its native iguana back from extinction",
 "species": [
@@ -2280,31 +2312,6 @@
 "image": "/rd-img/e5b4a7322932a376.jpg",
 "wayback": "http://web.archive.org/web/20260315204525/https://www.thecooldown.com/outdoors/pernambuco-holly-brazil-peru/",
 "desc": "The Pernambuco holly was the ninth most wanted lost species \u2014 a list that comprises over 2,000 species across 160 countries.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "Endangered herb lepidagathis clavata rediscovered after 166 years in Western Ghats",
-"species": [
-"Lepidagathis clavata"
-],
-"species_firm": [
-"Lepidagathis clavata"
-],
-"on_list": "",
-"detail": "",
-"publisher": "The Times of India",
-"date": "Mon, 12 Jan 2026",
-"ts": 1768204800,
-"first_seen": "2026-08-10",
-"link": "https://timesofindia.indiatimes.com/city/goa/endangered-herb-lepidagathis-clavata-rediscovered-after-166-years-in-western-ghats/articleshow/126470153.cms",
-"image": "/rd-img/3a222708ae62e7ca.jpg",
-"wayback": "http://web.archive.org/web/20260222001318/https://timesofindia.indiatimes.com/city/goa/endangered-herb-lepidagathis-clavata-rediscovered-after-166-years-in-western-ghats/articleshow/126470153.cms",
-"desc": "A team of researchers has rediscovered the critically endangered herb Lepidagathis clavata in the Western Ghats after 166 years, revealing its unique flowering cycle and conservation needs.",
 "citation": "",
 "kind": "",
 "note": "",
