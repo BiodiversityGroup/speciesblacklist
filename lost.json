@@ -12904,21 +12904,21 @@
 ]
 ],
 "meta": {
-"n_species": 2032,
-"n_mapped": 2024,
+"n_species": 2033,
+"n_mapped": 2025,
 "n_unmapped": 8,
 "n_places": 160,
 "compiled": "January 2023",
 "nomenclature": "Long & Rodriguez 2022, Oryx 56(4)",
 "by_class": {
-"long-lost": 1008,
+"long-lost": 1009,
 "lost": 736,
 "unclassified": 138,
 "rediscovered": 150
 },
 "by_group": {
 "Snails & slugs": 108,
-"Reptile": 569,
+"Reptile": 570,
 "Fish": 335,
 "Insect": 198,
 "Bird": 54,
@@ -12934,7 +12934,7 @@
 "Plant - Aquatic plant": 10,
 "Plant - Ferns": 8,
 "Cartilaginous Fish (sharks, rays, skates, and chimaeras)": 2,
-"Wingless Anthropods": 2,
+"Wingless Arthropods": 2,
 "Plant - Cactus": 2,
 "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 8,
 "Millipede": 3,
@@ -12946,7 +12946,7 @@
 "by_redlist": {
 "CR(PE)": 675,
 "CR": 207,
-"DD": 473,
+"DD": 474,
 "EN": 108,
 "LC": 215,
 "not in IUCN index": 188,
@@ -12956,10 +12956,10 @@
 },
 "oldest_record": 1790,
 "median_last": 1966,
-"n_dated": 1813,
+"n_dated": 1814,
 "n_1800s": 245,
 "by_date_precision": {
-"year": 1720,
+"year": 1721,
 "none": 191,
 "decade": 93,
 "century": 24,
@@ -13177,22 +13177,22 @@
 "place": "Mexico",
 "lat": 23.659,
 "lon": -102.008,
-"n": 68,
+"n": 69,
 "grp": {
 "Amphibian": 24,
-"Reptile": 15,
+"Reptile": 16,
 "Insect": 7,
 "Mammal": 7,
 "Fish": 6
 },
 "cls": {
 "lost": 38,
-"long-lost": 27,
+"long-lost": 28,
 "unclassified": 3
 },
 "rl": {
 "CR(PE)": 34,
-"DD": 12,
+"DD": 13,
 "CR": 8,
 "NE": 7,
 "VU": 4,
@@ -13433,7 +13433,7 @@
 "Reptile": 26,
 "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 4,
 "Mammal": 2,
-"Wingless Anthropods": 2,
+"Wingless Arthropods": 2,
 "Insect": 1
 },
 "cls": {
@@ -17367,84 +17367,84 @@
 "range": "South Africa"
 },
 {
-"sp": "Lamprolepis leucosticta",
-"common": "White-spotted Tree Skink",
-"descriptor": "Indonesian reptile",
+"sp": "Leptosiaphos hylophilus",
+"common": "Laurenti's Five-toed Skink",
+"descriptor": "Reptile from The Democratic Republic of Congo",
 "group": "Reptile",
-"last": 1956,
-"range": "Indonesia"
+"last": 1955,
+"range": "The Democratic Republic of Congo"
 },
 {
-"sp": "Glanidium albescens",
+"sp": "Deuterodon stigmaturus",
 "common": "",
 "descriptor": "Brazilian fish",
 "group": "Fish",
-"last": 1918,
+"last": 1947,
 "range": "Brazil"
 },
 {
-"sp": "Asplenium leucostegioides",
-"common": "necklace island spleenwort",
-"descriptor": "Fern from United States (Hawaii)",
-"group": "Plant - Ferns",
-"last": 1879,
-"range": "United States (Hawaii)"
-},
-{
-"sp": "Diplommatina aurea",
+"sp": "Elaphoglossum gracilipes",
 "common": "",
-"descriptor": "Snail from Palau",
+"descriptor": "Ecuadorian fern",
+"group": "Plant - Ferns",
+"last": 1853,
+"range": "Ecuador"
+},
+{
+"sp": "Omphalotropis ingens",
+"common": "",
+"descriptor": "Snail from Fiji",
 "group": "Snails & slugs",
-"last": 1936,
-"range": "Palau"
+"last": 1855,
+"range": "Fiji"
 },
 {
-"sp": "Polystachya porphyrochila",
-"common": "The Purple Tongued Polystachya",
-"descriptor": "Tanzanian orchid",
+"sp": "Cynorkis sylvatica",
+"common": "",
+"descriptor": "Madagascan orchid",
 "group": "Orchids",
-"last": 1970,
-"range": "Tanzania"
+"last": 1951,
+"range": "Madagascar"
 },
 {
-"sp": "Psittirostra psittacea",
-"common": "Ou",
-"descriptor": "American bird",
+"sp": "Sylvietta chapini",
+"common": "Lendu Crombec",
+"descriptor": "Bird from The Democratic Republic of Congo",
 "group": "Bird",
-"last": 1989,
-"range": "United States"
+"last": 1942,
+"range": "The Democratic Republic of Congo"
 },
 {
-"sp": "Isoetes heldreichii",
-"common": "Pindus Quillwort",
-"descriptor": "Greek moss",
+"sp": "Leucoperichaetium eremophilum",
+"common": "",
+"descriptor": "Moss from Namibia",
 "group": "Plant - Mosses",
-"last": 1885,
-"range": "Greece"
+"last": 1978,
+"range": "Namibia"
 },
 {
-"sp": "Mustela tonkinensis",
-"common": "Tonkin Weasel",
-"descriptor": "Vietnamese mammal",
+"sp": "Mesocapromys nanus",
+"common": "Dwarf Hutia",
+"descriptor": "Cuban mammal",
 "group": "Mammal",
-"last": 1939,
-"range": "Vietnam"
+"last": 1937,
+"range": "Cuba"
 },
 {
-"sp": "Mecistocephalus sechellarum",
+"sp": "Mecistocephalus cyclops",
 "common": "",
 "descriptor": "Seychellois centipede",
 "group": "Centipede",
-"last": 1972,
+"last": 1892,
 "range": "Seychelles"
 },
 {
-"sp": "Lamprotula crassa",
+"sp": "Dreissena caspia",
 "common": "",
-"descriptor": "Vietnamese freshwater mussel",
+"descriptor": "Freshwater mussel from Middle East",
 "group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
-"last": 1995,
-"range": "Vietnam"
+"last": 1980,
+"range": "Azerbaijan, Iran, Kazakhstan, Russia, Turkmenistan, Uzbekistan"
 },
 {
 "sp": "Carcharhinus hemiodon",
@@ -17463,11 +17463,11 @@
 "range": "Seychelles"
 },
 {
-"sp": "Desmarestia tropica",
-"common": "Tropical Acidweed",
+"sp": "Galaxaura barbata",
+"common": "",
 "descriptor": "Ecuadorian water plant",
 "group": "Plant - Aquatic plant",
-"last": 1972,
+"last": 2012,
 "range": "Ecuador"
 },
 {
@@ -17479,12 +17479,12 @@
 "range": "Bermuda"
 },
 {
-"sp": "Montigyra kenti",
+"sp": "Plexaurella obesa",
 "common": "",
-"descriptor": "Australian coral",
+"descriptor": "Brazilian coral",
 "group": "Coral",
-"last": 2000,
-"range": "Australia"
+"last": 1985,
+"range": "Brazil"
 },
 {
 "sp": "Cereus estevesii",
@@ -17495,11 +17495,11 @@
 "range": "Brazil"
 },
 {
-"sp": "Ceratophysella sp. nov. 'HC'",
+"sp": "Delamarephorura tami",
 "common": "",
 "descriptor": "Vietnamese springtail",
-"group": "Wingless Anthropods",
-"last": 2006,
+"group": "Wingless Arthropods",
+"last": 2004,
 "range": "Vietnam"
 },
 {
@@ -17567,84 +17567,84 @@
 "range": "United States (Hawaii)"
 },
 {
-"sp": "Mabuya cochonae",
-"common": "Cochons Skink",
-"descriptor": "Reptile from Guadeloupe",
+"sp": "Emoia coggeri",
+"common": "Cogger\u2019s Skink",
+"descriptor": "Papuan reptile",
 "group": "Reptile",
 "last": 1963,
-"range": "Guadeloupe"
+"range": "Papua New Guinea"
 },
 {
-"sp": "Kimberleyeleotris notata",
-"common": "Drysdale Gudgeon",
-"descriptor": "Australian fish",
+"sp": "Hypostomus goyazensis",
+"common": "",
+"descriptor": "Brazilian fish",
 "group": "Fish",
-"last": 1975,
-"range": "Australia"
+"last": 1908,
+"range": "Brazil"
 },
 {
-"sp": "Elaphoglossum gracilipes",
+"sp": "Blotiella coriacea",
 "common": "",
-"descriptor": "Ecuadorian fern",
+"descriptor": "Tanzanian fern",
 "group": "Plant - Ferns",
-"last": 1853,
-"range": "Ecuador"
+"last": 1971,
+"range": "Tanzania"
 },
 {
-"sp": "Succinea rotumana",
+"sp": "Bythiospeum putei",
 "common": "",
-"descriptor": "Snail from Fiji",
+"descriptor": "Snail from Germany",
 "group": "Snails & slugs",
-"last": 1938,
-"range": "Fiji"
+"last": 1961,
+"range": "Germany"
 },
 {
-"sp": "Angraecum palmiforme",
+"sp": "Polystachya rugosilabia",
 "common": "",
-"descriptor": "Mauritian orchid",
+"descriptor": "Tanzanian orchid",
 "group": "Orchids",
-"last": 2005,
-"range": "Mauritius"
+"last": 1942,
+"range": "Tanzania"
 },
 {
-"sp": "Pterodroma caribbaea",
-"common": "Jamaican Petrel",
-"descriptor": "Bird from Islands",
+"sp": "Charmosyna diadema",
+"common": "New Caledonian Lorikeet",
+"descriptor": "Bird from New Caledonia",
 "group": "Bird",
-"last": 1879,
-"range": "Bahamas, Dominica, Guadeloupe, Jamaica"
+"last": 1913,
+"range": "New Caledonia"
 },
 {
-"sp": "Leucoperichaetium eremophilum",
-"common": "",
-"descriptor": "Moss from Namibia",
+"sp": "Isoetes heldreichii",
+"common": "Pindus Quillwort",
+"descriptor": "Greek moss",
 "group": "Plant - Mosses",
-"last": 1978,
-"range": "Namibia"
+"last": 1885,
+"range": "Greece"
 },
 {
-"sp": "Alcelaphus buselaphus tora",
-"common": "Hartebeest (subspecies)",
-"descriptor": "Mammal from Ethiopia, Eritrea, Sudan",
+"sp": "Melomys fulgens",
+"common": "Seram Long-tailed Melomys",
+"descriptor": "Indonesian mammal",
 "group": "Mammal",
-"last": 1999,
-"range": "Ethiopia, Eritrea, Sudan"
+"last": 1994,
+"range": "Indonesia"
 },
 {
-"sp": "Mecistocephalus cyclops",
+"sp": "Mecistocephalus sechellarum",
 "common": "",
 "descriptor": "Seychellois centipede",
 "group": "Centipede",
-"last": 1892,
+"last": 1972,
 "range": "Seychelles"
 },
 {
-"sp": "Dreissena caspia",
+"sp": "Lamprotula crassa",
 "common": "",
-"descriptor": "Freshwater mussel from Middle East",
+"descriptor": "Vietnamese freshwater mussel",
 "group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
-"last": 1980,
-"range": "Azerbaijan, Iran, Kazakhstan, Russia, Turkmenistan, Uzbekistan"
+"last": 1995,
+"range": "Vietnam"
 },
 {
 "sp": "Carcharhinus obsoletus",
@@ -17655,35 +17655,35 @@
 "range": "Malaysia, Thailand, Vietnam"
 },
 {
-"sp": "Spirobolellus simplex",
+"sp": "Diglossosternoides curiosus",
 "common": "",
 "descriptor": "Seychellois millipede",
 "group": "Millipede",
-"last": 1951,
+"last": 1984,
 "range": "Seychelles"
 },
 {
-"sp": "Spatoglossum schmittii",
-"common": "",
+"sp": "Desmarestia tropica",
+"common": "Tropical Acidweed",
 "descriptor": "Ecuadorian water plant",
 "group": "Plant - Aquatic plant",
-"last": 1978,
+"last": 1972,
 "range": "Ecuador"
 },
 {
-"sp": "Rhizopsammia wellingtoni",
-"common": "Wellington's Solitary Coral",
-"descriptor": "Ecuadorian coral",
+"sp": "Montigyra kenti",
+"common": "",
+"descriptor": "Australian coral",
 "group": "Coral",
 "last": 2000,
-"range": "Ecuador"
+"range": "Australia"
 },
 {
-"sp": "Delamarephorura tami",
+"sp": "Ceratophysella sp. nov. 'HC'",
 "common": "",
 "descriptor": "Vietnamese springtail",
-"group": "Wingless Anthropods",
-"last": 2004,
+"group": "Wingless Arthropods",
+"last": 2006,
 "range": "Vietnam"
 },
 {
@@ -17743,52 +17743,52 @@
 "range": "Ecuador"
 },
 {
-"sp": "Lygisaurus absconditus (also spelled Lygisaurus abscondita)",
-"common": "",
-"descriptor": "Reptile from Australasia",
+"sp": "Luperosaurus kubli",
+"common": "Mount Lataan Flap-legged Gecko",
+"descriptor": "Philippine reptile",
 "group": "Reptile",
 "last": 2003,
-"range": "Australasia"
+"range": "Philippines"
 },
 {
-"sp": "Neolissochilus bovanicus",
-"common": "Bovany Barb",
-"descriptor": "Indian fish",
+"sp": "Sorubim trigonocephalus",
+"common": "arrowhead shovelnose catfish",
+"descriptor": "Brazilian fish",
 "group": "Fish",
-"last": 1998,
-"range": "India"
-},
-{
-"sp": "Ctenitis palatangana",
-"common": "",
-"descriptor": "Ecuadorian fern",
-"group": "Plant - Ferns",
-"last": 1883,
-"range": "Ecuador"
-},
-{
-"sp": "Geomitra grabhami",
-"common": "",
-"descriptor": "Portuguese snail",
-"group": "Snails & slugs",
-"last": 1985,
-"range": "Portugal"
-},
-{
-"sp": "Habenaria lancifolia",
-"common": "The Lance Shaped Leaf Habenaria",
-"descriptor": "Mauritian orchid",
-"group": "Orchids",
 "last": 1920,
-"range": "Mauritius"
+"range": "Brazil"
 },
 {
-"sp": "Rhinoptilus bitorquatus",
-"common": "Jerdon's Courser",
-"descriptor": "Indian bird",
+"sp": "Asplenium leucostegioides",
+"common": "necklace island spleenwort",
+"descriptor": "Fern from United States (Hawaii)",
+"group": "Plant - Ferns",
+"last": 1879,
+"range": "United States (Hawaii)"
+},
+{
+"sp": "Melanopsis infracincta",
+"common": "",
+"descriptor": "Snail from Syria",
+"group": "Snails & slugs",
+"last": 1945,
+"range": "Syria"
+},
+{
+"sp": "Bulbophyllum tampoketsense",
+"common": "",
+"descriptor": "Madagascan orchid",
+"group": "Orchids",
+"last": 1923,
+"range": "Madagascar"
+},
+{
+"sp": "Pyrrhura subandina",
+"common": "Sinu Parakeet",
+"descriptor": "Colombian bird",
 "group": "Bird",
-"last": 2009,
-"range": "India"
+"last": 1949,
+"range": "Colombia"
 },
 {
 "sp": "Anacamptodon marginatus",
@@ -17799,44 +17799,44 @@
 "range": "Zimbabwe, South Africa, Kenya"
 },
 {
-"sp": "Mesocapromys sanfelipensis",
-"common": "Little Earth Hutia",
-"descriptor": "Cuban mammal",
+"sp": "Elephantulus fuscus",
+"common": "Dusky Sengi",
+"descriptor": "Mammal from Malawi, Mozambique, Zambia",
 "group": "Mammal",
-"last": 1978,
-"range": "Cuba"
+"last": 2005,
+"range": "Malawi, Mozambique, Zambia"
 },
 {
-"sp": "Cuneopsis demangei",
-"common": "",
-"descriptor": "Vietnamese freshwater mussel",
+"sp": "Pleurobema curtum",
+"common": "Black Clubshell, Curtus's Mussel",
+"descriptor": "American freshwater mussel",
 "group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
-"last": 1929,
-"range": "Vietnam"
+"last": 1995,
+"range": "United States"
 },
 {
-"sp": "Diglossosternoides curiosus",
+"sp": "Spirobolellus simplex",
 "common": "",
 "descriptor": "Seychellois millipede",
 "group": "Millipede",
-"last": 1984,
+"last": 1951,
 "range": "Seychelles"
 },
 {
-"sp": "Bifurcaria galapagensis",
-"common": "Gal\u00e1pagos Stringweed",
-"descriptor": "Ecuadorian water plant",
+"sp": "Halodule ciliata",
+"common": "Shoalgrass",
+"descriptor": "Panamanian water plant",
 "group": "Plant - Aquatic plant",
-"last": 1983,
-"range": "Ecuador"
+"last": 1960,
+"range": "Panama"
 },
 {
-"sp": "Plexaurella obesa",
-"common": "",
-"descriptor": "Brazilian coral",
+"sp": "Rhizopsammia wellingtoni",
+"common": "Wellington's Solitary Coral",
+"descriptor": "Ecuadorian coral",
 "group": "Coral",
-"last": 1985,
-"range": "Brazil"
+"last": 2000,
+"range": "Ecuador"
 },
 {
 "sp": "Cryphiops luscus",
@@ -17895,39 +17895,39 @@
 "range": "United States (Hawaii)"
 },
 {
-"sp": "Erythrolamprus cursor",
-"common": "Martinique Groundsnake",
-"descriptor": "Reptile from Martinique",
+"sp": "Anolis santamartae",
+"common": "Santa Marta Anole",
+"descriptor": "Colombian reptile",
 "group": "Reptile",
 "last": 1968,
-"range": "Martinique"
+"range": "Colombia"
 },
 {
-"sp": "Cnesterodon carnegiei",
-"common": "Carnegie's Toothcarp",
-"descriptor": "Brazilian fish",
+"sp": "Haplochromis macrognathus",
+"common": "",
+"descriptor": "Fish from Tanzania, Uganda, Kenya",
 "group": "Fish",
-"last": 1911,
-"range": "Brazil"
+"last": 1985,
+"range": "Tanzania, Uganda, Kenya"
 },
 {
-"sp": "Botrychium subbifoliatum",
-"common": "makou",
-"descriptor": "Fern from United States (Hawaii)",
+"sp": "Diplazium ulugurense",
+"common": "",
+"descriptor": "Tanzanian fern",
 "group": "Plant - Ferns",
-"last": 1940,
-"range": "United States (Hawaii)"
+"last": 1970,
+"range": "Tanzania"
 },
 {
-"sp": "Stagnicola utahensis",
-"common": "Thickshell Pondsnail",
-"descriptor": "American snail",
+"sp": "Soapitia dageti",
+"common": "Redchin Panchax",
+"descriptor": "Snail from Guinea",
 "group": "Snails & slugs",
-"last": 1934,
-"range": "United States"
+"last": 1961,
+"range": "Guinea"
 },
 {
-"sp": "Angraecum muscicola",
+"sp": "Angraecum perhumile",
 "common": "",
 "descriptor": "Madagascan orchid",
 "group": "Orchids",
@@ -17935,36 +17935,36 @@
 "range": "Madagascar"
 },
 {
-"sp": "Pareudiastes pacificus",
-"common": "Samoan Moorhen",
-"descriptor": "Bird from Samoa",
+"sp": "Aplonis pelzelni",
+"common": "Pohnpei Starling",
+"descriptor": "Bird from Micronesia",
 "group": "Bird",
-"last": 1873,
-"range": "Samoa"
+"last": 1995,
+"range": "Micronesia"
 },
 {
-"sp": "Peromyscus guardia",
-"common": "Angel Island Mouse",
-"descriptor": "Mexican mammal",
+"sp": "Monodelphis unistriata",
+"common": "Single-striped Opossum",
+"descriptor": "Mammal from Argentina, Brazil",
 "group": "Mammal",
-"last": 1991,
-"range": "Mexico"
+"last": 1899,
+"range": "Argentina, Brazil"
 },
 {
-"sp": "Epioblasma othcaloogensis",
-"common": "Southern Acron Riffle Shell",
-"descriptor": "American freshwater mussel",
-"group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
-"last": 1974,
-"range": "United States"
-},
-{
-"sp": "Galaxaura barbata",
+"sp": "Cuneopsis demangei",
 "common": "",
-"descriptor": "Ecuadorian water plant",
+"descriptor": "Vietnamese freshwater mussel",
+"group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
+"last": 1929,
+"range": "Vietnam"
+},
+{
+"sp": "Devillea flagelliformis",
+"common": "",
+"descriptor": "Brazilian water plant",
 "group": "Plant - Aquatic plant",
-"last": 2012,
-"range": "Ecuador"
+"last": 2013,
+"range": "Brazil"
 },
 {
 "sp": "Macrobrachium oxyphilus",
@@ -18023,36 +18023,36 @@
 "range": "New Caledonia, Marshall Islands, Tuvalu, American Samoa, Samoa, Tokelau"
 },
 {
-"sp": "Abronia mitchelli",
-"common": "Mitchell's Arboreal Alligator Lizard",
-"descriptor": "Mexican reptile",
+"sp": "Eutropis quadratilobus",
+"common": "Bhutan Skink",
+"descriptor": "Reptile from Bhutan",
 "group": "Reptile",
-"last": 1974,
-"range": "Mexico"
+"last": 1972,
+"range": "Bhutan"
 },
 {
-"sp": "Cyprinus yunnanensis",
-"common": "Yunnan Carp",
-"descriptor": "Chinese fish",
+"sp": "Harttia kronei",
+"common": "Krone's flat suckermouth catfish",
+"descriptor": "Brazilian fish",
 "group": "Fish",
-"last": 1975,
-"range": "China"
+"last": 1908,
+"range": "Brazil"
 },
 {
-"sp": "Blotiella coriacea",
-"common": "",
-"descriptor": "Tanzanian fern",
+"sp": "Botrychium subbifoliatum",
+"common": "makou",
+"descriptor": "Fern from United States (Hawaii)",
 "group": "Plant - Ferns",
-"last": 1971,
-"range": "Tanzania"
+"last": 1940,
+"range": "United States (Hawaii)"
 },
 {
-"sp": "Bulimulus duncanus",
+"sp": "Discula lyelliana",
 "common": "",
-"descriptor": "Ecuadorian snail",
+"descriptor": "Portuguese snail",
 "group": "Snails & slugs",
-"last": 1893,
-"range": "Ecuador"
+"last": 1875,
+"range": "Portugal"
 },
 {
 "sp": "Bulbophyllum minax",
@@ -18063,36 +18063,36 @@
 "range": "Madagascar"
 },
 {
-"sp": "Siphonorhis americana",
-"common": "Jamaican Poorwill",
-"descriptor": "Jamaican bird",
+"sp": "Otus siaoensis",
+"common": "Siau Scops-owl",
+"descriptor": "Indonesian bird",
 "group": "Bird",
-"last": 1860,
-"range": "Jamaica"
-},
-{
-"sp": "Uromys emmae",
-"common": "Emma\u2019s Giant Rat",
-"descriptor": "Indonesian mammal",
-"group": "Mammal",
-"last": 1946,
+"last": 1866,
 "range": "Indonesia"
 },
 {
-"sp": "Pleurobema curtum",
-"common": "Black Clubshell, Curtus's Mussel",
+"sp": "Piliocolobus semlikiensis",
+"common": "Eastern/Semliki's Red Colobus",
+"descriptor": "Mammal from The Democratic Republic of Congo",
+"group": "Mammal",
+"last": 1991,
+"range": "The Democratic Republic of Congo"
+},
+{
+"sp": "Obovaria haddletoni",
+"common": "Haddleton Lampmussel",
 "descriptor": "American freshwater mussel",
 "group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
-"last": 1995,
+"last": 1970,
 "range": "United States"
 },
 {
-"sp": "Halodule ciliata",
-"common": "Shoalgrass",
-"descriptor": "Panamanian water plant",
+"sp": "Spatoglossum schmittii",
+"common": "",
+"descriptor": "Ecuadorian water plant",
 "group": "Plant - Aquatic plant",
-"last": 1960,
-"range": "Panama"
+"last": 1978,
+"range": "Ecuador"
 },
 {
 "sp": "Macrobrachium denticulatum",
@@ -18681,7 +18681,7 @@
 },
 {
 "c": "Mexico",
-"lost": 64,
+"lost": 65,
 "new": 91
 },
 {

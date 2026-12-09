@@ -2030,7 +2030,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <article class="homecard">
       <p class="eyebrow">Missing, not gone</p>
       <h4><a href="/lost-species/" data-goto="lost">Lost Species</a></h4>
-      <b class="fg-fig"><span data-fig="lost_total">2,032</span></b>
+      <b class="fg-fig"><span data-fig="lost_total">2,033</span></b>
       <p>species nobody has confirmed alive in over a decade, and nobody has been able to
         declare extinct either.</p>
     </article>
@@ -2205,7 +2205,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
   <div class="prose">
     <p>The US conservation sector took in about
-      <strong>$<span data-fig="us_conservation_revenue_2022_busd">15</span> billion</strong>
+      <strong>$<span data-fig="us_conservation_revenue_2022_busd">16</span> billion</strong>
       during 2022. The one instrument the entire field uses to decide what is endangered is a
       rounding error on that income. That is a bargain and an embarrassment at the same
       time.</p>
@@ -2231,7 +2231,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <strong id="cost_repeat"><span data-fig="dd_reassessed_still_dd">1,210</span></strong>,
         <span id="cost_repeat_frac">four in ten</span>, have been assessed more than once and
         come back Data Deficient every time.</p>
-      <p>Of the sector's income, about $<span data-fig="us_gifts_2022_busd">8.8</span> billion
+      <p>Of the sector's income, about $<span data-fig="us_gifts_2022_busd">9</span> billion
         was private gifts, <span data-fig="us_giving_share_2022_pct">1.8%</span> of everything
         Americans gave that year. The $<span data-fig="dd_assessment_cost_musd">2.9</span>
         million is <span id="cost_months">seven months</span> of the Red List's own budget.
@@ -4201,6 +4201,8 @@ function ntRender() {
    169 KB the map needs before it can draw; this is another 393 KB nobody reading the map
    is waiting for. Same split the new-species register already uses. */
 let LS_DATA = null, lsLoading = false;
+/* The country the list is narrowed to by ?country=<ISO3>, or "" for every country. */
+let LS_CTY = "";
 
 const LS_CLS = {
   "lost":         ["Lost", "Not confirmed alive by photographic, audio or genetic evidence for more than 10 years."],
@@ -4244,6 +4246,19 @@ function lsInit() {
   opt("#lsGrp", "Any group", uniq("grp").map(g => [g, g]));
   opt("#lsRl", "Any Red List category", uniq("rl").map(g => [g, g]));
   opt("#lsReg", "Any region", uniq("reg").map(g => [g, g]));
+  /* ADDRESS FILTERS, read the way /register/ reads ?tier= (Connect & Conserve's country
+     profiles link here, 2026-12-09). ?q=<name> fills the search box, so a species with no
+     page of its own can be linked to the list opened at that species. ?country=<ISO3>
+     narrows the list to one country, by the cc codes the builder writes from the same
+     country rules as the map and lost_country_counts.json, so the plate and this list count
+     the same species. A code the list does not use is ignored rather than shown as an
+     empty table. */
+  const P = new URLSearchParams(location.search);
+  const pq = (P.get("q") || "").trim();
+  if (pq && $("#lsQ")) $("#lsQ").value = pq;
+  const pc = (P.get("country") || "").trim().toUpperCase();
+  const names = (LS_DATA.meta && LS_DATA.meta.cc_names) || {};
+  LS_CTY = names[pc] ? pc : "";
   ["#lsQ", "#lsCls", "#lsGrp", "#lsRl", "#lsReg"].forEach(s => {
     if (!$(s)) return;
     $(s).oninput = lsRender; $(s).onchange = lsRender;
@@ -4301,6 +4316,7 @@ function lsRender() {
   const cls = val("#lsCls"), grp = val("#lsGrp"), rl = val("#lsRl"), reg = val("#lsReg");
   const geo = geoExpand(q);
   const rows = LS_DATA.rows.filter(r =>
+    (!LS_CTY || (r.cc || []).indexOf(LS_CTY) >= 0) &&
     (!cls || r.cls === cls) && (!grp || r.grp === grp) &&
     (!rl || r.rl === rl) && (!reg || r.reg === reg) &&
     (!q || (r.sp + " " + (r.v || "") + " " + r.cty + " " + r.grp + " " + (r.reg || ""))
@@ -4308,10 +4324,32 @@ function lsRender() {
         || (geo && geo.some(t => r.cty.toLowerCase().includes(t)))));
 
   const showing = $("#lsShowing");
-  if (showing) showing.textContent =
-    "Showing " + rows.length.toLocaleString() + " of "
-    + LS_DATA.rows.length.toLocaleString() + " species"
-    + (rows.length ? "" : ". No species match these filters.");
+  if (showing) {
+    const ctyName = LS_CTY ? (LS_DATA.meta.cc_names || {})[LS_CTY] : "";
+    showing.textContent =
+      "Showing " + rows.length.toLocaleString() + " of "
+      + LS_DATA.rows.length.toLocaleString() + " species"
+      + (ctyName ? " in " + ctyName : "")
+      + (rows.length ? "" : ". No species match these filters.");
+    /* The country filter has no control of its own, so it carries its own way out: the
+       link drops ?country= from the address and redraws, keeping any other parameter. */
+    if (ctyName) {
+      const a = document.createElement("a");
+      a.href = location.pathname;
+      a.textContent = "show every country";
+      a.onclick = e => {
+        e.preventDefault();
+        LS_CTY = "";
+        const u = new URLSearchParams(location.search);
+        u.delete("country");
+        const qs = u.toString();
+        history.replaceState(history.state, "",
+          location.pathname + (qs ? "?" + qs : "") + location.hash);
+        lsRender();
+      };
+      showing.append(" (", a, ")");
+    }
+  }
 
   const CAP = 400;
   const esc = s => (s || "").replace(/[<>&]/g, m =>

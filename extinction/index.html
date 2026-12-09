@@ -2316,7 +2316,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       the species people went looking for were the ones most likely to be found.</p>
   </div>
   <div class="fg-plate fg-narrow">
-    <p>Of the <span data-fig="lost_still_n">1,882</span> species on our <a href="/lost-species/">lost list</a> still missing, <span data-fig="lost_still_not_flagged_pe">1,235</span> are not
+    <p>Of the <span data-fig="lost_still_n">1,883</span> species on our <a href="/lost-species/">lost list</a> still missing, <span data-fig="lost_still_not_flagged_pe">1,236</span> are not
       flagged as possibly extinct.</p>
     <p class="fg-pull">Each one is a search that could end with a photograph.</p>
     <p class="extcta"><a href="/lost-species-list/">Browse the lost species</a>
@@ -4286,6 +4286,8 @@ function ntRender() {
    169 KB the map needs before it can draw; this is another 393 KB nobody reading the map
    is waiting for. Same split the new-species register already uses. */
 let LS_DATA = null, lsLoading = false;
+/* The country the list is narrowed to by ?country=<ISO3>, or "" for every country. */
+let LS_CTY = "";
 
 const LS_CLS = {
   "lost":         ["Lost", "Not confirmed alive by photographic, audio or genetic evidence for more than 10 years."],
@@ -4329,6 +4331,19 @@ function lsInit() {
   opt("#lsGrp", "Any group", uniq("grp").map(g => [g, g]));
   opt("#lsRl", "Any Red List category", uniq("rl").map(g => [g, g]));
   opt("#lsReg", "Any region", uniq("reg").map(g => [g, g]));
+  /* ADDRESS FILTERS, read the way /register/ reads ?tier= (Connect & Conserve's country
+     profiles link here, 2026-12-09). ?q=<name> fills the search box, so a species with no
+     page of its own can be linked to the list opened at that species. ?country=<ISO3>
+     narrows the list to one country, by the cc codes the builder writes from the same
+     country rules as the map and lost_country_counts.json, so the plate and this list count
+     the same species. A code the list does not use is ignored rather than shown as an
+     empty table. */
+  const P = new URLSearchParams(location.search);
+  const pq = (P.get("q") || "").trim();
+  if (pq && $("#lsQ")) $("#lsQ").value = pq;
+  const pc = (P.get("country") || "").trim().toUpperCase();
+  const names = (LS_DATA.meta && LS_DATA.meta.cc_names) || {};
+  LS_CTY = names[pc] ? pc : "";
   ["#lsQ", "#lsCls", "#lsGrp", "#lsRl", "#lsReg"].forEach(s => {
     if (!$(s)) return;
     $(s).oninput = lsRender; $(s).onchange = lsRender;
@@ -4386,6 +4401,7 @@ function lsRender() {
   const cls = val("#lsCls"), grp = val("#lsGrp"), rl = val("#lsRl"), reg = val("#lsReg");
   const geo = geoExpand(q);
   const rows = LS_DATA.rows.filter(r =>
+    (!LS_CTY || (r.cc || []).indexOf(LS_CTY) >= 0) &&
     (!cls || r.cls === cls) && (!grp || r.grp === grp) &&
     (!rl || r.rl === rl) && (!reg || r.reg === reg) &&
     (!q || (r.sp + " " + (r.v || "") + " " + r.cty + " " + r.grp + " " + (r.reg || ""))
@@ -4393,10 +4409,32 @@ function lsRender() {
         || (geo && geo.some(t => r.cty.toLowerCase().includes(t)))));
 
   const showing = $("#lsShowing");
-  if (showing) showing.textContent =
-    "Showing " + rows.length.toLocaleString() + " of "
-    + LS_DATA.rows.length.toLocaleString() + " species"
-    + (rows.length ? "" : ". No species match these filters.");
+  if (showing) {
+    const ctyName = LS_CTY ? (LS_DATA.meta.cc_names || {})[LS_CTY] : "";
+    showing.textContent =
+      "Showing " + rows.length.toLocaleString() + " of "
+      + LS_DATA.rows.length.toLocaleString() + " species"
+      + (ctyName ? " in " + ctyName : "")
+      + (rows.length ? "" : ". No species match these filters.");
+    /* The country filter has no control of its own, so it carries its own way out: the
+       link drops ?country= from the address and redraws, keeping any other parameter. */
+    if (ctyName) {
+      const a = document.createElement("a");
+      a.href = location.pathname;
+      a.textContent = "show every country";
+      a.onclick = e => {
+        e.preventDefault();
+        LS_CTY = "";
+        const u = new URLSearchParams(location.search);
+        u.delete("country");
+        const qs = u.toString();
+        history.replaceState(history.state, "",
+          location.pathname + (qs ? "?" + qs : "") + location.hash);
+        lsRender();
+      };
+      showing.append(" (", a, ")");
+    }
+  }
 
   const CAP = 400;
   const esc = s => (s || "").replace(/[<>&]/g, m =>

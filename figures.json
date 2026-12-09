@@ -512,13 +512,13 @@
    "src": "published payload"
   },
   "lost_n_species": {
-   "t": "2,032",
-   "v": 2032,
+   "t": "2,033",
+   "v": 2033,
    "src": "published payload"
   },
   "lost_not_flagged_pe": {
-   "t": "1,357",
-   "v": 1357,
+   "t": "1,358",
+   "v": 1358,
    "src": "lost-species.json: rows whose Red List category is not CR(PE)"
   },
   "lost_still_floor_100": {
@@ -532,18 +532,18 @@
    "src": "lost-species.json: invertebrates and plants not marked found again"
   },
   "lost_still_n": {
-   "t": "1,882",
-   "v": 1882,
+   "t": "1,883",
+   "v": 1883,
    "src": "lost-species.json: rows not marked found again"
   },
   "lost_still_not_flagged_pe": {
-   "t": "1,235",
-   "v": 1235,
+   "t": "1,236",
+   "v": 1236,
    "src": "lost-species.json: rows not marked found again whose Red List category is not CR(PE)"
   },
   "lost_total": {
-   "t": "2,032",
-   "v": 2032,
+   "t": "2,033",
+   "v": 2033,
    "src": "lost-species.json meta.n"
   },
   "lost_total_floor_1000": {
@@ -943,7 +943,7 @@
   },
   "red_list_cents_per_100usd": {
    "t": "3",
-   "v": 3.229332565049282,
+   "v": 3.188321611955253,
    "src": "Red List budget $5M a year (literature, the tile beside it) / C&C figures.json us_revenue_2022_usd_b, per $100, in cents"
   },
   "redlist_accessed_nb": {
@@ -1132,18 +1132,18 @@
    "src": "published payload"
   },
   "us_conservation_revenue_2022_busd": {
-   "t": "15",
-   "v": 15.483075525,
+   "t": "16",
+   "v": 15.682232248,
    "src": "C&C figures.json us_revenue_2022_usd_b (CnC_root_long.csv, 2022 Revenue rows with an EIN, summed)"
   },
   "us_gifts_2022_busd": {
-   "t": "8.8",
-   "v": 8.844563661188753,
+   "t": "9",
+   "v": 8.958330096822488,
    "src": "C&C figures.json us_gifts_2022_usd_b2 (2022 revenue x each organization's Form 990 private-contributions share)"
   },
   "us_giving_share_2022_pct": {
    "t": "1.8%",
-   "v": 1.771286,
+   "v": 1.79407,
    "src": "C&C figures.json us_giving_share_2022_pct (us_gifts_2022 / all US giving in 2022, Giving USA 2023 edition)"
   },
   "validation_fisher_p": {
