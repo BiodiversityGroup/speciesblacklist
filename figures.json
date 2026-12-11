@@ -188,7 +188,7 @@
   },
   "feed_newest": {
    "t": "December 2026",
-   "v": 1796607070,
+   "v": 1796936280,
    "src": "rediscoveries.json: newest card date"
   },
   "feed_oldest": {
@@ -198,7 +198,7 @@
   },
   "feed_recent_share": {
    "t": "64%",
-   "v": 63.926940639269404,
+   "v": 63.800904977375566,
    "src": "rediscoveries.json: share of cards dated in the two most recent years"
   },
   "feed_recent_y1": {

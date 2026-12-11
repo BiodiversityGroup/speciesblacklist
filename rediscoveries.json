@@ -1,30 +1,51 @@
 {
-"built": "2026-12-10",
+"built": "2026-12-11",
 "counts": {
-"stories": 219,
-"raw_items": 589,
+"stories": 221,
+"raw_items": 591,
 "with_species": 131,
 "distinct_species": 266,
 "distinct_species_firm": 52,
-"multi_species_cards": 56,
-"with_image": 205,
-"syndicated": 89,
+"multi_species_cards": 57,
+"with_image": 208,
+"syndicated": 90,
 "on_tbg_list": 35,
 "on_list_breakdown": {
 "on our lost-species list": 27,
 "on the Black List": 8
 },
 "undated": 0,
-"newest": "Mon, 07 Dec 2026",
+"newest": "Thu, 10 Dec 2026",
 "tracked_names": 8069,
-"image_local": 200,
-"archived": 143,
+"image_local": 203,
+"archived": 144,
 "expected_finds": 1,
 "expected_species": [
 "Nilopegamys plumbeus"
 ]
 },
 "cards": [
+{
+"title": "Feared nearly extinct, rare patas monkeys spotted again in western Serengeti",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Conservation news",
+"date": "Thu, 10 Dec 2026",
+"ts": 1796936280,
+"first_seen": "2026-12-11",
+"link": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+"image": "/rd-img/ef0790d557094bef.jpg",
+"wayback": "",
+"desc": "Scientists in Tanzania have confirmed that southern patas monkeys are alive in the western Serengeti, following fears the critically endangered species was close to extinction in the region. No individual monkey had been spotted in the western Serengeti, the s",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
 {
 "title": "Keralam researchers rediscover two dragonfly species in Western Ghats",
 "species": [
@@ -73,6 +94,27 @@
 "image": "/rd-img/c0d043de790c15fc.jpg",
 "wayback": "",
 "desc": "Once thought to be extinct, more than 1,000 Jamaican rock iguanas have been reintroduced to their native island habitat under a conservation program that has spanned more than a decade. On Nov. 14, conservationists released 33 Jamaican rock iguanas into Jamaic",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "A lizard once believed extinct was rediscovered in Jamaica in 1990; 36 years later, a Texas zoo and its p",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "The Times of India",
+"date": "Sun, 29 Nov 2026",
+"ts": 1795939200,
+"first_seen": "2026-12-11",
+"link": "https://timesofindia.indiatimes.com/science/wildlife/a-lizard-once-believed-extinct-was-rediscovered-in-jamaica-in-1990-36-years-later-a-texas-zoo-and-its-partners-have-returned-more-than-1000-of-the-critically-endangered-iguanas-to-their-native-habitat/articleshow/136264662.cms",
+"image": "/rd-img/78fdfcae37f5f7c5.jpg",
+"wayback": "http://web.archive.org/web/20261205233827/https://timesofindia.indiatimes.com/science/wildlife/a-lizard-once-believed-extinct-was-rediscovered-in-jamaica-in-1990-36-years-later-a-texas-zoo-and-its-partners-have-returned-more-than-1000-of-the-critically-endangered-iguanas-to-their-native-habitat/articleshow/136264662.cms",
+"desc": "A lizard once believed extinct has reached a remarkable conservation milestone. On 14 November 2026, conservation teams released 33 Jamaican rock iguanas into the Hellshire Hills, bringing the total number reintroduced since the recovery programme began to jus",
 "citation": "",
 "kind": "",
 "note": "",
@@ -421,24 +463,16 @@
 "publisher": "New Scientist",
 "date": "Wed, 07 Oct 2026",
 "ts": 1791385273,
-"first_seen": "2026-08-31",
+"first_seen": "2026-10-08",
 "link": "https://www.newscientist.com/article/2590861-why-rediscovering-extinct-species-can-actually-be-a-bad-thing/",
-"image": "/rd-img/0135710740ad6cf4.jpg",
-"wayback": "http://web.archive.org/web/20250908131753/https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032",
-"desc": "A number of breathtaking creatures have recently been rediscovered in the British Isles",
+"image": "/rd-img/25e43637f5b271a5.jpg",
+"wayback": "http://web.archive.org/web/20251018175425/https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/",
+"desc": "Finding that long-lost plants and animals are still alive often isn\u2019t an unmitigated cause for celebration, says evolutionary biologist Aelys Humphreys. To get to grips with the true scale of species loss, we need to completely change how we think about extinc",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 4,
+"outlets": 2,
 "also": [
-{
-"publisher": "SussexWorld",
-"link": "https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032"
-},
-{
-"publisher": "news.uct.ac.za",
-"link": "https://www.news.uct.ac.za/article/-2019-11-15-extinct-plant-rediscovered-after-200-years"
-},
 {
 "publisher": "SciTechDaily",
 "link": "https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/"
@@ -1626,16 +1660,20 @@
 "publisher": "SciTechDaily",
 "date": "Sat, 25 Apr 2026",
 "ts": 1777100400,
-"first_seen": "2026-11-19",
+"first_seen": "2026-08-10",
 "link": "https://scitechdaily.com/scientists-stunned-after-finding-plant-thought-extinct-for-60-years/",
-"image": "/rd-img/0f6dc7eabd03d1df.jpg",
-"wayback": "http://web.archive.org/web/20260928093206/https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html",
-"desc": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+"image": "/rd-img/378fe96dccb976db.jpg",
+"wayback": "http://web.archive.org/web/20260209175711/https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years",
+"desc": "\u2018Extinct\u2019 Queensland plant rediscovered after 58 years A plant species presumed extinct in the wild has been rediscovered in northern Queensland\u2014thanks to a sharp-eyed observer, a smartpho",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 10,
 "also": [
+{
+"publisher": "scimex.org",
+"link": "https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years"
+},
 {
 "publisher": "The Independent",
 "link": "https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html"
@@ -1647,10 +1685,6 @@
 {
 "publisher": "InDaily South Australia",
 "link": "https://www.indailysa.com.au/news/just-in/2026/01/19/photo-leads-to-rediscovery-of-extinct-aussie-plant"
-},
-{
-"publisher": "Yahoo News Australia",
-"link": "https://au.news.yahoo.com/photo-leads-to-rediscovery-of-aussie-plant-species-almost-60-years-after-extinction-130150844.html"
 }
 ],
 "top100": 0
@@ -1891,7 +1925,10 @@
 {
 "title": "Rare plant species rediscovered in Arunachal after 189 years",
 "species": [
-"Henckelia monophylla"
+"Henckelia monophylla",
+"Psoralea cataracta",
+"Polhillia ignota",
+"Aspalathus cordicarpa"
 ],
 "species_firm": [
 "Henckelia monophylla"
@@ -1909,7 +1946,7 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 7,
+"outlets": 8,
 "also": [
 {
 "publisher": "mint",
@@ -1924,8 +1961,8 @@
 "link": "https://themeghalayanexpress.com/rare-plant-species-rediscovered-in-arunachal-after-189-years/"
 },
 {
-"publisher": "Nagaland Post - Nagaland Post delivers the latest breaking Nagaland news, politics, business, sports, culture, and local updates from Nagaland and the Northeast.",
-"link": "https://nagalandpost.com/rare-plant-species-rediscovered-in-arunachal-after-189-years/"
+"publisher": "news.uct.ac.za",
+"link": "https://www.news.uct.ac.za/article/-2019-11-15-extinct-plant-rediscovered-after-200-years"
 }
 ],
 "top100": 0
@@ -2734,8 +2771,8 @@
 "title": "Rediscovery of Lost Fish Species Offers New Hope for Conservation Efforts",
 "species": [
 "Aphyolebias claudiae",
-"Bombyx mori",
-"Moema claudiae"
+"Moema claudiae",
+"Bombyx mori"
 ],
 "species_firm": [
 "Aphyolebias claudiae"
@@ -2745,20 +2782,16 @@
 "publisher": "BIOENGINEER.ORG",
 "date": "Sat, 15 Nov 2025",
 "ts": 1763193600,
-"first_seen": "2026-08-16",
+"first_seen": "2026-08-10",
 "link": "https://bioengineer.org/rediscovery-of-lost-fish-species-offers-new-hope-for-conservation-efforts/",
-"image": "/rd-img/bf92591b41aa53d3.jpg",
-"wayback": "http://web.archive.org/web/20231104172858/https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435",
-"desc": "In a remarkable development for biodiversity conservation, researchers have triumphantly announced the rediscovery of Moema claudiae, a seasonal killifish species endemic to Bolivia that had for",
+"image": "/rd-img/b73e2fd705e4740e.jpg",
+"wayback": "http://web.archive.org/web/20260111170137/https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html",
+"desc": "Researchers have announced the rediscovery of Moema claudiae, a species of seasonal killifish in Bolivia that was previously thought to be possibly extinct. This rediscovery provides new hope for the conservation of this unique fish and the diverse wetland hab",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 6,
 "also": [
-{
-"publisher": "kidsnews.com.au",
-"link": "https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435"
-},
 {
 "publisher": "Phys.org",
 "link": "https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html"
@@ -2770,6 +2803,10 @@
 {
 "publisher": "GK Today",
 "link": "https://www.gktoday.in/rediscovery-of-moema-claudiae-in-bolivia-after-two-decades/"
+},
+{
+"publisher": "The Times of India",
+"link": "https://timesofindia.indiatimes.com/etimes/trending/rediscovery-of-moema-claudiae-a-second-chance-for-a-lost-fish-species-and-its-fragile-bolivian-habitat/articleshow/125361048.cms"
 }
 ],
 "top100": 0
@@ -3797,27 +3834,6 @@
 "top100": 0
 },
 {
-"title": "Black-lored Waxbill rediscovery offers hope for conservationists",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "BirdGuides",
-"date": "Wed, 02 Apr 2025",
-"ts": 1743577200,
-"first_seen": "2026-08-31",
-"link": "https://www.birdguides.com/news/black-lored-waxbill-rediscovery-offers-hope-for-conservationists/",
-"image": "",
-"wayback": "http://web.archive.org/web/20250417052732/https://www.birdguides.com/news/black-lored-waxbill-rediscovery-offers-hope-for-conservationists/",
-"desc": "",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
 "title": "\u200b7 species that were rediscovered after many years of extinction\u200b",
 "species": [],
 "species_firm": [],
@@ -4537,6 +4553,32 @@
 {
 "publisher": "Natural History Museum",
 "link": "https://www.nhm.ac.uk/discover/news/2023/june/australian-lizard-species-rediscovered-following-extinction-fears.html"
+}
+],
+"top100": 0
+},
+{
+"title": "\u2018Extinct\u2019 species rediscovered in UK",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "SussexWorld",
+"date": "Sun, 30 Apr 2023",
+"ts": 1682838000,
+"first_seen": "2026-08-31",
+"link": "https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032",
+"image": "/rd-img/0135710740ad6cf4.jpg",
+"wayback": "http://web.archive.org/web/20250908131753/https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032",
+"desc": "A number of breathtaking creatures have recently been rediscovered in the British Isles",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 2,
+"also": [
+{
+"publisher": "kidsnews.com.au",
+"link": "https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435"
 }
 ],
 "top100": 0
