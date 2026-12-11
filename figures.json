@@ -67,8 +67,8 @@
    "src": "build_2026/scored_dd.csv: DD vertebrates the corpus names under IUCN's own name (the scorer's direct matches)"
   },
   "data_built": {
-   "t": "2026-11-27",
-   "v": "2026-11-27",
+   "t": "2026-12-11",
+   "v": "2026-12-11",
    "src": "data.json meta.built"
   },
   "data_json_mb": {

@@ -2121,7 +2121,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       Download the Black List
       <span>data.json &middot; <span data-fig="data_json_size_mb">1.7</span>&nbsp;MB &middot; <span data-fig="register_total">3,062</span> species</span>
     </a>
-    <p class="datagrab-note">Built <span id="dgBuilt" data-fig="data_built">2026-11-27</span> against IUCN Red
+    <p class="datagrab-note">Built <span id="dgBuilt" data-fig="data_built">2026-12-11</span> against IUCN Red
       List v2026&#8209;1. Rebuilt whenever the list changes, at the same address, so a
       script can fetch it on a schedule.</p>
   </aside>
@@ -2209,7 +2209,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       Download the Black List
       <span>data.json &middot; <span data-fig="data_json_size_mb">1.7</span>&nbsp;MB &middot; <span data-fig="register_total">3,062</span> species</span>
     </a>
-    <p class="datagrab-note">Built <span id="dgBuilt" data-fig="data_built">2026-11-27</span> against IUCN Red
+    <p class="datagrab-note">Built <span id="dgBuilt" data-fig="data_built">2026-12-11</span> against IUCN Red
       List v2026&#8209;1. Rebuilt whenever the list changes, at the same address, so a
       script can fetch it on a schedule.</p>
   </aside>
@@ -2283,7 +2283,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       Download the Black List
       <span>data.json &middot; <span data-fig="data_json_size_mb">1.7</span>&nbsp;MB &middot; <span data-fig="register_total">3,062</span> species</span>
     </a>
-    <p class="datagrab-note">Built <span id="dgBuilt" data-fig="data_built">2026-11-27</span> against IUCN Red
+    <p class="datagrab-note">Built <span id="dgBuilt" data-fig="data_built">2026-12-11</span> against IUCN Red
       List v2026&#8209;1. Rebuilt whenever the list changes, at the same address, so a
       script can fetch it on a schedule.</p>
   </aside>
@@ -2331,7 +2331,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       Download the Black List
       <span>data.json &middot; <span data-fig="data_json_size_mb">1.7</span>&nbsp;MB &middot; <span data-fig="register_total">3,062</span> species</span>
     </a>
-    <p class="datagrab-note">Built <span id="dgBuilt" data-fig="data_built">2026-11-27</span> against IUCN Red
+    <p class="datagrab-note">Built <span id="dgBuilt" data-fig="data_built">2026-12-11</span> against IUCN Red
       List v2026&#8209;1. Rebuilt whenever the list changes, at the same address, so a
       script can fetch it on a schedule.</p>
   </aside>
@@ -3207,17 +3207,33 @@ function paintHeat(cv, data, opts) {
   if (!places.length) return null;
   const shaded = new Map();
   if (COUNTRIES && COUNTRIES.rings) {
+    /* ONE COUNT PER COUNTRY where the data carries it (the lost map, 2026-12-11). Summing
+       the places a country shades counted a species once per place: Anolis roosevelti is in
+       Puerto Rico and the Virgin Islands, so the US card said 109 and the list it opens 108.
+       The builder now counts each country from the list's own rows, so the card states
+       exactly what the click opens. Maps without it (new species) still sum their places. */
+    const AGG = data.countries || null;
     places.forEach(p => {
       if (!p.cc) return;
-      const e = shaded.get(p.cc) || {n: 0, places: [], grp: {}, cls: {}};
-      e.n += valueOf(p);
+      const a = AGG && AGG[p.cc];
+      let e = shaded.get(p.cc);
+      if (!e) {
+        e = {n: 0, places: [], grp: {}, cls: {}, iso: [], extra: []};
+        if (a) { e.n = valueOf(a); e.grp = a.grp || {}; e.cls = a.cls || {}; e.extra = a.also || []; }
+        shaded.set(p.cc, e);
+      }
       e.places.push(p.place);
+      // The list's country codes of every place this polygon shades, for the click-through:
+      // the US polygon shades Puerto Rico and the Virgin Islands too, which the list keys
+      // under their own codes.
+      (p.iso || []).forEach(c => { if (e.iso.indexOf(c) < 0) e.iso.push(c); });
+      if (a) return;
       // A country can gather several source places -- "United States" and "United States
       // (Hawaii)" both shade the US -- so the breakdowns are summed, or the tooltip would
       // report only whichever place happened to be last.
+      e.n += valueOf(p);
       for (const [k, v] of Object.entries(p.grp || {})) e.grp[k] = (e.grp[k] || 0) + v;
       for (const [k, v] of Object.entries(p.cls || {})) e.cls[k] = (e.cls[k] || 0) + v;
-      shaded.set(p.cc, e);
     });
   }
   /* THE ONE SCALE, declared before anything is drawn with it. Both the shading and the
@@ -3424,7 +3440,8 @@ function attachHeatZoom(sel, view, redraw, ids) {
    pointer, so adding the second map needed no second handler. */
 (function heatHover() {
   const MAPS = [
-    {cv: "#lostCanvas", tip: "#lostTip", geom: () => lostGeom, noun: "lost species"},
+    {cv: "#lostCanvas", tip: "#lostTip", geom: () => lostGeom, noun: "lost species",
+     list: "/lost-species-list/", view: lostView},
     {cv: "#nsCanvas", tip: "#nsTip", geom: () => nsGeom,
      noun: "species described since 2015 and never assessed"},
   ];
@@ -3432,30 +3449,55 @@ function attachHeatZoom(sel, view, redraw, ids) {
      between them, so on a phone the tooltip only appeared if you pressed and dragged --
      which Scott found by trying to tap a country and getting nothing. A map that answers a
      drag but not a tap is broken on the device most people will use it on. */
+  /* The place under the pointer: a circle, else a shaded country, else null. Shared by
+     the card and the click-through so the two can never disagree about what was hit. */
+  const hitAt = (m, ev) => {
+    const cv = $(m.cv), geom = m.geom();
+    if (!cv || !geom) return null;
+    const b = cv.getBoundingClientRect();
+    const x = ev.clientX - b.left, y = ev.clientY - b.top;
+    let h = geom.hits.find(q => (q.x - x) ** 2 + (q.y - y) ** 2 <= q.r * q.r);
+    /* Circles first, because they are drawn on top and a small island sitting inside a
+       shaded country has to win. Then the shading: countries had no tooltip at all when
+       shading shipped, so hovering most of the map said nothing, which made the map look
+       less informative than the version it replaced. */
+    if (!h && geom.shaded && geom.shaded.size && COUNTRIES) {
+      const [lon, lat] = geom.inv(x, y);
+      const name = countryAt(lon, lat, geom.shaded);
+      if (name) {
+        const e = geom.shaded.get(name);
+        h = {p: {place: name, n: e.n, grp: e.grp, cls: e.cls, iso: e.iso,
+                 also: e.places.filter(q => q !== name).concat(e.extra || [])}, val: e.n};
+      }
+    }
+    return h;
+  };
+  /* CLICK A PLACE, OPEN THE LIST AT IT (Scott, 2026-12-11). A shaded country opens the list
+     filtered to its codes; a circle that is part of a country (the Azores) opens the list's
+     search at that place; a region (Oceania) has no country to filter by, so no link. */
+  const hrefOf = (m, h) => {
+    if (!m.list || !h) return "";
+    const p = h.p;
+    if (p.q) return m.list + "?q=" + encodeURIComponent(p.q);
+    return p.iso && p.iso.length ? m.list + "?country=" + p.iso.join(",") : "";
+  };
+  const keyOf = h => h ? h.p.place : "";
+  let shownKey = "";
   const showTip = ev => {
     MAPS.forEach(m => {
       const t = $(m.tip), cv = $(m.cv), geom = m.geom();
       if (!t || !cv) return;
       if (!ev.target.closest || !ev.target.closest(m.cv) || !geom) {
-        t.style.opacity = 0; return;
+        t.style.opacity = 0; if (m.list) shownKey = ""; return;
       }
-      const b = cv.getBoundingClientRect();
-      const x = ev.clientX - b.left, y = ev.clientY - b.top;
-      let h = geom.hits.find(q => (q.x - x) ** 2 + (q.y - y) ** 2 <= q.r * q.r);
-      /* Circles first, because they are drawn on top and a small island sitting inside a
-         shaded country has to win. Then the shading: countries had no tooltip at all when
-         shading shipped, so hovering most of the map said nothing, which made the map look
-         less informative than the version it replaced. */
-      if (!h && geom.shaded && geom.shaded.size && COUNTRIES) {
-        const [lon, lat] = geom.inv(x, y);
-        const name = countryAt(lon, lat, geom.shaded);
-        if (name) {
-          const e = geom.shaded.get(name);
-          h = {p: {place: name, n: e.n, grp: e.grp, cls: e.cls,
-                   also: e.places.filter(q => q !== name)}, val: e.n};
-        }
+      const h = hitAt(m, ev);
+      const href = hrefOf(m, h);
+      /* The pointer finger says the place can be clicked. Not while a button is down,
+         which is a pan, and the pan handler owns the cursor then. */
+      if (m.list && ev.pointerType === "mouse" && !ev.buttons) {
+        cv.style.cursor = href ? "pointer" : (m.view && m.view.k > 1 ? "grab" : "default");
       }
-      if (!h) { t.style.opacity = 0; return; }
+      if (!h) { t.style.opacity = 0; if (m.list) shownKey = ""; return; }
       const p = h.p;
       const grp = Object.entries(p.grp || {}).sort((a, b) => b[1] - a[1]).slice(0, 4)
                     .map(([k, v]) => `${k} ${v}`).join(" &middot; ");
@@ -3467,8 +3509,11 @@ function attachHeatZoom(sel, view, redraw, ids) {
         + (grp ? `<br>${grp}` : "")
         + (p.also && p.also.length ? `<br>includes ${p.also.join(", ")}` : "")
         + (p.oldest ? `<br>oldest last record ${p.oldest}` : "")
-        + (p.newest ? `<br>most recent description ${p.newest}` : "");
+        + (p.newest ? `<br>most recent description ${p.newest}` : "")
+        + (href ? `<br><em>${TOUCH_DEVICE || ev.pointerType === "touch" ? "Tap again" : "Click"}`
+                  + ` to see these species in the list</em>` : "");
       t.style.opacity = 1;
+      if (m.list) shownKey = keyOf(h);
       /* A finger covers what it taps, so on touch the card goes ABOVE the point rather
          than under it, and is clamped to the viewport so it cannot open off-screen. */
       /* A click has no pointerType, and the canvas takes pointer capture on pointerdown,
@@ -3498,6 +3543,25 @@ function attachHeatZoom(sel, view, redraw, ids) {
   document.addEventListener("pointerdown", showTip, {passive: true});
   document.addEventListener("pointerup", showTip, {passive: true});
   document.addEventListener("click", showTip, {passive: true});
+
+  /* The click-through. A press that moved is a pan, not a click. On touch the first tap
+     shows the card (a finger has no hover), and a second tap on the same place opens the
+     list, so "armed" is read in the CAPTURE phase, before showTip moves the card. */
+  let down = null;
+  document.addEventListener("pointerdown", ev => {
+    const m = MAPS.find(q => q.list && ev.target.closest && ev.target.closest(q.cv));
+    down = m ? {x: ev.clientX, y: ev.clientY, type: ev.pointerType,
+                armed: !!shownKey && keyOf(hitAt(m, ev)) === shownKey} : null;
+  }, {capture: true, passive: true});
+  document.addEventListener("click", ev => {
+    const m = MAPS.find(q => q.list && ev.target.closest && ev.target.closest(q.cv));
+    if (!m || !down) return;
+    if (Math.hypot(ev.clientX - down.x, ev.clientY - down.y) > 6) return;
+    const touch = down.type === "touch" || (down.type !== "mouse" && TOUCH_DEVICE);
+    if (touch && !down.armed) return;
+    const href = hrefOf(m, hitAt(m, ev));
+    if (href) location.href = href;
+  });
 })();
 
 /* Which shaded country contains this coordinate. Ray casting, with a bounding-box
@@ -4277,8 +4341,10 @@ function ntRender() {
    169 KB the map needs before it can draw; this is another 393 KB nobody reading the map
    is waiting for. Same split the new-species register already uses. */
 let LS_DATA = null, lsLoading = false;
-/* The country the list is narrowed to by ?country=<ISO3>, or "" for every country. */
-let LS_CTY = "";
+/* The countries the list is narrowed to by ?country=<ISO3>[,<ISO3>...], or [] for every
+   country. Several codes because a country on the map can shade places the list keys under
+   their own codes (the US polygon: USA, PRI, VIR). One code is what Connect & Conserve sends. */
+let LS_CTY = [];
 
 const LS_CLS = {
   "lost":         ["Lost", "Not confirmed alive by photographic, audio or genetic evidence for more than 10 years."],
@@ -4334,7 +4400,7 @@ function lsInit() {
   if (pq && $("#lsQ")) $("#lsQ").value = pq;
   const pc = (P.get("country") || "").trim().toUpperCase();
   const names = (LS_DATA.meta && LS_DATA.meta.cc_names) || {};
-  LS_CTY = names[pc] ? pc : "";
+  LS_CTY = [...new Set(pc.split(",").map(c => c.trim()).filter(c => names[c]))];
   ["#lsQ", "#lsCls", "#lsGrp", "#lsRl", "#lsReg"].forEach(s => {
     if (!$(s)) return;
     $(s).oninput = lsRender; $(s).onchange = lsRender;
@@ -4392,7 +4458,7 @@ function lsRender() {
   const cls = val("#lsCls"), grp = val("#lsGrp"), rl = val("#lsRl"), reg = val("#lsReg");
   const geo = geoExpand(q);
   const rows = LS_DATA.rows.filter(r =>
-    (!LS_CTY || (r.cc || []).indexOf(LS_CTY) >= 0) &&
+    (!LS_CTY.length || (r.cc || []).some(c => LS_CTY.indexOf(c) >= 0)) &&
     (!cls || r.cls === cls) && (!grp || r.grp === grp) &&
     (!rl || r.rl === rl) && (!reg || r.reg === reg) &&
     (!q || (r.sp + " " + (r.v || "") + " " + r.cty + " " + r.grp + " " + (r.reg || ""))
@@ -4401,7 +4467,9 @@ function lsRender() {
 
   const showing = $("#lsShowing");
   if (showing) {
-    const ctyName = LS_CTY ? (LS_DATA.meta.cc_names || {})[LS_CTY] : "";
+    const ctyNames = LS_CTY.map(c => (LS_DATA.meta.cc_names || {})[c]).filter(Boolean);
+    const ctyName = ctyNames.length < 2 ? (ctyNames[0] || "")
+      : ctyNames.slice(0, -1).join(", ") + " and " + ctyNames[ctyNames.length - 1];
     showing.textContent =
       "Showing " + rows.length.toLocaleString() + " of "
       + LS_DATA.rows.length.toLocaleString() + " species"
@@ -4415,7 +4483,7 @@ function lsRender() {
       a.textContent = "show every country";
       a.onclick = e => {
         e.preventDefault();
-        LS_CTY = "";
+        LS_CTY = [];
         const u = new URLSearchParams(location.search);
         u.delete("country");
         const qs = u.toString();
