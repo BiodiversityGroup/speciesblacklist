@@ -1,13 +1,13 @@
 {
-"built": "2026-12-14",
+"built": "2026-12-15",
 "counts": {
-"stories": 226,
-"raw_items": 597,
-"with_species": 135,
-"distinct_species": 271,
-"distinct_species_firm": 54,
+"stories": 228,
+"raw_items": 599,
+"with_species": 136,
+"distinct_species": 272,
+"distinct_species_firm": 55,
 "multi_species_cards": 58,
-"with_image": 212,
+"with_image": 214,
 "syndicated": 89,
 "on_tbg_list": 35,
 "on_list_breakdown": {
@@ -15,9 +15,9 @@
 "on the Black List": 8
 },
 "undated": 0,
-"newest": "Sun, 13 Dec 2026",
+"newest": "Tue, 15 Dec 2026",
 "tracked_names": 8069,
-"image_local": 207,
+"image_local": 209,
 "archived": 146,
 "expected_finds": 1,
 "expected_species": [
@@ -25,6 +25,31 @@
 ]
 },
 "cards": [
+{
+"title": "Rediscovery and redescription of the holotype of Ichthyophis beddomei Peters, 1880 \u201c1879\u201d and a revised key to the Ichthyophis of peninsular India",
+"species": [
+"Ichthyophis beddomei"
+],
+"species_firm": [
+"Ichthyophis beddomei"
+],
+"on_list": "",
+"detail": "",
+"publisher": "Zootaxa",
+"date": "Tue, 15 Dec 2026",
+"ts": 1797246000,
+"first_seen": "2026-12-15",
+"link": "https://mapress.com/zt/article/view/zootaxa.5919.1.9",
+"image": "/rd-img/2f0a355823418432.jpg",
+"wayback": "",
+"desc": "Ichthyophis beddomei Peters, 1880 \u201c1879\u201d from the Western Ghats of peninsular India was the first Ichthyophis Fitzinger, 1826 from India to be described as a new species. The holotype of this species has been reported lost and there are no reports of it having",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
 {
 "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
 "species": [
@@ -223,6 +248,27 @@
 "link": "https://australian.museum/blog/amri-news/frog-rediscovered-booroolong/"
 }
 ],
+"top100": 0
+},
+{
+"title": "This Bird Was Thought Extinct for 300 Years, Until One Hit a Lighthouse - A-Z Animals",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "A-Z Animals",
+"date": "Wed, 18 Nov 2026",
+"ts": 1794988800,
+"first_seen": "2026-12-15",
+"link": "https://a-z-animals.com/blog/this-bird-was-thought-extinct-for-300-years-until-one-hit-a-lighthouse/",
+"image": "/rd-img/89027e16d18dc112.jpg",
+"wayback": "",
+"desc": "Learn how the Bermuda petrel disappeared for three centuries, only to be discovered again and given protection by scientists.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -1777,16 +1823,20 @@
 "publisher": "SciTechDaily",
 "date": "Sat, 25 Apr 2026",
 "ts": 1777100400,
-"first_seen": "2026-11-19",
+"first_seen": "2026-08-10",
 "link": "https://scitechdaily.com/scientists-stunned-after-finding-plant-thought-extinct-for-60-years/",
-"image": "/rd-img/0f6dc7eabd03d1df.jpg",
-"wayback": "http://web.archive.org/web/20260928093206/https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html",
-"desc": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+"image": "/rd-img/378fe96dccb976db.jpg",
+"wayback": "http://web.archive.org/web/20260209175711/https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years",
+"desc": "\u2018Extinct\u2019 Queensland plant rediscovered after 58 years A plant species presumed extinct in the wild has been rediscovered in northern Queensland\u2014thanks to a sharp-eyed observer, a smartpho",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 10,
 "also": [
+{
+"publisher": "scimex.org",
+"link": "https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years"
+},
 {
 "publisher": "The Independent",
 "link": "https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html"
@@ -1798,10 +1848,6 @@
 {
 "publisher": "InDaily South Australia",
 "link": "https://www.indailysa.com.au/news/just-in/2026/01/19/photo-leads-to-rediscovery-of-extinct-aussie-plant"
-},
-{
-"publisher": "Yahoo News Australia",
-"link": "https://au.news.yahoo.com/photo-leads-to-rediscovery-of-aussie-plant-species-almost-60-years-after-extinction-130150844.html"
 }
 ],
 "top100": 0
@@ -6267,6 +6313,7 @@
 "Heinrichia simplex": "Minahasa Shortwing",
 "Hibiscadelphus woodii": "Wood's Hibiscadelphus",
 "Hypsiglena unaocularus": "Clari\u00f3n nightsnake",
+"Ichthyophis beddomei": "Nilgherries Caecilian",
 "Lithobates sevosus": "Dusky Gopher Frog",
 "Lutra lutra": "Eurasian Otter",
 "Lutrogale perspicillata": "Smooth-coated Otter",
