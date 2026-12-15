@@ -32,13 +32,13 @@
    "src": "Lost Species/analysis/data/lindken/lindken_g_trends.json"
   },
   "cnc_fish_mammal_fraction": {
-   "t": "a seventh",
-   "v": "a seventh",
+   "t": "a sixth",
+   "v": "a sixth",
    "src": "C&C figures.json bc_fish_mammal_fraction: named money per ray-finned fish species over per mammal species, as words"
   },
   "cnc_mammal_fish_x": {
-   "t": "7x",
-   "v": 7.28064,
+   "t": "6x",
+   "v": 5.926384,
    "src": "C&C figures.json bc_mammal_fish_x: named money per mammal species over per ray-finned fish species, the default year"
   },
   "cnc_named_by_orgs": {
