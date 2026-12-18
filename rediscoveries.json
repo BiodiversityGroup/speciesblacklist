@@ -1,30 +1,51 @@
 {
-"built": "2026-12-16",
+"built": "2026-12-18",
 "counts": {
-"stories": 228,
-"raw_items": 601,
-"with_species": 136,
-"distinct_species": 272,
-"distinct_species_firm": 55,
+"stories": 230,
+"raw_items": 608,
+"with_species": 137,
+"distinct_species": 273,
+"distinct_species_firm": 56,
 "multi_species_cards": 58,
-"with_image": 214,
-"syndicated": 89,
+"with_image": 217,
+"syndicated": 92,
 "on_tbg_list": 35,
 "on_list_breakdown": {
 "on our lost-species list": 27,
 "on the Black List": 8
 },
 "undated": 0,
-"newest": "Tue, 15 Dec 2026",
+"newest": "Thu, 17 Dec 2026",
 "tracked_names": 8069,
-"image_local": 209,
-"archived": 147,
+"image_local": 212,
+"archived": 148,
 "expected_finds": 1,
 "expected_species": [
 "Nilopegamys plumbeus"
 ]
 },
 "cards": [
+{
+"title": "There's no way to 'de\u2011extinct' lost species\u2014and it distracts from the urgency of saving living ones",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Phys.org",
+"date": "Thu, 17 Dec 2026",
+"ts": 1797534000,
+"first_seen": "2026-12-18",
+"link": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
+"image": "/rd-img/2ac8b693b4d0541a.jpg",
+"wayback": "",
+"desc": "This week's announcement that U.S. biotech company Colossal Biosciences is setting up operations in New Zealand to focus on \"resurrecting\" the moa was again accompanied by promises that reviving long-lost species could have some biodiversity conservation benef",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
 {
 "title": "Rediscovery and redescription of the holotype of Ichthyophis beddomei Peters, 1880 \u201c1879\u201d and a revised key to the Ichthyophis of peninsular India",
 "species": [
@@ -441,7 +462,7 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 5,
+"outlets": 7,
 "also": [
 {
 "publisher": "Social News XYZ",
@@ -616,20 +637,16 @@
 "publisher": "New Scientist",
 "date": "Wed, 07 Oct 2026",
 "ts": 1791385273,
-"first_seen": "2026-10-08",
+"first_seen": "2026-08-31",
 "link": "https://www.newscientist.com/article/2590861-why-rediscovering-extinct-species-can-actually-be-a-bad-thing/",
-"image": "/rd-img/25e43637f5b271a5.jpg",
-"wayback": "http://web.archive.org/web/20251018175425/https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/",
-"desc": "Finding that long-lost plants and animals are still alive often isn\u2019t an unmitigated cause for celebration, says evolutionary biologist Aelys Humphreys. To get to grips with the true scale of species loss, we need to completely change how we think about extinc",
+"image": "/rd-img/0135710740ad6cf4.jpg",
+"wayback": "http://web.archive.org/web/20250908131753/https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032",
+"desc": "A number of breathtaking creatures have recently been rediscovered in the British Isles",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 4,
 "also": [
-{
-"publisher": "SciTechDaily",
-"link": "https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/"
-},
 {
 "publisher": "SussexWorld",
 "link": "https://www.sussexexpress.co.uk/read-this/extinct-species-rediscovered-in-uk-4125032"
@@ -637,6 +654,10 @@
 {
 "publisher": "news.uct.ac.za",
 "link": "https://www.news.uct.ac.za/article/-2019-11-15-extinct-plant-rediscovered-after-200-years"
+},
+{
+"publisher": "SciTechDaily",
+"link": "https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/"
 }
 ],
 "top100": 0
@@ -909,7 +930,7 @@
 "first_seen": "2026-09-11",
 "link": "https://www.discoverwildlife.com/animal-facts/reptiles/green-mamba-sao-tome",
 "image": "/rd-img/c74cb4f1ae9ac55c.jpg",
-"wayback": "",
+"wayback": "http://web.archive.org/web/20260831171447/https://www.discoverwildlife.com/animal-facts/reptiles/green-mamba-sao-tome",
 "desc": "Snake experts try to solve a 150-year-old mystery thanks to surprise discovery.",
 "citation": "",
 "kind": "",
@@ -1160,8 +1181,13 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
+"outlets": 2,
+"also": [
+{
+"publisher": "Mongabay",
+"link": "https://news.mongabay.com/short-article/rare-palm-tree-rediscovered-in-madagascar-after-nearly-100-years/"
+}
+],
 "top100": 0
 },
 {
@@ -3627,20 +3653,16 @@
 "publisher": "Island Conservation",
 "date": "Tue, 22 Jul 2025",
 "ts": 1753167600,
-"first_seen": "2026-08-25",
+"first_seen": "2026-08-10",
 "link": "https://www.islandconservation.org/rare-gecko-species-rediscovered-in-galapagos-following-island-restoration-success/",
-"image": "/rd-img/8dd6816cdcaa1e20.jpg",
-"wayback": "http://web.archive.org/web/20260104201604/https://www.goodnewsnetwork.org/tiny-gecko-species-once-thought-extinct-made-a-comeback-in-galapagos/",
-"desc": "Scientists confirmed the rediscovery of a tiny gecko species once thought extinct on R\u00e1bida Island in the Gal\u00e1pagos.",
+"image": "/rd-img/30aa50b69f4ffe5b.jpg",
+"wayback": "http://web.archive.org/web/20260812041457/https://www.islandconservation.org/rare-gecko-species-rediscovered-in-galapagos-following-island-restoration-success/",
+"desc": "A species once thought extinct just made its comeback. The Leaf-toed Gecko has been rediscovered on R\u00e1bida Island in the Gal\u00e1pagos, and a study just published in PLOS ONE confirms what our team has witnessed firsthand: island restoration works.",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 3,
+"outlets": 2,
 "also": [
-{
-"publisher": "Nature",
-"link": "https://www.nature.com/articles/s41598-017-11516-2"
-},
 {
 "publisher": "Good News Network",
 "link": "https://www.goodnewsnetwork.org/tiny-gecko-species-once-thought-extinct-made-a-comeback-in-galapagos/"
@@ -5948,6 +5970,36 @@
 "top100": 0
 },
 {
+"title": "Identification of Genetically Important Individuals of the Rediscovered Floreana Gal\u00e1pagos Giant Tortoise (Chelonoidis elephantopus) Provides Founders for Species Restoration Program | Scientific Reports",
+"species": [
+"Typhlocaris lethaea"
+],
+"species_firm": [
+"Typhlocaris lethaea"
+],
+"on_list": "",
+"detail": "",
+"publisher": "Nature",
+"date": "Wed, 13 Sep 2017",
+"ts": 1505286000,
+"first_seen": "2026-08-25",
+"link": "https://www.nature.com/articles/s41598-017-11516-2",
+"image": "/rd-img/bb616e66811e5fb7.jpg",
+"wayback": "",
+"desc": "Benghazi \u2013 A scientific report published by the British website \"Bio Engineering\" announced the rediscovery of a rare blind cave shrimp, Typhlocaris lethaea, in",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 2,
+"also": [
+{
+"publisher": "Libya Update News",
+"link": "https://libyaupdate.com/scientific-report-blind-shrimp-rediscovered-in-benghazi-caves-after-a-century-warnings-issued-over-its-habitat/"
+}
+],
+"top100": 0
+},
+{
 "title": "Still here: Night Parrot rediscovery in WA raises questions for mining",
 "species": [],
 "species_firm": [],
@@ -6089,14 +6141,19 @@
 "ts": 1460831863,
 "first_seen": "2026-08-25",
 "link": "https://news.mongabay.com/2014/01/the-smoothtooth-blacktip-shark-and-four-other-species-rediscovered-in-markets/",
-"image": "",
+"image": "/rd-img/41685c90568d0751.jpg",
 "wayback": "",
 "desc": "Scientific American magazine recently ran an article on the rediscovery of the smoothtooth blacktip shark (Carcharhinus leiodon) in a Kuwaiti fish market. Believed extinct for over 100 years, the smoothtooth had not been seen since the naturalist Wilhelm Hein ",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
+"outlets": 2,
+"also": [
+{
+"publisher": "Phys.org",
+"link": "https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html"
+}
+],
 "top100": 0
 },
 {
