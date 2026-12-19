@@ -1,8 +1,8 @@
 {
-"built": "2026-12-18",
+"built": "2026-12-19",
 "counts": {
 "stories": 230,
-"raw_items": 608,
+"raw_items": 609,
 "with_species": 137,
 "distinct_species": 273,
 "distinct_species_firm": 56,
@@ -1181,13 +1181,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Mongabay",
-"link": "https://news.mongabay.com/short-article/rare-palm-tree-rediscovered-in-madagascar-after-nearly-100-years/"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -2671,8 +2666,13 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
+"outlets": 2,
+"also": [
+{
+"publisher": "Why Evolution Is True",
+"link": "https://whyevolutionistrue.com/2026/01/03/caturday-felid-trifecta-species-of-cat-thought-extinct-is-rediscovered-amsterdam-builds-tiny-staircases-to-help-fallen-cats-get-out-of-canals-why-do-cats-sleep-on-their-left-sides-with-a-poll-a/"
+}
+],
 "top100": 0
 },
 {
