@@ -1,8 +1,8 @@
 {
-"built": "2026-12-22",
+"built": "2026-12-23",
 "counts": {
 "stories": 228,
-"raw_items": 611,
+"raw_items": 612,
 "with_species": 136,
 "distinct_species": 273,
 "distinct_species_firm": 55,
@@ -397,11 +397,15 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 8,
+"outlets": 9,
 "also": [
 {
 "publisher": "Yahoo",
 "link": "https://www.yahoo.com/news/science/articles/species-thought-lost-40-years-171208740.html"
+},
+{
+"publisher": "IFLScience",
+"link": "https://www.iflscience.com/long-lost-firefly-rediscovered-after-43-years-when-scientists-spotted-its-telltale-flashes-in-a-delaware-meadow-85519"
 },
 {
 "publisher": "Re:wild",
@@ -410,10 +414,6 @@
 {
 "publisher": "Conservation news",
 "link": "https://news.mongabay.com/2026/11/a-lost-firefly-species-flashes-back-into-view-in-the-us/"
-},
-{
-"publisher": "People.com",
-"link": "https://people.com/firefly-lost-to-science-rediscovered-in-nature-preserve-in-delaware-12190438"
 }
 ],
 "top100": 0
