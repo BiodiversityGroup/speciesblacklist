@@ -48,19 +48,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "@type": "Dataset",
   "name": "The Species Black List",
   "alternateName": "Data Deficient and unassessed vertebrates, ranked by geographic restriction",
-  "description": "A list of 3,031 vertebrate species recorded as Data Deficient by the IUCN Red List (v2026-1) and 31 never assessed, each ranked by the severity of geographic restriction reported in Richardson (2023). The ranking is validated against 108 species independently reassessed by IUCN: the high-restriction stratum proved threatened at 52.6% versus 20.2% for the remainder (Fisher exact p=0.0075). Not a Red List assessment; a prioritized research agenda.",
+  "description": "Vertebrate species that the IUCN Red List (v2026-2) records as Data Deficient or has never assessed, each ranked by the severity of geographic restriction reported in Richardson (2023). The ranking is tested against the species IUCN has since reassessed independently; the current counts and results are on the Methods page. Not a Red List assessment; a prioritized research agenda.",
   "url": "https://speciesblacklist.org/",
   "keywords": ["extinction risk","IUCN Red List","Data Deficient","conservation prioritization","vertebrates","biodiversity assessment gap","Criterion B"],
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": {"@type": "Organization", "name": "The Biodiversity Group",
               "url": "https://biodiversitygroup.org"},
   "isBasedOn": [
-    {"@type": "Dataset", "name": "The IUCN Red List of Threatened Species, Version 2026-1",
-     "description": "The global authority on the extinction risk of animal, fungus and plant species, maintained by the International Union for Conservation of Nature since 1964. Version 2026-1 is the release from which the Data Deficient and never-assessed vertebrate cohorts in this list were drawn.",
-     "url": "https://www.iucnredlist.org", "identifier": "https://doi.org/10.15468/0qnb58",
+    {"@type": "Dataset", "name": "The IUCN Red List of Threatened Species, Version 2026-2",
+     "description": "The global authority on the extinction risk of animal, fungus and plant species, maintained by the International Union for Conservation of Nature since 1964. Version 2026-2 is the release from which the Data Deficient and never-assessed vertebrate cohorts in this list were drawn.",
+     "url": "https://www.iucnredlist.org",
      "creator": {"@type": "Organization", "name": "International Union for Conservation of Nature",
                  "url": "https://www.iucn.org"},
-     "license": "https://creativecommons.org/licenses/by/4.0/"},
+     "license": "https://www.iucnredlist.org/terms/terms-of-use"},
     {"@type": "Book", "name": "Threatened and Recently Extinct Vertebrates of the World: A Biogeographic Approach",
      "author": {"@type": "Person", "name": "Matthew Richardson"},
      "publisher": {"@type": "Organization", "name": "Cambridge University Press"},
@@ -1991,8 +1991,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <footer><div class="wrap">
   <p><strong>Cite the underlying data as:</strong> IUCN (2026). The IUCN Red List of
-    Threatened Species. Version 2026&#8209;1. iucnredlist.org.
-    doi:10.15468/0qnb58, accessed via GBIF.org. IUCN Red List Terms of Use apply.</p>
+    Threatened Species. Version 2026&#8209;2. iucnredlist.org.
+    Accessed through the IUCN Red List API, December 2026. IUCN Red List Terms of Use apply.</p>
   <p>Species accounts derive from Richardson, M. (2023) <em>Threatened and Recently
     Extinct Vertebrates of the World</em>, Cambridge University Press.</p>
   <p><strong>Found an error? Please tell us.</strong> This list makes checkable claims
@@ -2214,7 +2214,13 @@ function showView(name, push) {
   // filter set their filter AFTER calling this.
   if (name === "register" && DATA) resetFilters();
   // A hidden canvas has no width, so the map can only be drawn once visible.
-  if (name === "map") ensureMap().then(ok => { if (ok) drawMap(); });
+  /* DEFERRED, like the home map below (2026-12-11). The boot call to showView sits above
+     `let MAP`, so calling ensureMap synchronously read MAP in its temporal dead zone: every
+     direct load of /map/ logged "Cannot access 'MAP' before initialization" as an uncaught
+     rejection, and the map appeared only because boot()'s second showView call drew it.
+     ensureMap shares one load, so the two calls neither fetch twice nor wire the controls
+     twice. */
+  if (name === "map") setTimeout(() => ensureMap().then(ok => { if (ok) drawMap(); }), 0);
   /* DEFERRED, and it has to be. This function is called at boot from a line that sits
      ABOVE `let MAP`, and ensureHomeMap reads MAP. A synchronous read there is inside the
      temporal dead zone, throws, and kills the rest of the script -- exactly the failure
@@ -2823,11 +2829,9 @@ function paintHeat(cv, data, opts) {
   const places = data.places.filter(p => valueOf(p) > 0);
 
   /* COUNTRY SHADING, drawn over the land and under the circles.
-     Places that name a country colour that country's polygon. The rest keep a circle,
-     because 63 of the 209 are islands inside a country (Luzon, Java, Sulawesi), sub-national
-     forms, or not countries at all (Lake Victoria, Oceania) -- and rolling Luzon up into the
-     Philippines would erase the one thing this map is best at, which is showing that a
-     species sits on a single island. 146 places shade, covering 2,099 of 2,274 records.
+     Places that name a country colour that country's polygon. The rest keep a circle: since
+     2026-10-16 every place is a country or a territory, so a circle is one the outline file
+     does not carry (the Azores, Tuvalu), never an island inside a country.
 
      Ramp is the register's own tier colours, light to dark, because this is a magnitude and
      a magnitude gets one hue. */
@@ -3067,8 +3071,14 @@ function attachHeatZoom(sel, view, redraw, ids) {
    pointer, so adding the second map needed no second handler. */
 (function heatHover() {
   const MAPS = [
+    /* clsWords: the list's own names for the four classes (LS_CLS), in lower case. The
+       card used to pluralise the data keys, which read "32 losts · 10 rediscovereds · 4
+       unclassifieds" (Scott, 2026-12-11: reword). The new-species map keeps the plural
+       rule, which suits its keys ("96 reptiles"). */
     {cv: "#lostCanvas", tip: "#lostTip", geom: () => lostGeom, noun: "lost species",
-     list: "/lost-species-list/", view: lostView},
+     list: "/lost-species-list/", view: lostView,
+     clsWords: {"lost": "lost", "long-lost": "long lost", "unclassified": "undated",
+                "rediscovered": "found again"}},
     {cv: "#nsCanvas", tip: "#nsTip", geom: () => nsGeom,
      noun: "species described since 2015 and never assessed"},
   ];
@@ -3130,7 +3140,8 @@ function attachHeatZoom(sel, view, redraw, ids) {
                     .map(([k, v]) => `${k} ${v}`).join(" &middot; ");
       const shown = (h.val === undefined ? p.n : h.val).toLocaleString();
       const cls = Object.entries(p.cls || {}).sort((a, b) => b[1] - a[1])
-                    .map(([k, v]) => `${v} ${k}${v === 1 ? "" : "s"}`).join(" &middot; ");
+                    .map(([k, v]) => `${v} ${(m.clsWords && m.clsWords[k])
+                                              || k + (v === 1 ? "" : "s")}`).join(" &middot; ");
       t.innerHTML = `<strong>${p.place}</strong> &middot; ${shown} ${m.noun}`
         + (cls && !m.hideClass ? `<br>${cls}` : "")
         + (grp ? `<br>${grp}` : "")
@@ -3931,7 +3942,7 @@ function ntRender() {
     // r.type (the exact type locality) is deliberately absent from the public payload,
     // so it is not searchable here either -- see the note in the view.
     // r.v, the common name, is searched as well. It is the thing a non-specialist will
-    // type, and it was the whole point of harvesting 1,899 of them.
+    // type, and it was the whole point of harvesting them.
     (!q || (r.sp + " " + (r.v || "") + " " + r.fam + " " + r.dist)
              .toLowerCase().includes(q)));
 
@@ -4133,7 +4144,7 @@ function lsRender() {
     ? "<span style='color:var(--ink-3)'>not recorded</span>"
     : (r.prec === "decade" ? String(r.last - 5) + "s"
       : r.prec === "century" ? String(Math.floor((r.last - 50) / 100) + 1) + "th c."
-      : String(r.last));
+      : String(r.last)) + (r.unc ? " (unconfirmed)" : "");
   /* The chip reuses the register's colour classes so the two tables read as one system:
      A is the most restricted swatch there and long-lost is the gravest state here. */
   const chip = r => LS_CLS[r.cls]
@@ -4163,11 +4174,17 @@ function lsRender() {
       + "<th>Country</th></tr></thead><tbody>"
       + rows.slice(0, CAP).map(r => "<tr>"
         + "<td>" + (r.v ? '<span class="ntcn">' + esc(r.v) + "</span>" : "")
-          + "<i>" + esc(r.sp) + "</i>" + rdflag(r) + "</td>"
+          /* The name opens the species' page when it has one (2026-12-11): the builder writes
+             `page` only for pages this build makes, so a link never lands on a 404. */
+          + (r.page ? '<a href="/species/' + encodeURIComponent(r.page) + '/"><i>' + esc(r.sp) + "</i></a>"
+                    : "<i>" + esc(r.sp) + "</i>") + rdflag(r) + "</td>"
         + "<td>" + (esc(r.grp) || dash) + "</td>"
         + '<td class="ntfine">' + when(r) + "</td>"
         + "<td>" + chip(r) + "</td>"
-        + '<td class="ntfine">' + (esc(r.rl) || dash) + "</td>"
+        /* exy: an Extinct listing from 2000 or earlier with no assessment text (Scott, 2026-12-19).
+           The status shown is IUCN's own, with what stands behind it. */
+        + '<td class="ntfine">' + (r.exy ? "Extinct (" + r.exy + " listing, no assessment text)"
+                                         : (esc(r.rl) || dash)) + "</td>"
         + '<td class="ntdist clip" title="' + esc(r.cty) + '"><span class="clipin">'
           + (esc(r.cty) || dash) + "</span></td>"
         + "</tr>").join("")
@@ -4980,13 +4997,13 @@ function boot() {
     const R = v.by_realm;
     if (R && R.non_oceanic && R.oceanic) {
       $("#realmprose").innerHTML = `<p>So it was tested. Dropping the Oceanic realm from the
-        labeled set does not weaken the result, it sharpens it: the priority stratum comes
+        labeled set leaves the result standing: the priority stratum comes
         out threatened at <strong>${R.non_oceanic.high_rate}%</strong>
         (${R.non_oceanic.high_k}/${R.non_oceanic.high_n}) against
         <strong>${R.non_oceanic.low_rate}%</strong> for the rest, an odds ratio of
         <strong>${R.non_oceanic.odds_ratio}</strong> where the full set gives
         ${R.all.odds_ratio}.</p>
-        <p>Inside the Oceanic realm alone there is no signal at all:
+        <p>Inside the Oceanic realm alone there is no measurable signal:
         ${R.oceanic.high_rate}% against ${R.oceanic.low_rate}%, odds ratio
         ${R.oceanic.odds_ratio}, <code>p = ${R.oceanic.p}</code>.</p>
         <p>That last figure rests on
@@ -5023,8 +5040,8 @@ function boot() {
   /* --- counts ---
      THE LEAD TILE IS THE REGISTER'S SIZE, NOT THE SIZE OF THE PROBLEM. It briefly read
      "species with no usable risk category", which is wrong by a wide margin and is exactly
-     the mistake this project has a rule against: IUCN v2026-1 alone holds 8,659 Data
-     Deficient vertebrates, and the never-assessed count is larger still and genuinely
+     the mistake this project has a rule against: the Red List alone holds thousands more Data
+     Deficient vertebrates (meta.counts.iucn_dd_vertebrates), and the never-assessed count is larger still and genuinely
      unknown (the separate new-species work found 1,729 reptiles and 974 amphibians
      described since 2015, and a checklist comparison leaves thousands of reptiles with no
      global Red List assessment: figures.json rdb_reptiles_no_global_assessment). Label a
@@ -5082,9 +5099,9 @@ function boot() {
     <div class="axis"><span>0%</span><span>40%</span><span>80%</span></div>
     <p class="blegend"><i></i> vertical rule marks the rate for data-sufficient
       vertebrates of the same classes, ${v.baseline_matched.rate}%</p>`;
-  $("#pstat").innerHTML = `Fisher exact two-sided <code>p = ${v.p}</code>,
+  $("#pstat").innerHTML = `Fisher exact two-sided <code>p ${v.p < 0.0001 ? "&lt; 0.0001" : "= " + v.p}</code>,
     odds ratio <code>${v.odds_ratio}</code>. Bars show 95% confidence intervals;
-    they overlap only slightly, and the priority group is about
+    ${v.high.lo > v.low.hi ? "they do not overlap" : "they overlap only slightly"}, and the priority group is about
     <strong>${(v.high.rate / v.low.rate).toFixed(1)}&times;</strong> more likely to prove threatened.`;
 
   /* WHAT THE RATES IMPLY, with a genuine interval. Stratified: each tier band carries the
@@ -5147,7 +5164,7 @@ function boot() {
     </${clickable ? "button" : "div"}>`;
   };
 
-  const withLoc = DATA.species.filter(s => s.s).length;
+  const withLoc = DATA.species.filter(s => s.s || s.sw).length;
   const inlineN = DATA.species.filter(s => s.sk === "inline").length;
   $("#sitesCoverage").innerHTML =
     `Coverage: <strong style="color:var(--ink-2)">${withLoc.toLocaleString()}</strong>
@@ -5473,7 +5490,7 @@ function hitTest(ev) {
 let fqPool = [], fqAt = 0;
 function startFeature() {
   fqPool = DATA.species.filter(s =>
-    s.t === 5 && s.e && s.e.length > 60 && s.e.length < 210 && s.v);
+    s.t === 5 && s.e && s.e.length > 60 && s.e.length < 210 && s.v && !s.cty);
   if (!fqPool.length) { $("#feature").hidden = true; return; }
   showFeature();
   const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -5689,7 +5706,14 @@ function wireHomeMap() {
   cv.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
 }
 
-async function ensureMap() {
+/* One load of map.json and geo.json, shared by every caller; a failed load may be retried. */
+function ensureMap() {
+  if (!ensureMap.p) ensureMap.p = loadMap().then(ok => { if (!ok) ensureMap.p = null; return ok; },
+                                                 e => { ensureMap.p = null; throw e; });
+  return ensureMap.p;
+}
+
+async function loadMap() {
   if (MAP) return true;
   try {
     MAP = await getJSON(stamped("/map.json"));
@@ -5716,14 +5740,15 @@ async function ensureMap() {
   const ck = GEO ? GEO.check : {};
   $("#mapCaveat").innerHTML = GEO ? `Locality points are gazetteer lookups of the
     place names in the register, each then measured against the GBIF records of the
-    species that sit there. <strong>${ck.validated || 0}</strong> agree and are
+    species that sit there. <strong>${Object.values(GEO.localities).filter(v => v.check === "validated").length}</strong> agree and are
     plotted; <strong>${ck.contradicted || 0}</strong> disagreed by more than
     ${GEO.threshold_km}&nbsp;km and are discarded. "Congo River" first resolved to a
     real river of that name in Sierra Leone, about 3,500&nbsp;km from the Congo records, and passed a
     type check as river/river; it was later recovered by asking the gazetteer only about
-    the basin the fish live in. <strong>${ck.unverified || 0}</strong> have no species
+    the basin the fish live in. <strong>${Object.values(GEO.localities).filter(v => v.check === "unverified").length}</strong> have no species
     with records to check against, so they cannot be verified either way; those are
-    off by default.` : "";
+    off by default.${GEO.withheld_places ? ` The ${GEO.withheld_places.toLocaleString()} places
+    named only for lost species are left off: lost species are given to country only.` : ""}` : "";
   const st = MAP.stats;
   $("#mapLayers").innerHTML = [
     ["all", "All tiers", st.species_mapped],
@@ -5745,7 +5770,9 @@ async function ensureMap() {
      ${st.species_total.toLocaleString()} species have at least one record with map
      coordinates, plotted from <strong>${st.points.toLocaleString()}</strong> points
      (capped at ${st.max_points_per_species} per species so well-collected species
-     cannot dominate the surface).
+     cannot dominate the surface).${st.withheld_lost_species ? ` The
+     ${st.withheld_lost_species.toLocaleString()} lost species among them are not plotted:
+     lost species are given to country only.` : ""}
      <strong>${st.species_unmapped.toLocaleString()}</strong> species have none at
      all — no coordinates exist for them anywhere in GBIF, which makes them the least
      visible of an already invisible group.`;
@@ -6056,7 +6083,7 @@ function sortRows(arr) {
                               || a.n.localeCompare(b.n));
   }
   const num = SORT_NUMERIC.has(sortKey);
-  const val = s => sortKey === "name" ? (s.v || s.n) : s[sortKey];
+  const val = s => sortKey === "name" ? (s.v || s.n) : sortKey === "s" ? (s.s || s.cty) : s[sortKey];
   return arr.sort((a, b) => {
     const x = val(a), y = val(b);
     const xe = x === undefined || x === null || x === "";
@@ -6101,6 +6128,7 @@ function apply() {
        species differ that way. */
     (!q || s.n.toLowerCase().includes(q) || (s.v || "").toLowerCase().includes(q)
         || (s.s || "").toLowerCase().includes(q)
+        || (s.cty || "").toLowerCase().includes(q)
         || (s.iucn || "").toLowerCase().includes(q)));
   sortRows(rows);
   markSortHeaders();
@@ -6130,7 +6158,9 @@ function draw(append) {
       <td style="font-family:var(--sans);font-size:.82rem;color:var(--ink-2)">${esc(s.c)}</td>
       <td><span class="tierchip t${s.t}" title="${esc(DATA.tiers[s.t])}">${s.t}</span></td>
       <td style="font-family:var(--sans);font-size:.82rem;color:var(--ink-2)">${esc(s.b)}</td>
-      <td style="font-family:var(--sans);font-size:.82rem;color:var(--ink-2)">${esc(s.s || "—")}</td>
+      <td style="font-family:var(--sans);font-size:.82rem;color:var(--ink-2)">${s.cty
+        ? `<span title="On the Lost Species List: given to country only">${esc(s.cty)}</span>`
+        : esc(s.s || "—")}</td>
       <td style="font-family:var(--sans);font-size:.82rem;color:var(--ink-2)">${esc(s.r || "—")}</td>
       <td style="font-family:var(--sans);font-size:.82rem;color:var(--ink-2);white-space:nowrap">${
         s.dds ? `${s.dds} <span style="color:var(--ink-3)">(${s.ddy}\u00a0yr${
@@ -6206,13 +6236,18 @@ function toggle(tr) {
   if (s.pa) flags.push("locality includes a protected area");
   if (s.thr.length) flags.push("threats named at locality: " + s.thr.join(", "));
   tr.insertAdjacentHTML("afterend", `<tr class="detail"><td colspan="7">
-    <p class="quote">${esc(s.e)}</p>
+    <p class="quote">${esc(s.e)}</p>${s.cty ? `
+    <p style="font-family:var(--sans);font-size:.78rem;color:var(--ink-3);margin:.2rem 0 .6rem">Reworded
+      from Richardson (2023) to name no place below country: this species is on the
+      <a href="/lost-species-list/?q=${encodeURIComponent(s.n)}">Lost Species List</a>, which gives
+      the country, never the site.</p>` : ""}
     <div class="kv">
       <div><span>Scientific name</span><i class="sci">${esc(s.n)}</i></div>
       <div><span>As IUCN records it</span><i class="sci">${esc(s.iucn)}</i></div>
       <div><span>Status</span>${s.l === "ne" ? "Never assessed" : "Data Deficient"}</div>
       <div><span>Restriction tier</span>${s.t} — ${esc(s.b)}</div>
-      <div><span>Locality</span>${esc(s.s || "not specified")}</div>
+      ${s.cty ? `<div><span>Country</span>${esc(s.cty)}</div>`
+              : `<div><span>Locality</span>${esc(s.s || "not specified")}</div>`}
       <!-- The permanent, shareable, crawlable address for this record. The register table
            is built in JS, so before these pages existed a crawler fetching /the-black-list/
            got nav and footer and not one of the 3,062 names. -->

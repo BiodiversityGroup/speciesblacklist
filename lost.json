@@ -12904,39 +12904,39 @@
 ]
 ],
 "meta": {
-"n_species": 2033,
-"n_mapped": 2025,
-"n_unmapped": 8,
-"n_places": 160,
+"n_species": 1985,
+"n_mapped": 1983,
+"n_unmapped": 2,
+"n_places": 157,
 "compiled": "January 2023",
 "nomenclature": "Long & Rodriguez 2022, Oryx 56(4)",
 "by_class": {
-"long-lost": 1009,
-"lost": 736,
-"unclassified": 138,
-"rediscovered": 150
+"lost": 786,
+"unclassified": 123,
+"rediscovered": 290,
+"long-lost": 786
 },
 "by_group": {
-"Snails & slugs": 108,
-"Reptile": 570,
-"Fish": 335,
-"Insect": 198,
-"Bird": 54,
-"Flowering plants": 123,
+"Snails & slugs": 160,
+"Reptile": 567,
+"Fish": 252,
+"Insect": 203,
+"Bird": 47,
+"Flowering plants": 122,
 "Orchids": 42,
 "Crustaceans": 37,
-"Amphibian": 312,
-"Arachnids": 72,
-"Plant - Trees & Shrubs": 57,
-"Mammal": 64,
-"Plant - Mosses": 3,
+"Amphibian": 304,
+"Arachnids": 71,
+"Plant - Trees & Shrubs": 56,
+"Mammal": 63,
+"Plant - Mosses": 2,
 "Plant - Grasses & Sedges": 12,
 "Plant - Aquatic plant": 10,
 "Plant - Ferns": 8,
 "Cartilaginous Fish (sharks, rays, skates, and chimaeras)": 2,
 "Wingless Arthropods": 2,
 "Plant - Cactus": 2,
-"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 8,
+"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 9,
 "Millipede": 3,
 "Centipede": 2,
 "Coral": 5,
@@ -12945,24 +12945,26 @@
 },
 "by_redlist": {
 "CR(PE)": 675,
-"CR": 207,
-"DD": 474,
+"CR": 195,
+"DD": 475,
 "EN": 108,
-"LC": 215,
-"not in IUCN index": 188,
-"VU": 58,
-"NT": 24,
-"NE": 84
+"LC": 153,
+"not in IUCN index": 146,
+"VU": 59,
+"NT": 22,
+"NE": 84,
+"CR(PEW)": 9,
+"EX": 59
 },
-"oldest_record": 1790,
-"median_last": 1966,
-"n_dated": 1814,
-"n_1800s": 245,
+"oldest_record": 1796,
+"median_last": 1975,
+"n_dated": 1779,
+"n_1800s": 189,
 "by_date_precision": {
-"year": 1721,
-"none": 191,
-"decade": 93,
-"century": 24,
+"year": 1700,
+"none": 181,
+"decade": 79,
+"century": 21,
 "never": 4
 }
 },
@@ -12971,27 +12973,27 @@
 "place": "Brazil",
 "lat": -10.333,
 "lon": -53.2,
-"n": 269,
+"n": 188,
 "grp": {
-"Fish": 185,
-"Amphibian": 47,
-"Reptile": 20,
+"Fish": 107,
+"Amphibian": 44,
+"Reptile": 19,
 "Bird": 6,
-"Insect": 4
+"Insect": 5
 },
 "cls": {
-"long-lost": 232,
-"lost": 31,
-"unclassified": 5,
+"long-lost": 99,
+"lost": 85,
+"unclassified": 3,
 "rediscovered": 1
 },
 "rl": {
-"LC": 123,
-"DD": 47,
-"CR(PE)": 31,
-"EN": 22,
-"not in IUCN index": 22,
-"CR": 11
+"LC": 61,
+"DD": 44,
+"CR(PE)": 32,
+"EN": 20,
+"CR": 15,
+"not in IUCN index": 6
 },
 "examples": [
 "Amphisbaena absaberi",
@@ -13009,25 +13011,25 @@
 "place": "Ecuador",
 "lat": -1.34,
 "lon": -79.367,
-"n": 114,
+"n": 111,
 "grp": {
-"Amphibian": 36,
-"Flowering plants": 30,
+"Amphibian": 34,
+"Flowering plants": 29,
 "Snails & slugs": 12,
 "Plant - Trees & Shrubs": 7,
 "Plant - Aquatic plant": 6
 },
 "cls": {
-"long-lost": 52,
-"lost": 45,
+"lost": 52,
+"long-lost": 42,
 "unclassified": 12,
 "rediscovered": 5
 },
 "rl": {
-"CR(PE)": 83,
-"not in IUCN index": 9,
+"CR(PE)": 87,
 "DD": 7,
-"CR": 7,
+"not in IUCN index": 5,
+"CR": 4,
 "EN": 4,
 "NE": 4
 },
@@ -13056,15 +13058,15 @@
 "Insect": 7
 },
 "cls": {
-"long-lost": 44,
-"lost": 30,
+"long-lost": 38,
+"lost": 36,
 "rediscovered": 19,
 "unclassified": 7
 },
 "rl": {
 "CR(PE)": 31,
-"DD": 22,
-"CR": 11,
+"DD": 24,
+"CR": 12,
 "EN": 11,
 "VU": 9,
 "NE": 8
@@ -13080,6 +13082,43 @@
 ]
 },
 {
+"place": "Indonesia",
+"lat": -2.483,
+"lon": 117.89,
+"n": 94,
+"grp": {
+"Reptile": 61,
+"Fish": 15,
+"Mammal": 9,
+"Bird": 2,
+"Insect": 2
+},
+"cls": {
+"long-lost": 48,
+"lost": 37,
+"unclassified": 9
+},
+"rl": {
+"DD": 44,
+"CR(PE)": 15,
+"LC": 14,
+"EN": 6,
+"CR": 5,
+"VU": 3
+},
+"examples": [
+"Adrianichthys kruyti",
+"Babirusa babyrousa",
+"Barbodes microps",
+"Barbonymus platysoma"
+],
+"oldest": 1855,
+"cc": "Indonesia",
+"iso": [
+"IDN"
+]
+},
+{
 "place": "Tanzania",
 "lat": -6.525,
 "lon": 35.788,
@@ -13092,8 +13131,8 @@
 "Plant - Trees & Shrubs": 4
 },
 "cls": {
-"lost": 50,
-"long-lost": 39,
+"lost": 58,
+"long-lost": 31,
 "rediscovered": 4
 },
 "rl": {
@@ -13117,49 +13156,42 @@
 ]
 },
 {
-"place": "Indonesia",
-"lat": -2.483,
-"lon": 117.89,
-"n": 90,
+"place": "United States (Hawaii)",
+"lat": 19.594,
+"lon": -155.428,
+"n": 89,
 "grp": {
-"Reptile": 56,
-"Fish": 15,
-"Mammal": 9,
-"Bird": 3,
-"Insect": 2
+"Flowering plants": 42,
+"Snails & slugs": 35,
+"Insect": 4,
+"Plant - Grasses & Sedges": 3,
+"Plant - Trees & Shrubs": 2
 },
 "cls": {
-"long-lost": 47,
-"lost": 35,
-"unclassified": 8
+"long-lost": 71,
+"lost": 16,
+"rediscovered": 2
 },
 "rl": {
-"DD": 43,
-"CR(PE)": 16,
-"LC": 12,
-"EN": 6,
-"CR": 5,
-"not in IUCN index": 3
+"EX": 39,
+"not in IUCN index": 20,
+"NE": 20,
+"CR(PE)": 8,
+"CR(PEW)": 2
 },
-"examples": [
-"Adrianichthys kruyti",
-"Babirusa babyrousa",
-"Barbodes microps",
-"Barbonymus platysoma"
-],
-"oldest": 1855,
-"cc": "Indonesia",
+"oldest": 1850,
+"cc": "United States of America",
 "iso": [
-"IDN"
+"USA"
 ]
 },
 {
 "place": "Colombia",
 "lat": 4.1,
 "lon": -72.909,
-"n": 90,
+"n": 89,
 "grp": {
-"Amphibian": 66,
+"Amphibian": 65,
 "Reptile": 12,
 "Insect": 3,
 "Fish": 2,
@@ -13167,17 +13199,17 @@
 },
 "cls": {
 "lost": 70,
-"long-lost": 16,
+"long-lost": 15,
 "rediscovered": 3,
 "unclassified": 1
 },
 "rl": {
-"CR(PE)": 40,
-"CR": 26,
+"CR(PE)": 41,
+"CR": 24,
 "DD": 17,
 "EN": 2,
-"not in IUCN index": 2,
-"LC": 1
+"LC": 1,
+"VU": 1
 },
 "examples": [
 "Allobates ranoides",
@@ -13204,17 +13236,16 @@
 "Fish": 6
 },
 "cls": {
-"lost": 38,
-"long-lost": 28,
+"lost": 41,
+"long-lost": 25,
 "unclassified": 3
 },
 "rl": {
 "CR(PE)": 34,
-"DD": 13,
-"CR": 8,
-"NE": 7,
-"VU": 4,
-"LC": 2
+"DD": 14,
+"NE": 8,
+"CR": 7,
+"VU": 5
 },
 "examples": [
 "Abronia mitchelli",
@@ -13229,56 +13260,27 @@
 ]
 },
 {
-"place": "United States (Hawaii)",
-"lat": 19.594,
-"lon": -155.428,
-"n": 54,
-"grp": {
-"Flowering plants": 42,
-"Plant - Trees & Shrubs": 3,
-"Plant - Grasses & Sedges": 3,
-"Bird": 3,
-"Plant - Ferns": 2
-},
-"cls": {
-"long-lost": 40,
-"lost": 11,
-"rediscovered": 3
-},
-"rl": {
-"not in IUCN index": 20,
-"NE": 20,
-"CR(PE)": 12,
-"CR": 2
-},
-"oldest": 1850,
-"cc": "United States of America",
-"iso": [
-"USA"
-]
-},
-{
 "place": "Australia",
 "lat": -24.776,
 "lon": 134.755,
-"n": 51,
+"n": 53,
 "grp": {
-"Reptile": 32,
+"Reptile": 34,
 "Fish": 12,
 "Amphibian": 2,
 "Insect": 2
 },
 "cls": {
-"lost": 39,
+"lost": 41,
 "long-lost": 7,
 "unclassified": 5
 },
 "rl": {
-"DD": 19,
+"DD": 20,
 "LC": 15,
-"EN": 5,
-"CR(PE)": 4,
-"CR": 3
+"CR": 4,
+"EN": 4,
+"CR(PE)": 4
 },
 "examples": [
 "Idiotropiscis larsonae (formerly Acentronura larsonae)",
@@ -13296,30 +13298,29 @@
 "place": "India",
 "lat": 22.351,
 "lon": 78.668,
-"n": 50,
+"n": 49,
 "grp": {
-"Reptile": 16,
+"Reptile": 15,
 "Amphibian": 14,
 "Fish": 6,
 "Insect": 3,
 "Arachnids": 3
 },
 "cls": {
-"long-lost": 27,
-"lost": 16,
+"long-lost": 25,
+"lost": 17,
 "unclassified": 7
 },
 "rl": {
-"DD": 23,
-"not in IUCN index": 8,
+"DD": 25,
 "CR": 7,
 "CR(PE)": 6,
+"not in IUCN index": 5,
 "NE": 2,
 "EN": 2
 },
 "examples": [
 "Argyrogena vittacaudata",
-"Asymblepharus tragbulense",
 "Asymblepharus tragbulensis",
 "Barkudia insularis"
 ],
@@ -13330,24 +13331,95 @@
 ]
 },
 {
-"place": "Saint Helena",
-"lat": -15.969,
-"lon": -5.713,
-"n": 44,
+"place": "United States",
+"lat": 39.784,
+"lon": -100.446,
+"n": 47,
 "grp": {
-"Insect": 38,
-"Arachnids": 3,
+"Snails & slugs": 15,
+"Flowering plants": 6,
+"Bird": 5,
+"Plant - Trees & Shrubs": 4,
 "Crustaceans": 3
 },
 "cls": {
-"long-lost": 44
+"long-lost": 24,
+"lost": 13,
+"unclassified": 7,
+"rediscovered": 3
+},
+"rl": {
+"CR(PE)": 24,
+"not in IUCN index": 7,
+"EX": 7,
+"NE": 3,
+"DD": 2,
+"LC": 1
+},
+"oldest": 1862,
+"cc": "United States of America",
+"iso": [
+"USA"
+]
+},
+{
+"place": "Malaysia",
+"lat": 4.569,
+"lon": 102.266,
+"n": 45,
+"grp": {
+"Reptile": 27,
+"Amphibian": 5,
+"Snails & slugs": 5,
+"Cartilaginous Fish (sharks, rays, skates, and chimaeras)": 2,
+"Crustaceans": 1
+},
+"cls": {
+"lost": 27,
+"long-lost": 12,
+"unclassified": 6
+},
+"rl": {
+"DD": 26,
+"CR(PE)": 9,
+"CR": 4,
+"LC": 3,
+"VU": 2,
+"NE": 1
+},
+"examples": [
+"Acanthosaura bintangensis",
+"Calamaria prakkei",
+"Carcharhinus hemiodon",
+"Carcharhinus obsoletus"
+],
+"oldest": 1895,
+"cc": "Malaysia",
+"iso": [
+"MYS"
+]
+},
+{
+"place": "Saint Helena",
+"lat": -15.969,
+"lon": -5.713,
+"n": 45,
+"grp": {
+"Insect": 38,
+"Arachnids": 3,
+"Crustaceans": 3,
+"Snails & slugs": 1
+},
+"cls": {
+"long-lost": 45
 },
 "rl": {
 "CR(PE)": 18,
-"NE": 8,
 "CR": 8,
+"NE": 7,
 "not in IUCN index": 6,
-"EN": 4
+"EN": 5,
+"EX": 1
 },
 "examples": [
 "Anchastus atlanticus",
@@ -13365,73 +13437,6 @@
 ]
 },
 {
-"place": "Malaysia",
-"lat": 4.569,
-"lon": 102.266,
-"n": 43,
-"grp": {
-"Reptile": 25,
-"Amphibian": 5,
-"Snails & slugs": 5,
-"Cartilaginous Fish (sharks, rays, skates, and chimaeras)": 2,
-"Crustaceans": 1
-},
-"cls": {
-"lost": 26,
-"long-lost": 11,
-"unclassified": 6
-},
-"rl": {
-"DD": 25,
-"CR(PE)": 9,
-"CR": 4,
-"LC": 3,
-"VU": 2
-},
-"examples": [
-"Acanthosaura bintangensis",
-"Calamaria prakkei",
-"Carcharhinus hemiodon",
-"Carcharhinus obsoletus"
-],
-"oldest": 1890,
-"cc": "Malaysia",
-"iso": [
-"MYS"
-]
-},
-{
-"place": "United States",
-"lat": 39.784,
-"lon": -100.446,
-"n": 41,
-"grp": {
-"Snails & slugs": 10,
-"Flowering plants": 6,
-"Bird": 6,
-"Plant - Trees & Shrubs": 4,
-"Crustaceans": 3
-},
-"cls": {
-"long-lost": 19,
-"lost": 12,
-"unclassified": 7,
-"rediscovered": 3
-},
-"rl": {
-"CR(PE)": 24,
-"not in IUCN index": 7,
-"NE": 3,
-"DD": 2,
-"LC": 1
-},
-"oldest": 1862,
-"cc": "United States of America",
-"iso": [
-"USA"
-]
-},
-{
 "place": "New Caledonia",
 "lat": -20.638,
 "lon": 161.212,
@@ -13444,8 +13449,8 @@
 "Plant - Grasses & Sedges": 1
 },
 "cls": {
-"lost": 27,
-"long-lost": 9,
+"lost": 28,
+"long-lost": 8,
 "rediscovered": 5
 },
 "rl": {
@@ -13484,12 +13489,12 @@
 "unclassified": 4
 },
 "rl": {
-"DD": 17,
+"DD": 18,
 "CR(PE)": 7,
 "LC": 5,
-"CR": 4,
-"not in IUCN index": 3,
-"NT": 3
+"CR": 3,
+"NT": 3,
+"not in IUCN index": 2
 },
 "examples": [
 "Acanthosaura brachypoda",
@@ -13545,25 +13550,25 @@
 "place": "Democratic Republic of the Congo",
 "lat": -2.981,
 "lon": 23.822,
-"n": 38,
+"n": 37,
 "grp": {
 "Reptile": 13,
-"Insect": 7,
+"Insect": 6,
 "Crustaceans": 6,
 "Snails & slugs": 4,
 "Mammal": 3,
 "Amphibian": 1
 },
 "cls": {
-"long-lost": 25,
+"long-lost": 23,
 "unclassified": 10,
-"lost": 3
+"lost": 4
 },
 "rl": {
-"DD": 16,
+"DD": 17,
 "LC": 6,
-"EN": 4,
 "CR(PE)": 4,
+"EN": 3,
 "CR": 3,
 "VU": 3
 },
@@ -13596,14 +13601,14 @@
 "Fish": 1
 },
 "cls": {
-"lost": 23,
-"long-lost": 10,
+"lost": 25,
+"long-lost": 8,
 "unclassified": 3
 },
 "rl": {
-"DD": 17,
-"CR(PE)": 10,
-"CR": 3,
+"DD": 14,
+"CR(PE)": 11,
+"CR": 5,
 "not in IUCN index": 3,
 "NE": 2,
 "NT": 1
@@ -13624,21 +13629,21 @@
 "place": "Papua New Guinea",
 "lat": -5.682,
 "lon": 144.249,
-"n": 32,
+"n": 36,
 "grp": {
-"Reptile": 24,
-"Insect": 3,
+"Reptile": 27,
+"Insect": 4,
 "Fish": 3,
 "Mammal": 2
 },
 "cls": {
-"long-lost": 16,
-"lost": 15,
+"long-lost": 18,
+"lost": 17,
 "unclassified": 1
 },
 "rl": {
-"DD": 19,
-"LC": 9,
+"DD": 21,
+"LC": 11,
 "NE": 2,
 "CR(PE)": 1,
 "CR": 1
@@ -13659,18 +13664,18 @@
 "place": "Philippines",
 "lat": 12.75,
 "lon": 122.731,
-"n": 31,
+"n": 32,
 "grp": {
-"Reptile": 19,
+"Reptile": 20,
 "Fish": 4,
 "Insect": 4,
 "Bird": 2,
 "Mammal": 1
 },
 "cls": {
-"long-lost": 13,
-"lost": 13,
-"unclassified": 5
+"lost": 14,
+"long-lost": 12,
+"unclassified": 6
 },
 "rl": {
 "DD": 15,
@@ -13678,7 +13683,7 @@
 "VU": 3,
 "EN": 3,
 "CR": 2,
-"CR(PE)": 2
+"NT": 2
 },
 "examples": [
 "Brachymeles dalawangdaliri",
@@ -13704,8 +13709,8 @@
 "Centipede": 2
 },
 "cls": {
-"long-lost": 29,
-"lost": 2
+"long-lost": 27,
+"lost": 4
 },
 "rl": {
 "CR(PE)": 30,
@@ -13727,24 +13732,24 @@
 "place": "China",
 "lat": 34.541,
 "lon": 108.924,
-"n": 30,
+"n": 28,
 "grp": {
 "Fish": 10,
 "Reptile": 6,
-"Amphibian": 4,
+"Amphibian": 3,
 "Plant - Trees & Shrubs": 2,
 "Crustaceans": 2
 },
 "cls": {
-"long-lost": 14,
+"long-lost": 12,
 "lost": 11,
 "unclassified": 5
 },
 "rl": {
 "CR(PE)": 16,
 "DD": 6,
-"CR": 4,
-"not in IUCN index": 3,
+"CR": 3,
+"not in IUCN index": 2,
 "LC": 1
 },
 "examples": [
@@ -13772,8 +13777,8 @@
 "Crustaceans": 1
 },
 "cls": {
-"lost": 23,
-"long-lost": 4
+"lost": 24,
+"long-lost": 3
 },
 "rl": {
 "CR(PE)": 24,
@@ -13786,7 +13791,7 @@
 "Elephantulus fuscipes",
 "Haplochromis aelocephalus"
 ],
-"oldest": 1892,
+"oldest": 1935,
 "cc": "Uganda",
 "iso": [
 "UGA"
@@ -13804,8 +13809,8 @@
 "Flowering plants": 1
 },
 "cls": {
-"lost": 15,
-"long-lost": 9,
+"lost": 16,
+"long-lost": 8,
 "rediscovered": 1
 },
 "rl": {
@@ -13826,44 +13831,6 @@
 ]
 },
 {
-"place": "Kenya",
-"lat": 1.442,
-"lon": 38.431,
-"n": 24,
-"grp": {
-"Fish": 12,
-"Reptile": 3,
-"Insect": 2,
-"Crustaceans": 2,
-"Plant - Mosses": 1
-},
-"cls": {
-"lost": 14,
-"long-lost": 8,
-"rediscovered": 1,
-"unclassified": 1
-},
-"rl": {
-"CR(PE)": 15,
-"DD": 3,
-"not in IUCN index": 2,
-"NT": 2,
-"EN": 1,
-"LC": 1
-},
-"examples": [
-"Anacamptodon marginatus",
-"Arthroleptides dutoiti",
-"Disperis egregia",
-"Euschmidtia somereni"
-],
-"oldest": 1909,
-"cc": "Kenya",
-"iso": [
-"KEN"
-]
-},
-{
 "place": "Portugal",
 "lat": 39.662,
 "lon": -8.135,
@@ -13874,9 +13841,9 @@
 "Insect": 3
 },
 "cls": {
-"long-lost": 14,
+"long-lost": 13,
 "unclassified": 8,
-"lost": 1
+"lost": 2
 },
 "rl": {
 "DD": 7,
@@ -13894,6 +13861,43 @@
 "cc": "Portugal",
 "iso": [
 "PRT"
+]
+},
+{
+"place": "Kenya",
+"lat": 1.442,
+"lon": 38.431,
+"n": 23,
+"grp": {
+"Fish": 12,
+"Reptile": 3,
+"Crustaceans": 2,
+"Insect": 1,
+"Plant - Mosses": 1
+},
+"cls": {
+"lost": 15,
+"long-lost": 6,
+"rediscovered": 1,
+"unclassified": 1
+},
+"rl": {
+"CR(PE)": 16,
+"DD": 3,
+"NT": 2,
+"not in IUCN index": 1,
+"EN": 1
+},
+"examples": [
+"Anacamptodon marginatus",
+"Arthroleptides dutoiti",
+"Disperis egregia",
+"Euschmidtia somereni"
+],
+"oldest": 1909,
+"cc": "Kenya",
+"iso": [
+"KEN"
 ]
 },
 {
@@ -13936,26 +13940,26 @@
 "place": "Panama",
 "lat": 8.56,
 "lon": -81.131,
-"n": 22,
+"n": 21,
 "grp": {
-"Amphibian": 13,
+"Amphibian": 12,
 "Fish": 3,
 "Reptile": 3,
 "Flowering plants": 1,
 "Plant - Aquatic plant": 1
 },
 "cls": {
-"lost": 16,
+"lost": 15,
 "rediscovered": 2,
 "long-lost": 2,
 "unclassified": 2
 },
 "rl": {
-"CR(PE)": 8,
-"DD": 6,
-"CR": 6,
-"EN": 1,
-"not in IUCN index": 1
+"CR(PE)": 7,
+"DD": 7,
+"CR": 4,
+"CR(PEW)": 2,
+"EN": 1
 },
 "examples": [
 "Amphilophus lyonsi",
@@ -13981,8 +13985,8 @@
 "Crustaceans": 1
 },
 "cls": {
-"long-lost": 12,
-"lost": 7,
+"long-lost": 10,
+"lost": 9,
 "unclassified": 1
 },
 "rl": {
@@ -13996,7 +14000,7 @@
 "Cnemaspis amith",
 "Cnemaspis latha"
 ],
-"oldest": 1885,
+"oldest": 1930,
 "cc": "Sri Lanka",
 "iso": [
 "LKA"
@@ -14014,8 +14018,8 @@
 },
 "cls": {
 "long-lost": 13,
-"unclassified": 4,
-"lost": 3
+"lost": 4,
+"unclassified": 3
 },
 "rl": {
 "not in IUCN index": 12,
@@ -14052,12 +14056,12 @@
 "unclassified": 2
 },
 "rl": {
-"DD": 7,
+"DD": 6,
 "CR(PE)": 5,
-"CR": 4,
-"VU": 1,
-"not in IUCN index": 1,
-"NT": 1
+"CR": 2,
+"CR(PEW)": 2,
+"EN": 2,
+"VU": 1
 },
 "examples": [
 "Acilacris furcatus",
@@ -14143,42 +14147,6 @@
 ]
 },
 {
-"place": "Spain",
-"lat": 39.326,
-"lon": -4.838,
-"n": 17,
-"grp": {
-"Arachnids": 6,
-"Insect": 4,
-"Snails & slugs": 2,
-"Fish": 2,
-"Reptile": 1
-},
-"cls": {
-"long-lost": 7,
-"unclassified": 5,
-"lost": 5
-},
-"rl": {
-"not in IUCN index": 11,
-"CR(PE)": 2,
-"DD": 2,
-"CR": 1,
-"NE": 1
-},
-"examples": [
-"Alzoniella galaica",
-"Belisarius ibericus",
-"Canarinus demaisoni",
-"Cosmocampus retropinnis"
-],
-"oldest": 1808,
-"cc": "Spain",
-"iso": [
-"ESP"
-]
-},
-{
 "place": "Costa Rica",
 "lat": 10.274,
 "lon": -84.074,
@@ -14208,10 +14176,46 @@
 "Atelopus chirripoensis",
 "Bryx veleronis"
 ],
-"oldest": 1895,
+"oldest": 1896,
 "cc": "Costa Rica",
 "iso": [
 "CRI"
+]
+},
+{
+"place": "Spain",
+"lat": 39.326,
+"lon": -4.838,
+"n": 16,
+"grp": {
+"Arachnids": 5,
+"Insect": 4,
+"Snails & slugs": 2,
+"Fish": 2,
+"Reptile": 1
+},
+"cls": {
+"long-lost": 7,
+"lost": 5,
+"unclassified": 4
+},
+"rl": {
+"not in IUCN index": 10,
+"CR(PE)": 2,
+"LC": 2,
+"CR": 1,
+"NE": 1
+},
+"examples": [
+"Alzoniella galaica",
+"Belisarius ibericus",
+"Canarinus demaisoni",
+"Cosmocampus retropinnis"
+],
+"oldest": 1808,
+"cc": "Spain",
+"iso": [
+"ESP"
 ]
 },
 {
@@ -14227,8 +14231,8 @@
 "Mammal": 1
 },
 "cls": {
-"long-lost": 9,
-"lost": 7
+"lost": 8,
+"long-lost": 8
 },
 "rl": {
 "not in IUCN index": 7,
@@ -14251,41 +14255,6 @@
 ]
 },
 {
-"place": "Cameroon",
-"lat": 4.613,
-"lon": 13.154,
-"n": 16,
-"grp": {
-"Reptile": 8,
-"Amphibian": 4,
-"Insect": 1,
-"Flowering plants": 1,
-"Plant - Trees & Shrubs": 1
-},
-"cls": {
-"long-lost": 8,
-"lost": 8
-},
-"rl": {
-"DD": 5,
-"CR(PE)": 4,
-"CR": 3,
-"EN": 3,
-"not in IUCN index": 1
-},
-"examples": [
-"Afrixalus schneideri",
-"Cyclanorbis elegans",
-"Cynisca schaeferi",
-"Hemidactylus makolowodei"
-],
-"oldest": 1889,
-"cc": "Cameroon",
-"iso": [
-"CMR"
-]
-},
-{
 "place": "Fiji",
 "lat": -18.124,
 "lon": 179.012,
@@ -14298,8 +14267,8 @@
 "Fish": 2
 },
 "cls": {
-"lost": 8,
-"long-lost": 8
+"long-lost": 9,
+"lost": 7
 },
 "rl": {
 "CR(PE)": 6,
@@ -14307,7 +14276,7 @@
 "NE": 2,
 "CR": 1,
 "EN": 1,
-"not in IUCN index": 1
+"EX": 1
 },
 "examples": [
 "Charmosyna amabilis",
@@ -14355,6 +14324,39 @@
 ]
 },
 {
+"place": "Cameroon",
+"lat": 4.613,
+"lon": 13.154,
+"n": 15,
+"grp": {
+"Reptile": 8,
+"Amphibian": 4,
+"Flowering plants": 1,
+"Plant - Trees & Shrubs": 1
+},
+"cls": {
+"lost": 8,
+"long-lost": 7
+},
+"rl": {
+"DD": 5,
+"CR(PE)": 4,
+"CR": 3,
+"EN": 3
+},
+"examples": [
+"Afrixalus schneideri",
+"Cyclanorbis elegans",
+"Cynisca schaeferi",
+"Hemidactylus makolowodei"
+],
+"oldest": 1898,
+"cc": "Cameroon",
+"iso": [
+"CMR"
+]
+},
+{
 "place": "Jamaica",
 "lat": 18.185,
 "lon": -77.395,
@@ -14382,7 +14384,7 @@
 "Celestus microblepharis",
 "Celestus occiduus"
 ],
-"oldest": 1840,
+"oldest": 1860,
 "cc": "Jamaica",
 "iso": [
 "JAM"
@@ -14399,8 +14401,8 @@
 "Bird": 2
 },
 "cls": {
-"lost": 10,
-"long-lost": 3
+"lost": 9,
+"long-lost": 4
 },
 "rl": {
 "DD": 4,
@@ -14416,7 +14418,7 @@
 "Anolis altitudinalis",
 "Anolis birama"
 ],
-"oldest": 1937,
+"oldest": 1944,
 "cc": "Cuba",
 "iso": [
 "CUB"
@@ -14460,8 +14462,8 @@
 "Snails & slugs": 12
 },
 "cls": {
-"long-lost": 9,
-"lost": 2,
+"lost": 7,
+"long-lost": 4,
 "unclassified": 1
 },
 "rl": {
@@ -14477,42 +14479,6 @@
 "cc": "Palau",
 "iso": [
 "PLW"
-]
-},
-{
-"place": "Ethiopia",
-"lat": 10.212,
-"lon": 38.652,
-"n": 12,
-"grp": {
-"Mammal": 3,
-"Insect": 3,
-"Reptile": 2,
-"Amphibian": 2,
-"Flowering plants": 1
-},
-"cls": {
-"long-lost": 9,
-"lost": 3
-},
-"rl": {
-"CR(PE)": 4,
-"DD": 2,
-"VU": 2,
-"CR": 2,
-"LC": 1,
-"not in IUCN index": 1
-},
-"examples": [
-"Aeschynomene ruspoliana",
-"Agama lucyae",
-"Alcelaphus buselaphus tora",
-"Altiphrynoides osgoodi"
-],
-"oldest": 1839,
-"cc": "Ethiopia",
-"iso": [
-"ETH"
 ]
 },
 {
@@ -14568,9 +14534,8 @@
 "rediscovered": 1
 },
 "rl": {
-"CR(PE)": 6,
+"CR(PE)": 7,
 "CR": 4,
-"not in IUCN index": 1,
 "EN": 1
 },
 "examples": [
@@ -14583,6 +14548,40 @@
 "cc": "Dominican Republic",
 "iso": [
 "DOM"
+]
+},
+{
+"place": "Ethiopia",
+"lat": 10.212,
+"lon": 38.652,
+"n": 11,
+"grp": {
+"Mammal": 3,
+"Insect": 2,
+"Reptile": 2,
+"Amphibian": 2,
+"Flowering plants": 1
+},
+"cls": {
+"long-lost": 8,
+"lost": 3
+},
+"rl": {
+"CR(PE)": 5,
+"DD": 2,
+"VU": 2,
+"CR": 2
+},
+"examples": [
+"Aeschynomene ruspoliana",
+"Agama lucyae",
+"Alcelaphus buselaphus tora",
+"Altiphrynoides osgoodi"
+],
+"oldest": 1893,
+"cc": "Ethiopia",
+"iso": [
+"ETH"
 ]
 },
 {
@@ -14619,37 +14618,6 @@
 ]
 },
 {
-"place": "Turkey",
-"lat": 39.294,
-"lon": 35.232,
-"n": 11,
-"grp": {
-"Snails & slugs": 7,
-"Fish": 3,
-"Insect": 1
-},
-"cls": {
-"long-lost": 7,
-"lost": 3,
-"unclassified": 1
-},
-"rl": {
-"CR(PE)": 10,
-"DD": 1
-},
-"examples": [
-"Acanthobrama centisquama",
-"Anaglyptus croesus",
-"Belgrandiella cavernica",
-"Cobitis kellei"
-],
-"oldest": 1957,
-"cc": "Turkey",
-"iso": [
-"TUR"
-]
-},
-{
 "place": "Pakistan",
 "lat": 30.331,
 "lon": 71.247,
@@ -14680,6 +14648,42 @@
 ]
 },
 {
+"place": "Mauritius",
+"lat": -20.276,
+"lon": 57.57,
+"n": 10,
+"grp": {
+"Snails & slugs": 5,
+"Orchids": 2,
+"Plant - Trees & Shrubs": 1,
+"Flowering plants": 1,
+"Insect": 1
+},
+"cls": {
+"long-lost": 8,
+"unclassified": 1,
+"lost": 1
+},
+"rl": {
+"EX": 4,
+"NE": 3,
+"not in IUCN index": 1,
+"DD": 1,
+"CR(PE)": 1
+},
+"examples": [
+"Angraecum palmiforme",
+"Astiria rosea",
+"Habenaria lancifolia",
+"Ischnura vinsoni"
+],
+"oldest": 1860,
+"cc": "Mauritius",
+"iso": [
+"MUS"
+]
+},
+{
 "place": "Bolivia",
 "lat": -17.057,
 "lon": -64.991,
@@ -14694,8 +14698,7 @@
 "long-lost": 4
 },
 "rl": {
-"CR(PE)": 7,
-"not in IUCN index": 1,
+"CR(PE)": 8,
 "DD": 1,
 "VU": 1
 },
@@ -14709,40 +14712,6 @@
 "cc": "Bolivia",
 "iso": [
 "BOL"
-]
-},
-{
-"place": "Greece",
-"lat": 38.995,
-"lon": 21.988,
-"n": 10,
-"grp": {
-"Snails & slugs": 5,
-"Insect": 3,
-"Fish": 1,
-"Plant - Mosses": 1
-},
-"cls": {
-"lost": 4,
-"unclassified": 3,
-"long-lost": 3
-},
-"rl": {
-"CR(PE)": 6,
-"EN": 2,
-"DD": 1,
-"CR": 1
-},
-"examples": [
-"Alosa vistonica",
-"Conocephalus grebenchikovi",
-"Dianella schlickumi",
-"Islamia bendidis"
-],
-"oldest": 1885,
-"cc": "Greece",
-"iso": [
-"GRC"
 ]
 },
 {
@@ -14774,6 +14743,35 @@
 "cc": "Samoa",
 "iso": [
 "WSM"
+]
+},
+{
+"place": "Turkey",
+"lat": 39.294,
+"lon": 35.232,
+"n": 9,
+"grp": {
+"Snails & slugs": 7,
+"Fish": 1,
+"Insect": 1
+},
+"cls": {
+"long-lost": 5,
+"lost": 4
+},
+"rl": {
+"CR(PE)": 7,
+"DD": 1,
+"EN": 1
+},
+"examples": [
+"Anaglyptus croesus",
+"Belgrandiella cavernica"
+],
+"oldest": 1957,
+"cc": "Turkey",
+"iso": [
+"TUR"
 ]
 },
 {
@@ -14835,6 +14833,37 @@
 "cc": "United States of America",
 "iso": [
 "PRI"
+]
+},
+{
+"place": "Greece",
+"lat": 38.995,
+"lon": 21.988,
+"n": 8,
+"grp": {
+"Snails & slugs": 5,
+"Insect": 3
+},
+"cls": {
+"lost": 4,
+"unclassified": 2,
+"long-lost": 2
+},
+"rl": {
+"CR(PE)": 4,
+"EN": 2,
+"DD": 1,
+"CR": 1
+},
+"examples": [
+"Conocephalus grebenchikovi",
+"Dianella schlickumi",
+"Islamia bendidis"
+],
+"oldest": 1938,
+"cc": "Greece",
+"iso": [
+"GRC"
 ]
 },
 {
@@ -14904,70 +14933,6 @@
 ]
 },
 {
-"place": "Mauritius",
-"lat": -20.276,
-"lon": 57.57,
-"n": 7,
-"grp": {
-"Orchids": 2,
-"Plant - Trees & Shrubs": 1,
-"Flowering plants": 1,
-"Insect": 1,
-"Snails & slugs": 1
-},
-"cls": {
-"long-lost": 5,
-"unclassified": 1,
-"lost": 1
-},
-"rl": {
-"NE": 3,
-"not in IUCN index": 2,
-"DD": 1,
-"CR(PE)": 1
-},
-"examples": [
-"Angraecum palmiforme",
-"Astiria rosea",
-"Habenaria lancifolia",
-"Ischnura vinsoni"
-],
-"oldest": 1860,
-"cc": "Mauritius",
-"iso": [
-"MUS"
-]
-},
-{
-"place": "Syria",
-"lat": 34.64,
-"lon": 39.049,
-"n": 7,
-"grp": {
-"Snails & slugs": 4,
-"Fish": 3
-},
-"cls": {
-"long-lost": 4,
-"lost": 2,
-"unclassified": 1
-},
-"rl": {
-"CR(PE)": 7
-},
-"examples": [
-"Acanthobrama centisquama",
-"Acanthobrama tricolor",
-"Melanopsis germaini",
-"Melanopsis infracincta"
-],
-"oldest": 1935,
-"cc": "Syria",
-"iso": [
-"SYR"
-]
-},
-{
 "place": "Somalia",
 "lat": 8.368,
 "lon": 49.083,
@@ -14999,6 +14964,41 @@
 ]
 },
 {
+"place": "Guadeloupe",
+"lat": 16.253,
+"lon": -61.569,
+"n": 7,
+"grp": {
+"Reptile": 4,
+"Bird": 1,
+"Snails & slugs": 1,
+"Orchids": 1
+},
+"cls": {
+"long-lost": 6,
+"lost": 1
+},
+"rl": {
+"CR(PE)": 5,
+"EX": 1,
+"not in IUCN index": 1
+},
+"examples": [
+"Capitellum mariagalantae",
+"Mabuya cochonae",
+"Mabuya grandisterrae",
+"Mabuya guadeloupae"
+],
+"oldest": 1862,
+"merged_from": [
+"Guadeloupe (French Caribbean)"
+],
+"cc": "Guadeloupe",
+"iso": [
+"GLP"
+]
+},
+{
 "place": "Canada",
 "lat": 61.067,
 "lon": -107.992,
@@ -15009,18 +15009,75 @@
 },
 "cls": {
 "unclassified": 3,
-"long-lost": 2,
-"lost": 1
+"lost": 2,
+"long-lost": 1
 },
 "rl": {
 "CR(PE)": 3,
-"not in IUCN index": 2,
-"DD": 1
+"DD": 2,
+"not in IUCN index": 1
 },
 "oldest": 1862,
 "cc": "Canada",
 "iso": [
 "CAN"
+]
+},
+{
+"place": "Syria",
+"lat": 34.64,
+"lon": 39.049,
+"n": 6,
+"grp": {
+"Snails & slugs": 4,
+"Fish": 2
+},
+"cls": {
+"long-lost": 4,
+"lost": 2
+},
+"rl": {
+"CR(PE)": 6
+},
+"examples": [
+"Acanthobrama tricolor",
+"Melanopsis germaini",
+"Melanopsis infracincta"
+],
+"oldest": 1945,
+"cc": "Syria",
+"iso": [
+"SYR"
+]
+},
+{
+"place": "Japan",
+"lat": 36.575,
+"lon": 139.239,
+"n": 6,
+"grp": {
+"Snails & slugs": 3,
+"Fish": 2,
+"Mammal": 1
+},
+"cls": {
+"long-lost": 4,
+"lost": 2
+},
+"rl": {
+"EX": 3,
+"LC": 2,
+"CR(PE)": 1
+},
+"examples": [
+"Maroubra yasudai",
+"Murina tenebrosa",
+"Pungitius kaibarae"
+],
+"oldest": 1916,
+"cc": "Japan",
+"iso": [
+"JPN"
 ]
 },
 {
@@ -15058,27 +15115,25 @@
 "place": "Gabon",
 "lat": -0.9,
 "lon": 11.69,
-"n": 6,
+"n": 5,
 "grp": {
 "Reptile": 4,
-"Plant - Trees & Shrubs": 1,
-"Insect": 1
+"Plant - Trees & Shrubs": 1
 },
 "cls": {
-"long-lost": 4,
+"long-lost": 2,
 "rediscovered": 1,
-"unclassified": 1
+"unclassified": 1,
+"lost": 1
 },
 "rl": {
 "LC": 4,
-"CR(PE)": 1,
-"not in IUCN index": 1
+"CR(PE)": 1
 },
 "examples": [
 "Cynisca haugi",
 "Feylinia boulengeri",
-"Hunteria hexaloba",
-"Hypotrigona gribodoi"
+"Hunteria hexaloba"
 ],
 "oldest": 1901,
 "cc": "Gabon",
@@ -15090,24 +15145,22 @@
 "place": "Angola",
 "lat": -11.878,
 "lon": 17.569,
-"n": 6,
+"n": 5,
 "grp": {
-"Insect": 2,
 "Crustaceans": 2,
+"Insect": 1,
 "Mammal": 1,
 "Reptile": 1
 },
 "cls": {
-"long-lost": 6
+"long-lost": 5
 },
 "rl": {
 "DD": 4,
-"not in IUCN index": 1,
 "LC": 1
 },
 "examples": [
 "Dendromus vernayi",
-"Hypotrigona gribodoi",
 "Paragomphus maynei",
 "Potamonautes adeleae"
 ],
@@ -15115,74 +15168,6 @@
 "cc": "Angola",
 "iso": [
 "AGO"
-]
-},
-{
-"place": "Guadeloupe",
-"lat": 16.253,
-"lon": -61.569,
-"n": 6,
-"grp": {
-"Reptile": 4,
-"Bird": 1,
-"Orchids": 1
-},
-"cls": {
-"long-lost": 5,
-"lost": 1
-},
-"rl": {
-"CR(PE)": 5,
-"not in IUCN index": 1
-},
-"examples": [
-"Capitellum mariagalantae",
-"Mabuya cochonae",
-"Mabuya grandisterrae",
-"Mabuya guadeloupae"
-],
-"oldest": 1862,
-"merged_from": [
-"Guadeloupe (French Caribbean)"
-],
-"cc": "Guadeloupe",
-"iso": [
-"GLP"
-]
-},
-{
-"place": "Russia",
-"lat": 64.686,
-"lon": 97.745,
-"n": 5,
-"grp": {
-"Fish": 1,
-"Crustaceans": 1,
-"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 1,
-"Arachnids": 1,
-"Bird": 1
-},
-"cls": {
-"lost": 2,
-"long-lost": 2,
-"unclassified": 1
-},
-"rl": {
-"CR": 2,
-"NE": 1,
-"CR(PE)": 1,
-"not in IUCN index": 1
-},
-"examples": [
-"Acipenser mikadoi",
-"Cambaroides koshewnikowi",
-"Dreissena caspia",
-"Eresus bifasciatus"
-],
-"oldest": 1927,
-"cc": "Russia",
-"iso": [
-"RUS"
 ]
 },
 {
@@ -15201,7 +15186,7 @@
 "rl": {
 "CR": 2,
 "DD": 2,
-"LC": 1
+"CR(PE)": 1
 },
 "examples": [
 "Alcelaphus buselaphus tora",
@@ -15300,40 +15285,10 @@
 "Cyrtodactylus khammouanensis",
 "Schistura tenura"
 ],
-"oldest": 1969,
+"oldest": 1964,
 "cc": "Laos",
 "iso": [
 "LAO"
-]
-},
-{
-"place": "Germany",
-"lat": 51.164,
-"lon": 10.448,
-"n": 5,
-"grp": {
-"Snails & slugs": 4,
-"Fish": 1
-},
-"cls": {
-"unclassified": 3,
-"long-lost": 1,
-"lost": 1
-},
-"rl": {
-"not in IUCN index": 4,
-"CR(PE)": 1
-},
-"examples": [
-"Bythiospeum dubium",
-"Bythiospeum gonostoma",
-"Bythiospeum putei",
-"Bythiospeum turritum"
-],
-"oldest": 1961,
-"cc": "Germany",
-"iso": [
-"DEU"
 ]
 },
 {
@@ -15346,7 +15301,8 @@
 "Mammal": 1
 },
 "cls": {
-"long-lost": 5
+"long-lost": 4,
+"lost": 1
 },
 "rl": {
 "DD": 3,
@@ -15394,6 +15350,33 @@
 ]
 },
 {
+"place": "Germany",
+"lat": 51.164,
+"lon": 10.448,
+"n": 4,
+"grp": {
+"Snails & slugs": 4
+},
+"cls": {
+"unclassified": 3,
+"long-lost": 1
+},
+"rl": {
+"not in IUCN index": 4
+},
+"examples": [
+"Bythiospeum dubium",
+"Bythiospeum gonostoma",
+"Bythiospeum putei",
+"Bythiospeum turritum"
+],
+"oldest": 1961,
+"cc": "Germany",
+"iso": [
+"DEU"
+]
+},
+{
 "place": "C\u00f4te d'Ivoire",
 "lat": 7.99,
 "lon": -5.568,
@@ -15408,8 +15391,10 @@
 "long-lost": 2
 },
 "rl": {
-"CR": 3,
-"DD": 1
+"DD": 1,
+"VU": 1,
+"CR": 1,
+"CR(PE)": 1
 },
 "examples": [
 "Sclerophrys danielae (formerly Amietophrynus danielae)",
@@ -15435,8 +15420,7 @@
 "Reptile": 4
 },
 "cls": {
-"lost": 3,
-"long-lost": 1
+"lost": 4
 },
 "rl": {
 "DD": 2,
@@ -15449,7 +15433,7 @@
 "Kaieteurosaurus hindsi",
 "Pantepuisaurus rodriguesi"
 ],
-"oldest": 1921,
+"oldest": 2004,
 "cc": "Guyana",
 "iso": [
 "GUY"
@@ -15517,33 +15501,31 @@
 ]
 },
 {
-"place": "Ghana",
-"lat": 8.03,
-"lon": -1.08,
+"place": "Martinique",
+"lat": 14.611,
+"lon": -60.962,
 "n": 4,
 "grp": {
-"Reptile": 2,
-"Mammal": 1,
-"Amphibian": 1
+"Reptile": 3,
+"Snails & slugs": 1
 },
 "cls": {
-"lost": 3,
-"long-lost": 1
+"long-lost": 4
 },
 "rl": {
-"CR": 3,
-"DD": 1
+"CR(PE)": 3,
+"EX": 1
 },
 "examples": [
-"Cyclanorbis elegans",
-"Cynisca williamsi",
-"Piliocolobus waldronae",
-"Phrynobatrachus intermedius"
+"Capitellum metallicum",
+"Erythrolamprus cursor",
+"Mabuya mabouya",
+"Incerticyclus cinereus"
 ],
-"oldest": 1963,
-"cc": "Ghana",
+"oldest": 1879,
+"cc": "Martinique",
 "iso": [
-"GHA"
+"MTQ"
 ]
 },
 {
@@ -15573,34 +15555,6 @@
 "iso": [
 "ZMB"
 ]
-},
-{
-"place": "Australasia",
-"lat": -30.0,
-"lon": 140.0,
-"n": 4,
-"grp": {
-"Reptile": 4
-},
-"cls": {
-"lost": 3,
-"long-lost": 1
-},
-"rl": {
-"LC": 1,
-"not in IUCN index": 1,
-"DD": 1,
-"NE": 1
-},
-"examples": [
-"Eugongylus unilineatus (also spelled Eugongylus unlineatus)",
-"Lerista maculosa",
-"Lygisaurus absconditus (also spelled Lygisaurus abscondita)",
-"Sphenomorphus dekkerae"
-],
-"oldest": 1952,
-"cc": "",
-"iso": []
 },
 {
 "place": "Singapore",
@@ -15662,38 +15616,6 @@
 "cc": "Namibia",
 "iso": [
 "NAM"
-]
-},
-{
-"place": "Japan",
-"lat": 36.575,
-"lon": 139.239,
-"n": 4,
-"grp": {
-"Fish": 2,
-"Mammal": 1,
-"Bird": 1
-},
-"cls": {
-"long-lost": 3,
-"lost": 1
-},
-"rl": {
-"DD": 1,
-"CR(PE)": 1,
-"LC": 1,
-"CR": 1
-},
-"examples": [
-"Maroubra yasudai",
-"Murina tenebrosa",
-"Pungitius kaibarae",
-"Tadorna cristata"
-],
-"oldest": 1962,
-"cc": "Japan",
-"iso": [
-"JPN"
 ]
 },
 {
@@ -15785,6 +15707,37 @@
 "q": "Azores"
 },
 {
+"place": "Russia",
+"lat": 64.686,
+"lon": 97.745,
+"n": 3,
+"grp": {
+"Crustaceans": 1,
+"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 1,
+"Arachnids": 1
+},
+"cls": {
+"lost": 1,
+"unclassified": 1,
+"long-lost": 1
+},
+"rl": {
+"NE": 1,
+"CR(PE)": 1,
+"not in IUCN index": 1
+},
+"examples": [
+"Cambaroides koshewnikowi",
+"Dreissena caspia",
+"Eresus bifasciatus"
+],
+"oldest": 1916,
+"cc": "Russia",
+"iso": [
+"RUS"
+]
+},
+{
 "place": "Barbados",
 "lat": 13.15,
 "lon": -59.525,
@@ -15795,7 +15748,8 @@
 "Bird": 1
 },
 "cls": {
-"long-lost": 3
+"long-lost": 2,
+"lost": 1
 },
 "rl": {
 "CR(PE)": 3
@@ -15839,6 +15793,35 @@
 ]
 },
 {
+"place": "Ghana",
+"lat": 8.03,
+"lon": -1.08,
+"n": 3,
+"grp": {
+"Reptile": 2,
+"Mammal": 1
+},
+"cls": {
+"lost": 2,
+"long-lost": 1
+},
+"rl": {
+"CR": 1,
+"DD": 1,
+"CR(PE)": 1
+},
+"examples": [
+"Cyclanorbis elegans",
+"Cynisca williamsi",
+"Piliocolobus waldronae"
+],
+"oldest": 1963,
+"cc": "Ghana",
+"iso": [
+"GHA"
+]
+},
+{
 "place": "Sierra Leone",
 "lat": 8.64,
 "lon": -11.84,
@@ -15860,7 +15843,7 @@
 "Afrithelphusa leonensis",
 "Cynisca degrysi"
 ],
-"oldest": 1790,
+"oldest": 1796,
 "cc": "Sierra Leone",
 "iso": [
 "SLE"
@@ -15960,7 +15943,8 @@
 "Fish": 1
 },
 "cls": {
-"long-lost": 3
+"long-lost": 2,
+"lost": 1
 },
 "rl": {
 "NE": 1,
@@ -16000,7 +15984,7 @@
 "Hydrophis anomalus",
 "Hydrophis torquatus"
 ],
-"oldest": 1969,
+"oldest": 1964,
 "cc": "Cambodia",
 "iso": [
 "KHM"
@@ -16023,42 +16007,17 @@
 "rl": {
 "VU": 1,
 "not in IUCN index": 1,
-"CR": 1
+"EN": 1
 },
 "examples": [
 "Callixalus pictus",
 "Cheilolejeunea omphalogastria",
 "Rhinolophus hilli"
 ],
-"oldest": 1950,
+"oldest": 1952,
 "cc": "Rwanda",
 "iso": [
 "RWA"
-]
-},
-{
-"place": "Martinique",
-"lat": 14.611,
-"lon": -60.962,
-"n": 3,
-"grp": {
-"Reptile": 3
-},
-"cls": {
-"long-lost": 3
-},
-"rl": {
-"CR(PE)": 3
-},
-"examples": [
-"Capitellum metallicum",
-"Erythrolamprus cursor",
-"Mabuya mabouya"
-],
-"oldest": 1879,
-"cc": "Martinique",
-"iso": [
-"MTQ"
 ]
 },
 {
@@ -16235,6 +16194,32 @@
 ]
 },
 {
+"place": "Tonga",
+"lat": -19.916,
+"lon": -175.203,
+"n": 3,
+"grp": {
+"Snails & slugs": 2,
+"Reptile": 1
+},
+"cls": {
+"long-lost": 3
+},
+"rl": {
+"CR(PE)": 3
+},
+"examples": [
+"Eua globosa",
+"Samoana cramptoni",
+"Tachygyia microlepis"
+],
+"oldest": 1832,
+"cc": "Tonga",
+"iso": [
+"TON"
+]
+},
+{
 "place": "Bangladesh",
 "lat": 24.477,
 "lon": 90.293,
@@ -16258,7 +16243,7 @@
 "Microphis cuncalus",
 "Rhodonessa caryophyllacea"
 ],
-"oldest": 1943,
+"oldest": 1935,
 "cc": "Bangladesh",
 "iso": [
 "BGD"
@@ -16292,30 +16277,6 @@
 ]
 },
 {
-"place": "Oceania",
-"lat": -12.773,
-"lon": 173.774,
-"n": 3,
-"grp": {
-"Reptile": 3
-},
-"cls": {
-"long-lost": 3
-},
-"rl": {
-"DD": 2,
-"LC": 1
-},
-"examples": [
-"Ornithuroscincus albodorsalis (formerly Lipinia albodorsalis)",
-"Ornithuroscincus nototaenia (formerly Lipinia nototaenia)",
-"Lipinia venemai"
-],
-"oldest": 1952,
-"cc": "",
-"iso": []
-},
-{
 "place": "Sao Tome and Principe",
 "lat": 0.971,
 "lon": 7.023,
@@ -16325,7 +16286,8 @@
 "Reptile": 1
 },
 "cls": {
-"long-lost": 2
+"lost": 1,
+"long-lost": 1
 },
 "rl": {
 "EN": 1,
@@ -16339,33 +16301,6 @@
 "cc": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
 "iso": [
 "STP"
-]
-},
-{
-"place": "Eritrea",
-"lat": 15.95,
-"lon": 38.0,
-"n": 2,
-"grp": {
-"Mammal": 1,
-"Insect": 1
-},
-"cls": {
-"lost": 1,
-"long-lost": 1
-},
-"rl": {
-"LC": 1,
-"not in IUCN index": 1
-},
-"examples": [
-"Alcelaphus buselaphus tora",
-"Hypotrigona gribodoi"
-],
-"oldest": 1932,
-"cc": "Eritrea",
-"iso": [
-"ERI"
 ]
 },
 {
@@ -16461,8 +16396,8 @@
 "lost": 1
 },
 "rl": {
-"CR": 1,
-"DD": 1
+"CR(PE)": 1,
+"LC": 1
 },
 "examples": [
 "Chalcides ebneri",
@@ -16515,7 +16450,8 @@
 "long-lost": 1
 },
 "rl": {
-"DD": 2
+"LC": 1,
+"DD": 1
 },
 "examples": [
 "Cosmocampus retropinnis",
@@ -16658,33 +16594,6 @@
 ]
 },
 {
-"place": "Azerbaijan",
-"lat": 40.394,
-"lon": 47.787,
-"n": 2,
-"grp": {
-"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 1,
-"Fish": 1
-},
-"cls": {
-"lost": 1,
-"long-lost": 1
-},
-"rl": {
-"CR(PE)": 1,
-"not in IUCN index": 1
-},
-"examples": [
-"Dreissena caspia",
-"Pseudophoxinus sojuchbulagi"
-],
-"oldest": 1948,
-"cc": "Azerbaijan",
-"iso": [
-"AZE"
-]
-},
-{
 "place": "Malawi",
 "lat": -13.269,
 "lon": 33.93,
@@ -16711,6 +16620,33 @@
 ]
 },
 {
+"place": "Cook Islands",
+"lat": -19.997,
+"lon": -157.786,
+"n": 2,
+"grp": {
+"Reptile": 1,
+"Snails & slugs": 1
+},
+"cls": {
+"lost": 1,
+"long-lost": 1
+},
+"rl": {
+"VU": 1,
+"EX": 1
+},
+"examples": [
+"Emoia tuitarere",
+"Sinployea otareae"
+],
+"oldest": 1960,
+"cc": "Cook Islands",
+"iso": [
+"COK"
+]
+},
+{
 "place": "Georgia",
 "lat": 41.681,
 "lon": 44.029,
@@ -16733,30 +16669,6 @@
 "cc": "Georgia",
 "iso": [
 "GEO"
-]
-},
-{
-"place": "Tonga",
-"lat": -19.916,
-"lon": -175.203,
-"n": 2,
-"grp": {
-"Snails & slugs": 2
-},
-"cls": {
-"long-lost": 2
-},
-"rl": {
-"CR(PE)": 2
-},
-"examples": [
-"Eua globosa",
-"Samoana cramptoni"
-],
-"oldest": 1933,
-"cc": "Tonga",
-"iso": [
-"TON"
 ]
 },
 {
@@ -16796,7 +16708,8 @@
 "Reptile": 1
 },
 "cls": {
-"long-lost": 2
+"long-lost": 1,
+"lost": 1
 },
 "rl": {
 "DD": 2
@@ -16809,32 +16722,6 @@
 "cc": "North Korea",
 "iso": [
 "PRK"
-]
-},
-{
-"place": "Congo",
-"lat": -0.726,
-"lon": 15.642,
-"n": 2,
-"grp": {
-"Insect": 1,
-"Reptile": 1
-},
-"cls": {
-"long-lost": 2
-},
-"rl": {
-"not in IUCN index": 1,
-"LC": 1
-},
-"examples": [
-"Hypotrigona gribodoi",
-"Trioceros chapini"
-],
-"oldest": 1930,
-"cc": "Republic of the Congo",
-"iso": [
-"COG"
 ]
 },
 {
@@ -16966,32 +16853,6 @@
 ]
 },
 {
-"place": "South Korea",
-"lat": 36.638,
-"lon": 127.696,
-"n": 2,
-"grp": {
-"Reptile": 1,
-"Bird": 1
-},
-"cls": {
-"long-lost": 2
-},
-"rl": {
-"DD": 1,
-"CR": 1
-},
-"examples": [
-"Plestiodon coreensis",
-"Tadorna cristata"
-],
-"oldest": 1937,
-"cc": "South Korea",
-"iso": [
-"KOR"
-]
-},
-{
 "place": "French Guiana",
 "lat": 4.004,
 "lon": -53.0,
@@ -17036,13 +16897,36 @@
 "Leucopeza semperi",
 "Cichlherminia lherminieri santaeluciae"
 ],
-"oldest": 1965,
+"oldest": 1934,
 "merged_from": [
 "Saint Lucia"
 ],
 "cc": "Saint Lucia",
 "iso": [
 "LCA"
+]
+},
+{
+"place": "Eritrea",
+"lat": 15.95,
+"lon": 38.0,
+"n": 1,
+"grp": {
+"Mammal": 1
+},
+"cls": {
+"lost": 1
+},
+"rl": {
+"CR(PE)": 1
+},
+"examples": [
+"Alcelaphus buselaphus tora"
+],
+"oldest": 1932,
+"cc": "Eritrea",
+"iso": [
+"ERI"
 ]
 },
 {
@@ -17115,12 +16999,12 @@
 ]
 },
 {
-"place": "Christmas Island",
-"lat": -10.484,
-"lon": 105.647,
+"place": "Azerbaijan",
+"lat": 40.394,
+"lon": 47.787,
 "n": 1,
 "grp": {
-"Mammal": 1
+"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 1
 },
 "cls": {
 "lost": 1
@@ -17129,12 +17013,35 @@
 "CR(PE)": 1
 },
 "examples": [
-"Crocidura trichura"
+"Dreissena caspia"
 ],
-"oldest": 1985,
-"cc": "",
+"oldest": 1948,
+"cc": "Azerbaijan",
 "iso": [
-"CXR"
+"AZE"
+]
+},
+{
+"place": "Congo",
+"lat": -0.726,
+"lon": 15.642,
+"n": 1,
+"grp": {
+"Reptile": 1
+},
+"cls": {
+"lost": 1
+},
+"rl": {
+"LC": 1
+},
+"examples": [
+"Trioceros chapini"
+],
+"oldest": 1932,
+"cc": "Republic of the Congo",
+"iso": [
+"COG"
 ]
 },
 {
@@ -17158,6 +17065,29 @@
 "cc": "Israel",
 "iso": [
 "ISR"
+]
+},
+{
+"place": "South Korea",
+"lat": 36.638,
+"lon": 127.696,
+"n": 1,
+"grp": {
+"Reptile": 1
+},
+"cls": {
+"lost": 1
+},
+"rl": {
+"DD": 1
+},
+"examples": [
+"Plestiodon coreensis"
+],
+"oldest": 1916,
+"cc": "South Korea",
+"iso": [
+"KOR"
 ]
 },
 {
@@ -17241,7 +17171,7 @@
 "lost": 1
 },
 "rl": {
-"DD": 1
+"LC": 1
 },
 "examples": [
 "Cosmocampus retropinnis"
@@ -17264,7 +17194,7 @@
 "lost": 1
 },
 "rl": {
-"DD": 1
+"LC": 1
 },
 "examples": [
 "Cosmocampus retropinnis"
@@ -17345,29 +17275,6 @@
 ]
 },
 {
-"place": "Cook Islands",
-"lat": -19.997,
-"lon": -157.786,
-"n": 1,
-"grp": {
-"Reptile": 1
-},
-"cls": {
-"lost": 1
-},
-"rl": {
-"VU": 1
-},
-"examples": [
-"Emoia tuitarere"
-],
-"oldest": 2000,
-"cc": "Cook Islands",
-"iso": [
-"COK"
-]
-},
-{
 "place": "Maldives",
 "lat": 3.72,
 "lon": 73.224,
@@ -17399,7 +17306,7 @@
 "Arachnids": 1
 },
 "cls": {
-"unclassified": 1
+"lost": 1
 },
 "rl": {
 "CR": 1
@@ -17407,6 +17314,7 @@
 "examples": [
 "Histopona palaeolithica"
 ],
+"oldest": 2016,
 "cc": "Montenegro",
 "iso": [
 "MNE"
@@ -17665,24 +17573,24 @@
 ]
 },
 {
-"place": "Australia (Norfolk Island)",
-"lat": -29.033,
-"lon": 167.948,
+"place": "Norfolk Island",
+"lat": -29.04,
+"lon": 167.95,
 "n": 1,
 "grp": {
-"Bird": 1
+"Snails & slugs": 1
 },
 "cls": {
-"lost": 1
+"long-lost": 1
 },
 "rl": {
-"CR": 1
+"EX": 1
 },
 "examples": [
-"Zosterops albogularis"
+"Posticobia norfolkensis"
 ],
-"oldest": 2006,
-"cc": "Australia",
+"oldest": 1913,
+"cc": "Norfolk Island",
 "iso": [
 "NFK"
 ]
@@ -17694,7 +17602,7 @@
 "common": "Afzeli's Crab",
 "descriptor": "Sierra Leonean crustacean",
 "group": "Crustaceans",
-"last": 1790,
+"last": 1796,
 "range": "Sierra Leone"
 },
 {
@@ -17738,6 +17646,14 @@
 "range": "Egypt"
 },
 {
+"sp": "Tachygyia microlepis",
+"common": "Giant Tonga Skink",
+"descriptor": "Reptile from Tonga",
+"group": "Reptile",
+"last": 1832,
+"range": "Tonga"
+},
+{
 "sp": "Heteragrion beschkii",
 "common": "",
 "descriptor": "Brazilian insect",
@@ -17752,14 +17668,6 @@
 "group": "Insect",
 "last": 1835,
 "range": "Brazil"
-},
-{
-"sp": "Sicyos villosus",
-"common": "",
-"descriptor": "Ecuadorian flowering plant",
-"group": "Flowering plants",
-"last": 1835,
-"range": "Ecuador"
 },
 {
 "sp": "Egletes humifusa",
@@ -17778,85 +17686,77 @@
 "range": "Saint Helena"
 },
 {
-"sp": "Cycloramphus fuliginosus",
-"common": "Tschudi's Button Frog",
-"descriptor": "Brazilian amphibian",
-"group": "Amphibian",
-"last": 1838,
-"range": "Brazil"
+"sp": "Epictia undecimstriata",
+"common": "Eleven-striped Blind Snake",
+"descriptor": "Bolivian reptile",
+"group": "Reptile",
+"last": 1839,
+"range": "Bolivia"
 }
 ],
 "night": [
 {
-"sp": "Macrobrachium scorteccii",
-"common": "",
-"descriptor": "Crustacean from Somalia",
+"sp": "Pseudodiploexochus mellissi",
+"common": "Melliss' Knobbly Woodlouse",
+"descriptor": "Crustacean from St. Helena",
 "group": "Crustaceans",
-"last": 1957,
-"range": "Somalia"
+"last": 1959,
+"range": "St. Helena"
 },
 {
-"sp": "Lepthyphantes eleonorae",
+"sp": "Holozoster ovalis",
 "common": "",
-"descriptor": "Italian arachnid",
+"descriptor": "Seychellois arachnid",
 "group": "Arachnids",
-"last": 1995,
-"range": "Italy"
+"last": 1972,
+"range": "Seychelles"
 },
 {
-"sp": "Thesium psilotocladum (formerly Kunkeliella psilotoclada)",
+"sp": "Mimosa kitrokala",
 "common": "",
-"descriptor": "Spanish plant",
+"descriptor": "Madagascan plant",
 "group": "Plant - Trees & Shrubs",
-"last": 1983,
-"range": "Spain"
+"last": 1999,
+"range": "Madagascar"
 },
 {
-"sp": "Juncus pervetus",
-"common": "Blunt-flower Rush",
-"descriptor": "American flowering plant",
+"sp": "Phyllostegia micrantha",
+"common": "St. John's phyllostegia",
+"descriptor": "Flowering plant from United States (Hawaii)",
 "group": "Flowering plants",
-"last": 1928,
-"range": "United States"
+"last": 1910,
+"range": "United States (Hawaii)"
 },
 {
-"sp": "Phaneracra uvarovi",
-"common": "Uvarov's Cricket",
-"descriptor": "Insect from Saint Helena",
-"group": "Insect",
-"last": 1967,
-"range": "Saint Helena"
-},
-{
-"sp": "Ectopoglossus atopoglossus",
-"common": "El Boquer\u00f3n Rocket Frog",
-"descriptor": "Colombian amphibian",
-"group": "Amphibian",
-"last": 1995,
-"range": "Colombia"
-},
-{
-"sp": "Eleocharis lepta",
-"common": "",
-"descriptor": "South African grass",
-"group": "Plant - Grasses & Sedges",
-"last": 1897,
-"range": "South Africa"
-},
-{
-"sp": "Leptosiaphos hylophilus",
-"common": "Laurenti's Five-toed Skink",
-"descriptor": "Reptile from The Democratic Republic of Congo",
+"sp": "Scincella rara",
+"common": "Double Subdigital-pads Skink",
+"descriptor": "Vietnamese reptile",
 "group": "Reptile",
-"last": 1955,
-"range": "The Democratic Republic of Congo"
+"last": 1997,
+"range": "Vietnam"
 },
 {
-"sp": "Deuterodon stigmaturus",
-"common": "",
-"descriptor": "Brazilian fish",
-"group": "Fish",
-"last": 1947,
+"sp": "Noonacris novahibernica",
+"common": "New Ireland Longfoot Grasshopper",
+"descriptor": "Papuan insect",
+"group": "Insect",
+"last": 1956,
+"range": "Papua New Guinea"
+},
+{
+"sp": "Eragrostis mauiensis",
+"common": "Maui lovegrass",
+"descriptor": "Grass from United States (Hawaii)",
+"group": "Plant - Grasses & Sedges",
+"last": 1872,
+"range": "United States (Hawaii)"
+},
+{
+"sp": "Phrynomedusa vanzolinii",
+"common": "Vanzolini's Leaf Frog",
+"descriptor": "Brazilian amphibian",
+"group": "Amphibian",
+"last": 1983,
 "range": "Brazil"
 },
 {
@@ -17868,244 +17768,44 @@
 "range": "Ecuador"
 },
 {
-"sp": "Omphalotropis ingens",
-"common": "",
-"descriptor": "Snail from Fiji",
-"group": "Snails & slugs",
-"last": 1855,
-"range": "Fiji"
+"sp": "Leptolebias marmoratus",
+"common": "Ginger Pearlfish",
+"descriptor": "Brazilian fish",
+"group": "Fish",
+"last": 2000,
+"range": "Brazil"
 },
 {
-"sp": "Cynorkis sylvatica",
+"sp": "Amastra porcus",
+"common": "",
+"descriptor": "Snail from United States (Hawaii)",
+"group": "Snails & slugs",
+"last": 1911,
+"range": "United States (Hawaii)"
+},
+{
+"sp": "Eurochelidon sirintarae",
+"common": "White-eyed River Martin",
+"descriptor": "Thai bird",
+"group": "Bird",
+"last": 1978,
+"range": "Thailand"
+},
+{
+"sp": "Melanomys zunigae",
+"common": "Zuniga\u2019s Dark Rice Rat",
+"descriptor": "Peruvian mammal",
+"group": "Mammal",
+"last": 1949,
+"range": "Peru"
+},
+{
+"sp": "Eulophia grandidieri",
 "common": "",
 "descriptor": "Madagascan orchid",
 "group": "Orchids",
-"last": 1951,
+"last": 2006,
 "range": "Madagascar"
-},
-{
-"sp": "Sylvietta chapini",
-"common": "Lendu Crombec",
-"descriptor": "Bird from The Democratic Republic of Congo",
-"group": "Bird",
-"last": 1942,
-"range": "The Democratic Republic of Congo"
-},
-{
-"sp": "Leucoperichaetium eremophilum",
-"common": "",
-"descriptor": "Moss from Namibia",
-"group": "Plant - Mosses",
-"last": 1978,
-"range": "Namibia"
-},
-{
-"sp": "Mesocapromys nanus",
-"common": "Dwarf Hutia",
-"descriptor": "Cuban mammal",
-"group": "Mammal",
-"last": 1937,
-"range": "Cuba"
-},
-{
-"sp": "Mecistocephalus cyclops",
-"common": "",
-"descriptor": "Seychellois centipede",
-"group": "Centipede",
-"last": 1892,
-"range": "Seychelles"
-},
-{
-"sp": "Dreissena caspia",
-"common": "",
-"descriptor": "Freshwater mussel from Middle East",
-"group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
-"last": 1980,
-"range": "Azerbaijan, Iran, Kazakhstan, Russia, Turkmenistan, Uzbekistan"
-},
-{
-"sp": "Carcharhinus hemiodon",
-"common": "Pondicherry Shark",
-"descriptor": "Shark or ray from Asia",
-"group": "Cartilaginous Fish (sharks, rays, skates, and chimaeras)",
-"last": 1979,
-"range": "China, India, Indonesia, Malaysia, Oman, Pakistan"
-},
-{
-"sp": "Rhinotus albifrons",
-"common": "",
-"descriptor": "Seychellois millipede",
-"group": "Millipede",
-"last": 1972,
-"range": "Seychelles"
-},
-{
-"sp": "Galaxaura barbata",
-"common": "",
-"descriptor": "Ecuadorian water plant",
-"group": "Plant - Aquatic plant",
-"last": 2012,
-"range": "Ecuador"
-},
-{
-"sp": "Prosadenoporus agricola",
-"common": "Bermuda land nemertean",
-"descriptor": "Worm from Bermuda",
-"group": "Worm",
-"last": 1966,
-"range": "Bermuda"
-},
-{
-"sp": "Plexaurella obesa",
-"common": "",
-"descriptor": "Brazilian coral",
-"group": "Coral",
-"last": 1985,
-"range": "Brazil"
-},
-{
-"sp": "Cereus estevesii",
-"common": "",
-"descriptor": "Brazilian cactus",
-"group": "Plant - Cactus",
-"last": 2002,
-"range": "Brazil"
-},
-{
-"sp": "Delamarephorura tami",
-"common": "",
-"descriptor": "Vietnamese springtail",
-"group": "Wingless Arthropods",
-"last": 2004,
-"range": "Vietnam"
-},
-{
-"sp": "Peperomia subpetiolata",
-"common": "'ala 'ala wai nui",
-"descriptor": "Epiphyte from United States (Hawaii)",
-"group": "Plant - Epiphytes",
-"last": 2012,
-"range": "United States (Hawaii)"
-},
-{
-"sp": "Macrobrachium purpureamanus",
-"common": "",
-"descriptor": "Indonesian crustacean",
-"group": "Crustaceans",
-"last": 1998,
-"range": "Indonesia"
-},
-{
-"sp": "Hogna inexorabilis",
-"common": "Inexorable Wolf Spider",
-"descriptor": "Arachnid from Saint Helena",
-"group": "Arachnids",
-"last": 1965,
-"range": "Saint Helena"
-},
-{
-"sp": "Astragalus ecbatanus",
-"common": "",
-"descriptor": "Plant from Iraq, Iran",
-"group": "Plant - Trees & Shrubs",
-"last": 2001,
-"range": "Iraq, Iran"
-},
-{
-"sp": "Emicocarpus fissifolius",
-"common": "",
-"descriptor": "Mozambican flowering plant",
-"group": "Flowering plants",
-"last": 1966,
-"range": "Mozambique"
-},
-{
-"sp": "Xenephias socotranus",
-"common": "",
-"descriptor": "Insect from Yemen",
-"group": "Insect",
-"last": 1967,
-"range": "Yemen"
-},
-{
-"sp": "Oedipina altura",
-"common": "Cartago Worm Salamander",
-"descriptor": "Costa Rican amphibian",
-"group": "Amphibian",
-"last": 1985,
-"range": "Costa Rica"
-},
-{
-"sp": "Eragrostis mauiensis",
-"common": "Maui lovegrass",
-"descriptor": "Grass from United States (Hawaii)",
-"group": "Plant - Grasses & Sedges",
-"last": 1872,
-"range": "United States (Hawaii)"
-},
-{
-"sp": "Emoia coggeri",
-"common": "Cogger\u2019s Skink",
-"descriptor": "Papuan reptile",
-"group": "Reptile",
-"last": 1963,
-"range": "Papua New Guinea"
-},
-{
-"sp": "Hypostomus goyazensis",
-"common": "",
-"descriptor": "Brazilian fish",
-"group": "Fish",
-"last": 1908,
-"range": "Brazil"
-},
-{
-"sp": "Blotiella coriacea",
-"common": "",
-"descriptor": "Tanzanian fern",
-"group": "Plant - Ferns",
-"last": 1971,
-"range": "Tanzania"
-},
-{
-"sp": "Bythiospeum putei",
-"common": "",
-"descriptor": "Snail from Germany",
-"group": "Snails & slugs",
-"last": 1961,
-"range": "Germany"
-},
-{
-"sp": "Polystachya rugosilabia",
-"common": "",
-"descriptor": "Tanzanian orchid",
-"group": "Orchids",
-"last": 1942,
-"range": "Tanzania"
-},
-{
-"sp": "Charmosyna diadema",
-"common": "New Caledonian Lorikeet",
-"descriptor": "Bird from New Caledonia",
-"group": "Bird",
-"last": 1913,
-"range": "New Caledonia"
-},
-{
-"sp": "Isoetes heldreichii",
-"common": "Pindus Quillwort",
-"descriptor": "Greek moss",
-"group": "Plant - Mosses",
-"last": 1885,
-"range": "Greece"
-},
-{
-"sp": "Melomys fulgens",
-"common": "Seram Long-tailed Melomys",
-"descriptor": "Indonesian mammal",
-"group": "Mammal",
-"last": 1994,
-"range": "Indonesia"
 },
 {
 "sp": "Mecistocephalus sechellarum",
@@ -18124,6 +17824,206 @@
 "range": "Vietnam"
 },
 {
+"sp": "Carcharhinus hemiodon",
+"common": "Pondicherry Shark",
+"descriptor": "Shark or ray from Asia",
+"group": "Cartilaginous Fish (sharks, rays, skates, and chimaeras)",
+"last": 2000,
+"range": "China, India, Indonesia, Malaysia, Oman, Pakistan"
+},
+{
+"sp": "Spirobolellus simplex",
+"common": "",
+"descriptor": "Seychellois millipede",
+"group": "Millipede",
+"last": 1951,
+"range": "Seychelles"
+},
+{
+"sp": "Desmarestia tropica",
+"common": "Tropical Acidweed",
+"descriptor": "Ecuadorian water plant",
+"group": "Plant - Aquatic plant",
+"last": 1972,
+"range": "Ecuador"
+},
+{
+"sp": "Prosadenoporus agricola",
+"common": "Bermuda land nemertean",
+"descriptor": "Worm from Bermuda",
+"group": "Worm",
+"last": 1966,
+"range": "Bermuda"
+},
+{
+"sp": "Leucoperichaetium eremophilum",
+"common": "",
+"descriptor": "Moss from Namibia",
+"group": "Plant - Mosses",
+"last": 1978,
+"range": "Namibia"
+},
+{
+"sp": "Montigyra kenti",
+"common": "",
+"descriptor": "Australian coral",
+"group": "Coral",
+"last": 2000,
+"range": "Australia"
+},
+{
+"sp": "Cereus estevesii",
+"common": "",
+"descriptor": "Brazilian cactus",
+"group": "Plant - Cactus",
+"last": 2002,
+"range": "Brazil"
+},
+{
+"sp": "Ceratophysella sp. nov. 'HC'",
+"common": "",
+"descriptor": "Vietnamese springtail",
+"group": "Wingless Arthropods",
+"last": 2006,
+"range": "Vietnam"
+},
+{
+"sp": "Peperomia subpetiolata",
+"common": "'ala 'ala wai nui",
+"descriptor": "Epiphyte from United States (Hawaii)",
+"group": "Plant - Epiphytes",
+"last": 2012,
+"range": "United States (Hawaii)"
+},
+{
+"sp": "Cambarus veitchorum",
+"common": "White Spring Cave Crayfish",
+"descriptor": "American crustacean",
+"group": "Crustaceans",
+"last": 1968,
+"range": "United States"
+},
+{
+"sp": "Araneus hortensis",
+"common": "",
+"descriptor": "Portuguese arachnid",
+"group": "Arachnids",
+"last": 1859,
+"range": "Portugal"
+},
+{
+"sp": "Encephalartos hirsutus",
+"common": "Venda Cycad",
+"descriptor": "South African plant",
+"group": "Plant - Trees & Shrubs",
+"last": 2004,
+"range": "South Africa"
+},
+{
+"sp": "Aetheolaena ledifolia",
+"common": "",
+"descriptor": "Ecuadorian flowering plant",
+"group": "Flowering plants",
+"last": 1955,
+"range": "Ecuador"
+},
+{
+"sp": "Eumecia johnstoni",
+"common": "Malawi Serpentiform Skink",
+"descriptor": "Reptile from Malawi",
+"group": "Reptile",
+"last": 1897,
+"range": "Malawi"
+},
+{
+"sp": "Gynacantha stylata",
+"common": "Seychelles Duskhawker",
+"descriptor": "Seychellois insect",
+"group": "Insect",
+"last": 1965,
+"range": "Seychelles"
+},
+{
+"sp": "Bellevalia parva",
+"common": "",
+"descriptor": "Grass from Iraq",
+"group": "Plant - Grasses & Sedges",
+"last": 1951,
+"range": "Iraq"
+},
+{
+"sp": "Taudactylus rheophilus",
+"common": "Northern Tinker Frog",
+"descriptor": "Australian amphibian",
+"group": "Amphibian",
+"last": 2000,
+"range": "Australia"
+},
+{
+"sp": "Asplenium leucostegioides",
+"common": "necklace island spleenwort",
+"descriptor": "Fern from United States (Hawaii)",
+"group": "Plant - Ferns",
+"last": 1879,
+"range": "United States (Hawaii)"
+},
+{
+"sp": "Microphis insularis",
+"common": "Andaman Pipefish",
+"descriptor": "Indian fish",
+"group": "Fish",
+"last": 1974,
+"range": "India"
+},
+{
+"sp": "Newcombia philippiana",
+"common": "",
+"descriptor": "Snail from United States (Hawaii)",
+"group": "Snails & slugs",
+"last": 1964,
+"range": "United States (Hawaii)"
+},
+{
+"sp": "Amazilia alfaroana",
+"common": "Guanacaste Hummingbird",
+"descriptor": "Costa Rican bird",
+"group": "Bird",
+"last": 1896,
+"range": "Costa Rica"
+},
+{
+"sp": "Monodelphis unistriata",
+"common": "Single-striped Opossum",
+"descriptor": "Mammal from Argentina, Brazil",
+"group": "Mammal",
+"last": 1899,
+"range": "Argentina, Brazil"
+},
+{
+"sp": "Aerangis flexuosa",
+"common": "",
+"descriptor": "Orchid from Sao Tome and Principe",
+"group": "Orchids",
+"last": 2012,
+"range": "Sao Tome and Principe"
+},
+{
+"sp": "Mecistocephalus cyclops",
+"common": "",
+"descriptor": "Seychellois centipede",
+"group": "Centipede",
+"last": 1892,
+"range": "Seychelles"
+},
+{
+"sp": "Epioblasma othcaloogensis",
+"common": "Southern Acron Riffle Shell",
+"descriptor": "American freshwater mussel",
+"group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
+"last": 1974,
+"range": "United States"
+},
+{
 "sp": "Carcharhinus obsoletus",
 "common": "Lost Shark",
 "descriptor": "Shark or ray from Malaysia, Thailand, Vietnam",
@@ -18140,132 +18040,12 @@
 "range": "Seychelles"
 },
 {
-"sp": "Desmarestia tropica",
-"common": "Tropical Acidweed",
+"sp": "Spatoglossum schmittii",
+"common": "",
 "descriptor": "Ecuadorian water plant",
 "group": "Plant - Aquatic plant",
-"last": 1972,
-"range": "Ecuador"
-},
-{
-"sp": "Montigyra kenti",
-"common": "",
-"descriptor": "Australian coral",
-"group": "Coral",
-"last": 2000,
-"range": "Australia"
-},
-{
-"sp": "Ceratophysella sp. nov. 'HC'",
-"common": "",
-"descriptor": "Vietnamese springtail",
-"group": "Wingless Arthropods",
-"last": 2006,
-"range": "Vietnam"
-},
-{
-"sp": "Potamonautes senegalensis",
-"common": "Senegal River Crab",
-"descriptor": "Crustacean from Senegal",
-"group": "Crustaceans",
-"last": 1960,
-"range": "Senegal"
-},
-{
-"sp": "Araneus hortensis",
-"common": "",
-"descriptor": "Portuguese arachnid",
-"group": "Arachnids",
-"last": 1859,
-"range": "Portugal"
-},
-{
-"sp": "Crataegus pisifera",
-"common": "Pea Hawthorn",
-"descriptor": "American plant",
-"group": "Plant - Trees & Shrubs",
-"last": 1904,
-"range": "United States"
-},
-{
-"sp": "Phyllanthus rozennae",
-"common": "",
-"descriptor": "Flowering plant from New Caledonia",
-"group": "Flowering plants",
 "last": 1978,
-"range": "New Caledonia"
-},
-{
-"sp": "Bembidion fossor (formerly Pseudophilochthus fossor)",
-"common": "Digger Ground Beetle",
-"descriptor": "Insect from Saint Helena",
-"group": "Insect",
-"last": 1876,
-"range": "Saint Helena"
-},
-{
-"sp": "Megaelosia massarti",
-"common": "",
-"descriptor": "Brazilian amphibian",
-"group": "Amphibian",
-"last": 1930,
-"range": "Brazil"
-},
-{
-"sp": "Andropogon benthamianus",
-"common": "",
-"descriptor": "Ecuadorian grass",
-"group": "Plant - Grasses & Sedges",
-"last": 1841,
 "range": "Ecuador"
-},
-{
-"sp": "Luperosaurus kubli",
-"common": "Mount Lataan Flap-legged Gecko",
-"descriptor": "Philippine reptile",
-"group": "Reptile",
-"last": 2003,
-"range": "Philippines"
-},
-{
-"sp": "Sorubim trigonocephalus",
-"common": "arrowhead shovelnose catfish",
-"descriptor": "Brazilian fish",
-"group": "Fish",
-"last": 1920,
-"range": "Brazil"
-},
-{
-"sp": "Asplenium leucostegioides",
-"common": "necklace island spleenwort",
-"descriptor": "Fern from United States (Hawaii)",
-"group": "Plant - Ferns",
-"last": 1879,
-"range": "United States (Hawaii)"
-},
-{
-"sp": "Melanopsis infracincta",
-"common": "",
-"descriptor": "Snail from Syria",
-"group": "Snails & slugs",
-"last": 1945,
-"range": "Syria"
-},
-{
-"sp": "Bulbophyllum tampoketsense",
-"common": "",
-"descriptor": "Madagascan orchid",
-"group": "Orchids",
-"last": 1923,
-"range": "Madagascar"
-},
-{
-"sp": "Pyrrhura subandina",
-"common": "Sinu Parakeet",
-"descriptor": "Colombian bird",
-"group": "Bird",
-"last": 1949,
-"range": "Colombia"
 },
 {
 "sp": "Anacamptodon marginatus",
@@ -18276,52 +18056,28 @@
 "range": "Zimbabwe, South Africa, Kenya"
 },
 {
-"sp": "Elephantulus fuscus",
-"common": "Dusky Sengi",
-"descriptor": "Mammal from Malawi, Mozambique, Zambia",
-"group": "Mammal",
-"last": 2005,
-"range": "Malawi, Mozambique, Zambia"
-},
-{
-"sp": "Pleurobema curtum",
-"common": "Black Clubshell, Curtus's Mussel",
-"descriptor": "American freshwater mussel",
-"group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
-"last": 1995,
-"range": "United States"
-},
-{
-"sp": "Spirobolellus simplex",
+"sp": "Plexaurella obesa",
 "common": "",
-"descriptor": "Seychellois millipede",
-"group": "Millipede",
-"last": 1951,
-"range": "Seychelles"
-},
-{
-"sp": "Halodule ciliata",
-"common": "Shoalgrass",
-"descriptor": "Panamanian water plant",
-"group": "Plant - Aquatic plant",
-"last": 1960,
-"range": "Panama"
-},
-{
-"sp": "Rhizopsammia wellingtoni",
-"common": "Wellington's Solitary Coral",
-"descriptor": "Ecuadorian coral",
+"descriptor": "Brazilian coral",
 "group": "Coral",
-"last": 2000,
-"range": "Ecuador"
+"last": 1985,
+"range": "Brazil"
 },
 {
-"sp": "Cryphiops luscus",
+"sp": "Delamarephorura tami",
 "common": "",
-"descriptor": "Mexican crustacean",
+"descriptor": "Vietnamese springtail",
+"group": "Wingless Arthropods",
+"last": 2004,
+"range": "Vietnam"
+},
+{
+"sp": "Perbrinckia gabadagei",
+"common": "",
+"descriptor": "Sri Lankan crustacean",
 "group": "Crustaceans",
-"last": 1986,
-"range": "Mexico"
+"last": 1996,
+"range": "Sri Lanka"
 },
 {
 "sp": "Eresus fulvus",
@@ -18332,23 +18088,31 @@
 "range": "Ukraine"
 },
 {
-"sp": "Astragalus zoharyi",
+"sp": "Psychotria balfouriana",
 "common": "",
-"descriptor": "Plant from Iraq",
+"descriptor": "Mauritian plant",
 "group": "Plant - Trees & Shrubs",
-"last": 1933,
-"range": "Iraq"
+"last": 1941,
+"range": "Mauritius"
 },
 {
-"sp": "Glaucium cuneatum",
-"common": "",
-"descriptor": "Flowering plant from Iraq",
+"sp": "Melanthera populifolia",
+"common": "grassland nehe",
+"descriptor": "Flowering plant from United States (Hawaii)",
 "group": "Flowering plants",
-"last": 1964,
-"range": "Iraq"
+"last": 1918,
+"range": "United States (Hawaii)"
 },
 {
-"sp": "Xyronotus hubbelli",
+"sp": "Paracontias vermisaurus",
+"common": "Angozongahy Stone Skink",
+"descriptor": "Madagascan reptile",
+"group": "Reptile",
+"last": 2009,
+"range": "Madagascar"
+},
+{
+"sp": "Xyronotus cohni",
 "common": "",
 "descriptor": "Mexican insect",
 "group": "Insect",
@@ -18356,36 +18120,20 @@
 "range": "Mexico"
 },
 {
-"sp": "Gastrotheca fulvorufa",
+"sp": "Desmazeria lorentii",
 "common": "",
-"descriptor": "Brazilian amphibian",
-"group": "Amphibian",
-"last": 1911,
-"range": "Brazil"
-},
-{
-"sp": "Cyperus neokunthianus",
-"common": "",
-"descriptor": "Grass from United States (Hawaii)",
+"descriptor": "Grass from Tunisia, Libya",
 "group": "Plant - Grasses & Sedges",
-"last": 1920,
-"range": "United States (Hawaii)"
+"last": 1977,
+"range": "Tunisia, Libya"
 },
 {
-"sp": "Anolis santamartae",
-"common": "Santa Marta Anole",
-"descriptor": "Colombian reptile",
-"group": "Reptile",
-"last": 1968,
-"range": "Colombia"
-},
-{
-"sp": "Haplochromis macrognathus",
+"sp": "Pristimantis xylochobates",
 "common": "",
-"descriptor": "Fish from Tanzania, Uganda, Kenya",
-"group": "Fish",
-"last": 1985,
-"range": "Tanzania, Uganda, Kenya"
+"descriptor": "Colombian amphibian",
+"group": "Amphibian",
+"last": 1998,
+"range": "Colombia"
 },
 {
 "sp": "Diplazium ulugurense",
@@ -18396,52 +18144,68 @@
 "range": "Tanzania"
 },
 {
-"sp": "Soapitia dageti",
-"common": "Redchin Panchax",
-"descriptor": "Snail from Guinea",
-"group": "Snails & slugs",
-"last": 1961,
-"range": "Guinea"
-},
-{
-"sp": "Angraecum perhumile",
+"sp": "Pseudauchenipterus jequitinhonhae",
 "common": "",
-"descriptor": "Madagascan orchid",
-"group": "Orchids",
-"last": 1925,
-"range": "Madagascar"
-},
-{
-"sp": "Aplonis pelzelni",
-"common": "Pohnpei Starling",
-"descriptor": "Bird from Micronesia",
-"group": "Bird",
-"last": 1995,
-"range": "Micronesia"
-},
-{
-"sp": "Monodelphis unistriata",
-"common": "Single-striped Opossum",
-"descriptor": "Mammal from Argentina, Brazil",
-"group": "Mammal",
-"last": 1899,
-"range": "Argentina, Brazil"
-},
-{
-"sp": "Cuneopsis demangei",
-"common": "",
-"descriptor": "Vietnamese freshwater mussel",
-"group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
-"last": 1929,
-"range": "Vietnam"
-},
-{
-"sp": "Devillea flagelliformis",
-"common": "",
-"descriptor": "Brazilian water plant",
-"group": "Plant - Aquatic plant",
-"last": 2013,
+"descriptor": "Brazilian fish",
+"group": "Fish",
+"last": 2001,
 "range": "Brazil"
+},
+{
+"sp": "Palaina albata",
+"common": "",
+"descriptor": "Snail from Palau",
+"group": "Snails & slugs",
+"last": 1949,
+"range": "Palau"
+},
+{
+"sp": "Paraclaravis geoffroyi",
+"common": "Purple-winged Ground-dove",
+"descriptor": "Bird from Argentina, Paraguay, Brazil",
+"group": "Bird",
+"last": 2005,
+"range": "Argentina, Paraguay, Brazil"
+},
+{
+"sp": "Mystacina robusta",
+"common": "New Zealand Greater Short-tailed Bat",
+"descriptor": "New Zealand mammal",
+"group": "Mammal",
+"last": 1967,
+"range": "New Zealand"
+},
+{
+"sp": "Brachionidium ciliolatum",
+"common": "Hairy Cup Orchid",
+"descriptor": "Orchid from United States (Puerto Rico)",
+"group": "Orchids",
+"last": 1969,
+"range": "United States (Puerto Rico)"
+},
+{
+"sp": "Dreissena caspia",
+"common": "",
+"descriptor": "Freshwater mussel from Middle East",
+"group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
+"last": 1980,
+"range": "Azerbaijan, Iran, Kazakhstan, Russia, Turkmenistan, Uzbekistan"
+},
+{
+"sp": "Rhinotus albifrons",
+"common": "",
+"descriptor": "Seychellois millipede",
+"group": "Millipede",
+"last": 1972,
+"range": "Seychelles"
+},
+{
+"sp": "Halodule ciliata",
+"common": "Shoalgrass",
+"descriptor": "Panamanian water plant",
+"group": "Plant - Aquatic plant",
+"last": 1960,
+"range": "Panama"
 },
 {
 "sp": "Macrobrachium oxyphilus",
@@ -18460,60 +18224,52 @@
 "range": "Egypt"
 },
 {
-"sp": "Psychotria balfouriana",
+"sp": "Stereospermum zenkeri",
 "common": "",
-"descriptor": "Mauritian plant",
+"descriptor": "Cameroonian plant",
 "group": "Plant - Trees & Shrubs",
-"last": 1941,
-"range": "Mauritius"
+"last": 1950,
+"range": "Cameroon"
 },
 {
-"sp": "Mikania iserniana",
-"common": "",
+"sp": "Egletes humifusa",
+"common": "Arkansas Lazydaisy",
 "descriptor": "Ecuadorian flowering plant",
 "group": "Flowering plants",
-"last": 1864,
+"last": 1836,
 "range": "Ecuador"
 },
 {
-"sp": "Phyllonorycter aurifascia",
-"common": "Gumwood Midget Moth",
+"sp": "Sphaerodactylus williamsi",
+"common": "Haitian Striped Sphaero",
+"descriptor": "Haitian reptile",
+"group": "Reptile",
+"last": 1978,
+"range": "Haiti"
+},
+{
+"sp": "Bembidion shepherdae (formerly Apteromimus wollastoni)",
+"common": "Wollaston's Ground Beetle",
 "descriptor": "Insect from Saint Helena",
 "group": "Insect",
-"last": 1876,
+"last": 1967,
 "range": "Saint Helena"
 },
 {
-"sp": "Atelopus boulengeri",
-"common": "Boulenger's Stubfoot Toad",
-"descriptor": "Ecuadorian amphibian",
-"group": "Amphibian",
-"last": 1984,
-"range": "Ecuador"
-},
-{
-"sp": "Lepturopetium kuniense",
+"sp": "Eleocharis lepta",
 "common": "",
-"descriptor": "Grass from Islands",
+"descriptor": "South African grass",
 "group": "Plant - Grasses & Sedges",
-"last": 2001,
-"range": "New Caledonia, Marshall Islands, Tuvalu, American Samoa, Samoa, Tokelau"
+"last": 1898,
+"range": "South Africa"
 },
 {
-"sp": "Eutropis quadratilobus",
-"common": "Bhutan Skink",
-"descriptor": "Reptile from Bhutan",
-"group": "Reptile",
-"last": 1972,
-"range": "Bhutan"
-},
-{
-"sp": "Harttia kronei",
-"common": "Krone's flat suckermouth catfish",
-"descriptor": "Brazilian fish",
-"group": "Fish",
-"last": 1908,
-"range": "Brazil"
+"sp": "Craugastor catalinae",
+"common": "Montane Streamside Frog",
+"descriptor": "Amphibian from Costa Rica, Panama",
+"group": "Amphibian",
+"last": 1990,
+"range": "Costa Rica, Panama"
 },
 {
 "sp": "Botrychium subbifoliatum",
@@ -18524,68 +18280,220 @@
 "range": "United States (Hawaii)"
 },
 {
-"sp": "Discula lyelliana",
+"sp": "Ituglanis proops",
 "common": "",
-"descriptor": "Portuguese snail",
+"descriptor": "Brazilian fish",
+"group": "Fish",
+"last": 2013,
+"range": "Brazil"
+},
+{
+"sp": "Achatinella lehuiensis",
+"common": "",
+"descriptor": "Snail from United States (Hawaii)",
 "group": "Snails & slugs",
-"last": 1875,
-"range": "Portugal"
+"last": 1933,
+"range": "United States (Hawaii)"
 },
 {
-"sp": "Bulbophyllum minax",
-"common": "",
-"descriptor": "Madagascan orchid",
-"group": "Orchids",
-"last": 1919,
-"range": "Madagascar"
-},
-{
-"sp": "Otus siaoensis",
-"common": "Siau Scops-owl",
-"descriptor": "Indonesian bird",
+"sp": "Callaeas cinereus",
+"common": "South Island Kokako",
+"descriptor": "New Zealand bird",
 "group": "Bird",
-"last": 1866,
+"last": 2007,
+"range": "New Zealand"
+},
+{
+"sp": "Melomys fulgens",
+"common": "Seram Long-tailed Melomys",
+"descriptor": "Indonesian mammal",
+"group": "Mammal",
+"last": 1994,
 "range": "Indonesia"
 },
 {
-"sp": "Piliocolobus semlikiensis",
-"common": "Eastern/Semliki's Red Colobus",
-"descriptor": "Mammal from The Democratic Republic of Congo",
-"group": "Mammal",
-"last": 1991,
-"range": "The Democratic Republic of Congo"
+"sp": "Bulbophyllum sanguineum",
+"common": "",
+"descriptor": "Madagascan orchid",
+"group": "Orchids",
+"last": 1925,
+"range": "Madagascar"
 },
 {
 "sp": "Obovaria haddletoni",
 "common": "Haddleton Lampmussel",
 "descriptor": "American freshwater mussel",
 "group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
-"last": 1970,
+"last": 1999,
 "range": "United States"
 },
 {
-"sp": "Spatoglossum schmittii",
+"sp": "Devillea flagelliformis",
 "common": "",
-"descriptor": "Ecuadorian water plant",
+"descriptor": "Brazilian water plant",
 "group": "Plant - Aquatic plant",
-"last": 1978,
-"range": "Ecuador"
-},
-{
-"sp": "Macrobrachium denticulatum",
-"common": "",
-"descriptor": "Brazilian crustacean",
-"group": "Crustaceans",
-"last": 1995,
+"last": 2013,
 "range": "Brazil"
 },
 {
-"sp": "Eresus robustus",
+"sp": "Cryphiops luscus",
 "common": "",
-"descriptor": "Spanish arachnid",
+"descriptor": "Mexican crustacean",
+"group": "Crustaceans",
+"last": 1986,
+"range": "Mexico"
+},
+{
+"sp": "Goneatara eranistes",
+"common": "Sheetweb Weaver",
+"descriptor": "American arachnid",
 "group": "Arachnids",
-"last": 1918,
+"last": 1923,
+"range": "United States"
+},
+{
+"sp": "Betula gynoterminalis",
+"common": "",
+"descriptor": "Chinese plant",
+"group": "Plant - Trees & Shrubs",
+"last": 1956,
+"range": "China"
+},
+{
+"sp": "Solanum nava (formerly Normania nava)",
+"common": "",
+"descriptor": "Spanish flowering plant",
+"group": "Flowering plants",
+"last": 1987,
 "range": "Spain"
+},
+{
+"sp": "Lerista quadrivincula",
+"common": "Four-chained Slider",
+"descriptor": "Australian reptile",
+"group": "Reptile",
+"last": 1980,
+"range": "Australia"
+},
+{
+"sp": "Chromochokwea fitzgeraldi",
+"common": "Ufipa Flightless Forest Grasshopper",
+"descriptor": "Tanzanian insect",
+"group": "Insect",
+"last": 1952,
+"range": "Tanzania"
+},
+{
+"sp": "Lepturopetium kuniense",
+"common": "",
+"descriptor": "Grass from Islands",
+"group": "Plant - Grasses & Sedges",
+"last": 2001,
+"range": "New Caledonia, Marshall Islands, Tuvalu, American Samoa, Samoa, Tokelau"
+},
+{
+"sp": "Altiphrynoides osgoodi",
+"common": "Osgood's Ethiopian Toad",
+"descriptor": "Ethiopian amphibian",
+"group": "Amphibian",
+"last": 2003,
+"range": "Ethiopia"
+},
+{
+"sp": "Blotiella coriacea",
+"common": "",
+"descriptor": "Tanzanian fern",
+"group": "Plant - Ferns",
+"last": 1971,
+"range": "Tanzania"
+},
+{
+"sp": "Sartor tucuruiense",
+"common": "",
+"descriptor": "Brazilian fish",
+"group": "Fish",
+"last": 1987,
+"range": "Brazil"
+},
+{
+"sp": "Soapitia dageti",
+"common": "Redchin Panchax",
+"descriptor": "Snail from Guinea",
+"group": "Snails & slugs",
+"last": 1961,
+"range": "Guinea"
+},
+{
+"sp": "Lophura edwardsi",
+"common": "Edwards's Pheasant",
+"descriptor": "Vietnamese bird",
+"group": "Bird",
+"last": 2000,
+"range": "Vietnam"
+},
+{
+"sp": "Mesocapromys sanfelipensis",
+"common": "Little Earth Hutia",
+"descriptor": "Cuban mammal",
+"group": "Mammal",
+"last": 1978,
+"range": "Cuba"
+},
+{
+"sp": "Angraecum palmiforme",
+"common": "",
+"descriptor": "Mauritian orchid",
+"group": "Orchids",
+"last": 2005,
+"range": "Mauritius"
+},
+{
+"sp": "Pleurobema curtum",
+"common": "Black Clubshell, Curtus's Mussel",
+"descriptor": "American freshwater mussel",
+"group": "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)",
+"last": 1995,
+"range": "United States"
+},
+{
+"sp": "Bifurcaria galapagensis",
+"common": "Gal\u00e1pagos Stringweed",
+"descriptor": "Ecuadorian water plant",
+"group": "Plant - Aquatic plant",
+"last": 1983,
+"range": "Ecuador"
+},
+{
+"sp": "Pseudodiploexochus leleupi",
+"common": "Lelup's Knobbly Woodlouse",
+"descriptor": "Crustacean from St. Helena",
+"group": "Crustaceans",
+"last": 1967,
+"range": "St. Helena"
+},
+{
+"sp": "Lepthyphantes messapicus",
+"common": "",
+"descriptor": "Italian arachnid",
+"group": "Arachnids",
+"last": 1939,
+"range": "Italy"
+},
+{
+"sp": "Agelanthus rondensis",
+"common": "",
+"descriptor": "Tanzanian plant",
+"group": "Plant - Trees & Shrubs",
+"last": 1903,
+"range": "Tanzania"
+},
+{
+"sp": "Lysimachia forbesii",
+"common": "Castle Trail yellow loosestrife",
+"descriptor": "Flowering plant from United States (Hawaii)",
+"group": "Flowering plants",
+"last": 1934,
+"range": "United States (Hawaii)"
 }
 ],
 "longest": [
@@ -18598,21 +18506,21 @@
 "range": "Bolivia",
 "family": "Leptotyphlopidae",
 "rl": "DD",
-"n_dated": 22,
+"n_dated": 23,
 "gbif_total": 0,
 "gbif_latest": null
 },
 {
 "group": "Lizards",
-"sp": "Cryptoblepharus ahli",
-"common": "Ahl's Snake-eyed Skink",
-"last": 1848,
-"gap": 178,
-"range": "Mozambique",
+"sp": "Tachygyia microlepis",
+"common": "Giant Tonga Skink",
+"last": 1832,
+"gap": 194,
+"range": "Tonga",
 "family": "Scincidae",
-"rl": "DD",
-"n_dated": 446,
-"gbif_total": 0,
+"rl": "CR(PE)",
+"n_dated": 447,
+"gbif_total": 2,
 "gbif_latest": null
 },
 {
@@ -18636,7 +18544,7 @@
 "gap": 61,
 "range": "Mexico",
 "family": "Kinosternidae",
-"rl": "LC",
+"rl": "VU",
 "n_dated": 3,
 "gbif_total": 0,
 "gbif_latest": null
@@ -18650,7 +18558,7 @@
 "range": "India",
 "family": "Rhacophoridae",
 "rl": "CR",
-"n_dated": 174,
+"n_dated": 184,
 "gbif_total": 0,
 "gbif_latest": null
 },
@@ -18658,12 +18566,12 @@
 "group": "Toads",
 "sp": "Duttaphrynus valhallae",
 "common": "Pulo Weh Toad",
-"last": 1909,
-"gap": 117,
+"last": 1910,
+"gap": 116,
 "range": "Indonesia",
 "family": "Bufonidae",
 "rl": "DD",
-"n_dated": 64,
+"n_dated": 68,
 "gbif_total": 5,
 "gbif_latest": 1910
 },
@@ -18676,7 +18584,7 @@
 "range": "Kyrgyzstan, Tajikistan, Uzbekistan",
 "family": "Hynobiidae",
 "rl": "DD",
-"n_dated": 18,
+"n_dated": 17,
 "gbif_total": 0,
 "gbif_latest": null
 },
@@ -18702,22 +18610,22 @@
 "range": "Indonesia",
 "family": "Strigidae",
 "rl": "CR",
-"n_dated": 46,
+"n_dated": 39,
 "gbif_total": 0,
 "gbif_latest": null
 },
 {
 "group": "Mammals",
-"sp": "Uromys imperator",
-"common": "Emperor Rat",
-"last": 1887,
-"gap": 139,
-"range": "Solomon Islands",
-"family": "Muridae",
+"sp": "Pteropus aruensis",
+"common": "Aru Flying Fox",
+"last": 1865,
+"gap": 161,
+"range": "Indonesia",
+"family": "Pteropodidae",
 "rl": "CR(PE)",
-"n_dated": 55,
-"gbif_total": 4,
-"gbif_latest": null
+"n_dated": 54,
+"gbif_total": 8,
+"gbif_latest": 1865
 },
 {
 "group": "Fish",
@@ -18728,7 +18636,7 @@
 "range": "Indonesia",
 "family": "Cyprinidae",
 "rl": "CR(PE)",
-"n_dated": 326,
+"n_dated": 245,
 "gbif_total": 0,
 "gbif_latest": null
 },
@@ -18741,7 +18649,7 @@
 "range": "Brazil",
 "family": "Heteragrionidae",
 "rl": "DD",
-"n_dated": 195,
+"n_dated": 200,
 "gbif_total": 2,
 "gbif_latest": null
 },
@@ -18754,7 +18662,7 @@
 "range": "Egypt",
 "family": "Eresidae",
 "rl": "not in IUCN index",
-"n_dated": 54,
+"n_dated": 55,
 "gbif_total": 0,
 "gbif_latest": null
 },
@@ -18767,22 +18675,22 @@
 "range": "Fiji",
 "family": "Assimineidae",
 "rl": "CR(PE)",
-"n_dated": 72,
+"n_dated": 124,
 "gbif_total": 0,
 "gbif_latest": null
 },
 {
 "group": "Clams & mussels",
-"sp": "Epioblasma othcaloogensis",
-"common": "Southern Acron Riffle Shell",
-"last": 1974,
-"gap": 52,
+"sp": "Pleurobema verum",
+"common": "True Pigtoe",
+"last": 1916,
+"gap": 110,
 "range": "United States",
 "family": "Unionidae",
-"rl": "CR(PE)",
-"n_dated": 6,
-"gbif_total": 113,
-"gbif_latest": 1974
+"rl": "EX",
+"n_dated": 7,
+"gbif_total": 82,
+"gbif_latest": 1916
 },
 {
 "group": "Crustaceans",
@@ -18858,36 +18766,12 @@
 "range": "Ecuador",
 "family": "Myrtaceae",
 "rl": "CR(PE)",
-"n_dated": 245,
+"n_dated": 244,
 "gbif_total": 15,
 "gbif_latest": 1828
 }
 ],
 "longest_rejected": [
-{
-"group": "Lizards",
-"sp": "Trachylepis maculata",
-"last": 1839,
-"why": "GBIF holds occurrences to 1943",
-"gbif_latest": 1943,
-"gbif_total": 6
-},
-{
-"group": "Lizards",
-"sp": "Celestus occiduus",
-"last": 1840,
-"why": "GBIF holds occurrences to 1937",
-"gbif_latest": 1937,
-"gbif_total": 30
-},
-{
-"group": "Frogs",
-"sp": "Cycloramphus fuliginosus",
-"last": 1838,
-"why": "GBIF holds occurrences to 2014",
-"gbif_latest": 2014,
-"gbif_total": 152
-},
 {
 "group": "Frogs",
 "sp": "Cycloramphus brasiliensis",
@@ -18902,55 +18786,15 @@
 },
 {
 "group": "Frogs",
-"sp": "Afrixalus schneideri",
-"last": 1889,
-"why": "GBIF holds occurrences to 1957",
-"gbif_latest": 1957,
-"gbif_total": 10
-},
-{
-"group": "Frogs",
-"sp": "Cycloramphus asper",
-"last": 1899,
-"why": "GBIF holds occurrences to 1979",
-"gbif_latest": 1979,
-"gbif_total": 133
-},
-{
-"group": "Frogs",
 "sp": "Cycloramphus bolitoglossus",
 "last": 1899,
 "why": "marked found again on this site: silent 58 years after 1899, then a verified record in 2026 (research-grade photo); source: https://www.gbif.org/occurrence/6413210353"
 },
 {
 "group": "Frogs",
-"sp": "Cycloramphus ohausi",
-"last": 1907,
-"why": "GBIF holds occurrences to 1977",
-"gbif_latest": 1977,
-"gbif_total": 62
-},
-{
-"group": "Frogs",
-"sp": "Thoropa petropolitana",
-"last": 1907,
-"why": "GBIF holds occurrences to 1977",
-"gbif_latest": 1977,
-"gbif_total": 295
-},
-{
-"group": "Frogs",
 "sp": "Gastrotheca microdiscus",
 "last": 1910,
 "why": "marked found again on this site: silent 23 years after 1910, then a verified record in 2017 (museum preserved specimen UNICAMP 24039); source: https://www.gbif.org/occurrence/2973800704"
-},
-{
-"group": "Frogs",
-"sp": "Gastrotheca fulvorufa",
-"last": 1911,
-"why": "GBIF holds occurrences to 1977",
-"gbif_latest": 1977,
-"gbif_total": 4
 },
 {
 "group": "Frogs",
@@ -18970,27 +18814,9 @@
 },
 {
 "group": "Fish",
-"sp": "Astyanax scabripinnis",
-"last": 1842,
-"why": "GBIF holds occurrences to 2018",
-"gbif_latest": 2018,
-"gbif_total": 1488
-},
-{
-"group": "Fish",
-"sp": "Trichomycterus nigricans",
-"last": 1846,
-"why": "GBIF holds occurrences to 2002",
-"gbif_latest": 2002,
-"gbif_total": 6
-},
-{
-"group": "Fish",
 "sp": "Eigenmannia microstoma",
 "last": 1852,
-"why": "GBIF holds occurrences to 2017",
-"gbif_latest": 2017,
-"gbif_total": 64
+"why": "marked found again on this site: Brazilian specimens run to 1993, then nothing until a 2005 specimen (11 years 9 months), then continuous to a specimen collected 2017-03-20; Guyanese and Venezuelan lots were set aside as outside the species' known country. Genus is taxonomically messy."
 },
 {
 "group": "Spiders & scorpions",
@@ -19005,25 +18831,9 @@
 "why": "GBIF name match was HIGHERRANK, not EXACT"
 },
 {
-"group": "Clams & mussels",
-"sp": "Cuneopsis demangei",
-"last": 1929,
-"why": "GBIF holds occurrences to 2021",
-"gbif_latest": 2021,
-"gbif_total": 11
-},
-{
-"group": "Clams & mussels",
-"sp": "Obovaria haddletoni",
-"last": 1970,
-"why": "GBIF holds occurrences to 1999",
-"gbif_latest": 1999,
-"gbif_total": 5
-},
-{
 "group": "Crustaceans",
 "sp": "Afrithelphusa afzelii",
-"last": 1790,
+"last": 1796,
 "why": "refound; cited on this site as the 225-year record"
 }
 ],
@@ -19038,25 +18848,25 @@
 },
 {
 "group": "Lizards",
-"lost": 473,
+"lost": 474,
 "described": 8003,
-"per_1000": 59.1,
+"per_1000": 59.2,
 "source": "Reptile Database",
 "as_of": "June 2026"
 },
 {
 "group": "Frogs & toads",
-"lost": 269,
+"lost": 277,
 "described": 8011,
-"per_1000": 33.6,
+"per_1000": 34.6,
 "source": "AmphibiaWeb",
 "as_of": "12 Aug 2026"
 },
 {
 "group": "Salamanders & newts",
-"lost": 23,
+"lost": 22,
 "described": 837,
-"per_1000": 27.5,
+"per_1000": 26.3,
 "source": "AmphibiaWeb",
 "as_of": "12 Aug 2026"
 },
@@ -19070,9 +18880,9 @@
 },
 {
 "group": "Snakes",
-"lost": 58,
+"lost": 59,
 "described": 4249,
-"per_1000": 13.7,
+"per_1000": 13.9,
 "source": "Reptile Database",
 "as_of": "June 2026"
 },
@@ -19086,17 +18896,17 @@
 },
 {
 "group": "Mammals",
-"lost": 64,
+"lost": 63,
 "described": 6774,
-"per_1000": 9.4,
+"per_1000": 9.3,
 "source": "Mammal Diversity Database v2.5",
 "as_of": "28 Jul 2026"
 },
 {
 "group": "Birds",
-"lost": 54,
+"lost": 47,
 "described": 11063,
-"per_1000": 4.9,
+"per_1000": 4.2,
 "source": "IOC World Bird List v15.2",
 "as_of": "13 Apr 2026"
 },
@@ -19113,48 +18923,48 @@
 "rows": [
 {
 "c": "China",
-"lost": 26,
-"new": 479
+"lost": 25,
+"new": 476
 },
 {
 "c": "Brazil",
-"lost": 265,
-"new": 226
+"lost": 184,
+"new": 228
 },
 {
 "c": "India",
-"lost": 43,
-"new": 261
+"lost": 42,
+"new": 266
 },
 {
 "c": "Ecuador",
-"lost": 102,
-"new": 170
+"lost": 100,
+"new": 171
 },
 {
 "c": "Madagascar",
 "lost": 99,
-"new": 166
+"new": 170
 },
 {
 "c": "Peru",
 "lost": 34,
-"new": 192
+"new": 184
 },
 {
 "c": "Vietnam",
 "lost": 34,
-"new": 160
+"new": 158
 },
 {
 "c": "Colombia",
 "lost": 79,
-"new": 109
+"new": 108
 },
 {
 "c": "Indonesia",
-"lost": 77,
-"new": 94
+"lost": 80,
+"new": 91
 },
 {
 "c": "Mexico",
@@ -19163,19 +18973,18 @@
 },
 {
 "c": "Australia",
-"lost": 49,
-"new": 104
+"lost": 51,
+"new": 100
 },
 {
-"c": "Papua New Guinea",
-"lost": 24,
-"new": 98
+"c": "United States",
+"lost": 132,
+"new": 19
 }
 ],
 "overlap": [
 "Australia",
 "Brazil",
-"China",
 "Colombia",
 "Ecuador",
 "India",
@@ -19184,12 +18993,13 @@
 "Malaysia",
 "Mexico",
 "New Caledonia",
+"Papua New Guinea",
 "Peru",
 "Vietnam"
 ],
 "n_overlap": 13,
-"hawaii": 54,
-"us_lost": 91
+"hawaii": 89,
+"us_lost": 132
 },
 "countries": {
 "Algeria": {
@@ -19205,15 +19015,15 @@
 "also": []
 },
 "Angola": {
-"n": 6,
+"n": 5,
 "grp": {
 "Mammal": 1,
-"Insect": 2,
+"Insect": 1,
 "Crustaceans": 2,
 "Reptile": 1
 },
 "cls": {
-"long-lost": 6
+"long-lost": 5
 },
 "also": []
 },
@@ -19228,29 +19038,28 @@
 "Mammal": 2
 },
 "cls": {
-"lost": 9,
+"lost": 8,
 "long-lost": 4,
-"rediscovered": 4,
+"rediscovered": 5,
 "unclassified": 1
 },
 "also": []
 },
 "Australia": {
-"n": 52,
+"n": 53,
 "grp": {
-"Reptile": 32,
+"Reptile": 34,
 "Snails & slugs": 1,
 "Insect": 2,
 "Fish": 12,
 "Amphibian": 2,
-"Coral": 2,
-"Bird": 1
+"Coral": 2
 },
 "cls": {
 "unclassified": 4,
-"lost": 32,
-"rediscovered": 10,
-"long-lost": 6
+"lost": 25,
+"rediscovered": 19,
+"long-lost": 5
 },
 "also": []
 },
@@ -19266,14 +19075,12 @@
 "also": []
 },
 "Azerbaijan": {
-"n": 2,
+"n": 1,
 "grp": {
-"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 1,
-"Fish": 1
+"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 1
 },
 "cls": {
-"lost": 1,
-"long-lost": 1
+"lost": 1
 },
 "also": []
 },
@@ -19285,8 +19092,7 @@
 "Bird": 1
 },
 "cls": {
-"rediscovered": 1,
-"lost": 1,
+"rediscovered": 2,
 "long-lost": 1
 },
 "also": []
@@ -19299,7 +19105,8 @@
 "Bird": 1
 },
 "cls": {
-"long-lost": 3
+"long-lost": 2,
+"lost": 1
 },
 "also": []
 },
@@ -19350,13 +19157,13 @@
 "also": []
 },
 "Brazil": {
-"n": 269,
+"n": 188,
 "grp": {
-"Reptile": 20,
-"Fish": 185,
+"Reptile": 19,
+"Fish": 107,
 "Bird": 6,
-"Amphibian": 47,
-"Insect": 4,
+"Amphibian": 44,
+"Insect": 5,
 "Orchids": 1,
 "Plant - Cactus": 1,
 "Plant - Aquatic plant": 1,
@@ -19365,10 +19172,10 @@
 "Coral": 1
 },
 "cls": {
-"lost": 29,
-"long-lost": 220,
-"rediscovered": 15,
-"unclassified": 5
+"lost": 80,
+"long-lost": 59,
+"rediscovered": 46,
+"unclassified": 3
 },
 "also": []
 },
@@ -19378,7 +19185,8 @@
 "Reptile": 3
 },
 "cls": {
-"long-lost": 2,
+"long-lost": 1,
+"rediscovered": 1,
 "lost": 1
 },
 "also": []
@@ -19406,17 +19214,16 @@
 "also": []
 },
 "Cameroon": {
-"n": 16,
+"n": 15,
 "grp": {
 "Amphibian": 4,
 "Reptile": 8,
-"Insect": 1,
 "Flowering plants": 1,
 "Plant - Trees & Shrubs": 1,
 "Crustaceans": 1
 },
 "cls": {
-"long-lost": 8,
+"long-lost": 7,
 "rediscovered": 3,
 "lost": 5
 },
@@ -19432,7 +19239,8 @@
 "cls": {
 "rediscovered": 1,
 "unclassified": 3,
-"long-lost": 2
+"long-lost": 1,
+"lost": 1
 },
 "also": []
 },
@@ -19482,9 +19290,9 @@
 "also": []
 },
 "Colombia": {
-"n": 90,
+"n": 89,
 "grp": {
-"Amphibian": 66,
+"Amphibian": 65,
 "Reptile": 12,
 "Fish": 2,
 "Bird": 2,
@@ -19496,9 +19304,9 @@
 "Orchids": 1
 },
 "cls": {
-"lost": 65,
-"rediscovered": 8,
-"long-lost": 16,
+"lost": 61,
+"rediscovered": 14,
+"long-lost": 13,
 "unclassified": 1
 },
 "also": []
@@ -19515,12 +19323,14 @@
 "also": []
 },
 "Cook Islands": {
-"n": 1,
+"n": 2,
 "grp": {
-"Reptile": 1
+"Reptile": 1,
+"Snails & slugs": 1
 },
 "cls": {
-"rediscovered": 1
+"rediscovered": 1,
+"long-lost": 1
 },
 "also": []
 },
@@ -19559,9 +19369,9 @@
 "Mammal": 3
 },
 "cls": {
-"lost": 9,
+"lost": 8,
 "rediscovered": 1,
-"long-lost": 3
+"long-lost": 4
 },
 "also": []
 },
@@ -19571,14 +19381,14 @@
 "Insect": 1
 },
 "cls": {
-"long-lost": 1
+"rediscovered": 1
 },
 "also": []
 },
 "Democratic Republic of the Congo": {
-"n": 38,
+"n": 37,
 "grp": {
-"Insect": 7,
+"Insect": 6,
 "Amphibian": 3,
 "Bird": 2,
 "Reptile": 13,
@@ -19587,10 +19397,10 @@
 "Snails & slugs": 4
 },
 "cls": {
-"long-lost": 25,
-"lost": 2,
-"unclassified": 10,
-"rediscovered": 1
+"long-lost": 23,
+"lost": 3,
+"unclassified": 9,
+"rediscovered": 2
 },
 "also": []
 },
@@ -19612,17 +19422,17 @@
 "Amphibian": 3
 },
 "cls": {
-"rediscovered": 3,
-"lost": 6,
+"rediscovered": 4,
+"lost": 5,
 "long-lost": 3
 },
 "also": []
 },
 "Ecuador": {
-"n": 114,
+"n": 111,
 "grp": {
-"Flowering plants": 30,
-"Amphibian": 36,
+"Flowering plants": 29,
+"Amphibian": 34,
 "Plant - Grasses & Sedges": 2,
 "Fish": 2,
 "Plant - Trees & Shrubs": 7,
@@ -19637,10 +19447,10 @@
 "Coral": 1
 },
 "cls": {
-"long-lost": 52,
+"long-lost": 42,
 "unclassified": 12,
-"lost": 41,
-"rediscovered": 9
+"lost": 46,
+"rediscovered": 11
 },
 "also": []
 },
@@ -19663,34 +19473,33 @@
 "Mammal": 1
 },
 "cls": {
-"long-lost": 5
+"long-lost": 4,
+"lost": 1
 },
 "also": []
 },
 "Eritrea": {
-"n": 2,
+"n": 1,
 "grp": {
-"Mammal": 1,
-"Insect": 1
+"Mammal": 1
 },
 "cls": {
-"lost": 1,
-"long-lost": 1
+"lost": 1
 },
 "also": []
 },
 "Ethiopia": {
-"n": 12,
+"n": 11,
 "grp": {
 "Flowering plants": 1,
 "Reptile": 2,
 "Mammal": 3,
 "Amphibian": 2,
-"Insect": 3,
+"Insect": 2,
 "Plant - Grasses & Sedges": 1
 },
 "cls": {
-"long-lost": 8,
+"long-lost": 7,
 "lost": 3,
 "rediscovered": 1
 },
@@ -19716,8 +19525,8 @@
 "Insect": 4
 },
 "cls": {
-"lost": 8,
-"long-lost": 8
+"long-lost": 9,
+"lost": 7
 },
 "also": []
 },
@@ -19729,9 +19538,10 @@
 "Fish": 2
 },
 "cls": {
-"unclassified": 5,
+"unclassified": 4,
 "long-lost": 2,
-"lost": 4
+"lost": 2,
+"rediscovered": 3
 },
 "also": []
 },
@@ -19759,16 +19569,16 @@
 "also": []
 },
 "Gabon": {
-"n": 6,
+"n": 5,
 "grp": {
 "Reptile": 4,
-"Plant - Trees & Shrubs": 1,
-"Insect": 1
+"Plant - Trees & Shrubs": 1
 },
 "cls": {
-"long-lost": 4,
+"long-lost": 2,
 "rediscovered": 1,
-"unclassified": 1
+"unclassified": 1,
+"lost": 1
 },
 "also": []
 },
@@ -19778,61 +19588,58 @@
 "Arachnids": 2
 },
 "cls": {
-"long-lost": 2
+"rediscovered": 1,
+"long-lost": 1
 },
 "also": []
 },
 "Germany": {
-"n": 5,
+"n": 4,
 "grp": {
-"Snails & slugs": 4,
-"Fish": 1
+"Snails & slugs": 4
 },
 "cls": {
 "unclassified": 3,
-"long-lost": 1,
-"lost": 1
+"long-lost": 1
 },
 "also": []
 },
 "Ghana": {
-"n": 4,
+"n": 3,
 "grp": {
 "Reptile": 2,
-"Amphibian": 1,
 "Mammal": 1
 },
 "cls": {
 "rediscovered": 1,
 "long-lost": 1,
-"lost": 2
+"lost": 1
 },
 "also": []
 },
 "Greece": {
-"n": 10,
+"n": 8,
 "grp": {
-"Fish": 1,
 "Insect": 3,
-"Snails & slugs": 5,
-"Plant - Mosses": 1
+"Snails & slugs": 5
 },
 "cls": {
-"unclassified": 3,
-"long-lost": 3,
+"long-lost": 2,
+"unclassified": 2,
 "lost": 4
 },
 "also": []
 },
 "Guadeloupe": {
-"n": 6,
+"n": 7,
 "grp": {
+"Snails & slugs": 1,
 "Reptile": 4,
 "Bird": 1,
 "Orchids": 1
 },
 "cls": {
-"long-lost": 5,
+"long-lost": 6,
 "lost": 1
 },
 "also": []
@@ -19877,8 +19684,7 @@
 "Reptile": 4
 },
 "cls": {
-"long-lost": 1,
-"lost": 3
+"lost": 4
 },
 "also": []
 },
@@ -19891,9 +19697,9 @@
 "Flowering plants": 1
 },
 "cls": {
-"long-lost": 8,
+"long-lost": 7,
 "lost": 15,
-"rediscovered": 2
+"rediscovered": 3
 },
 "also": []
 },
@@ -19904,8 +19710,9 @@
 "Reptile": 1
 },
 "cls": {
-"lost": 12,
-"long-lost": 1
+"lost": 10,
+"long-lost": 1,
+"rediscovered": 2
 },
 "also": []
 },
@@ -19915,14 +19722,14 @@
 "Crustaceans": 1
 },
 "cls": {
-"long-lost": 1
+"rediscovered": 1
 },
 "also": []
 },
 "India": {
-"n": 50,
+"n": 49,
 "grp": {
-"Reptile": 16,
+"Reptile": 15,
 "Mammal": 2,
 "Amphibian": 14,
 "Cartilaginous Fish (sharks, rays, skates, and chimaeras)": 1,
@@ -19934,31 +19741,31 @@
 "Orchids": 1
 },
 "cls": {
-"long-lost": 24,
+"long-lost": 19,
 "lost": 14,
-"rediscovered": 5,
+"rediscovered": 9,
 "unclassified": 7
 },
 "also": []
 },
 "Indonesia": {
-"n": 90,
+"n": 94,
 "grp": {
 "Fish": 15,
 "Mammal": 9,
 "Insect": 2,
 "Cartilaginous Fish (sharks, rays, skates, and chimaeras)": 1,
-"Reptile": 56,
-"Bird": 3,
+"Reptile": 61,
+"Bird": 2,
 "Amphibian": 2,
 "Crustaceans": 1,
 "Coral": 1
 },
 "cls": {
-"lost": 31,
-"unclassified": 8,
-"long-lost": 45,
-"rediscovered": 6
+"lost": 28,
+"unclassified": 7,
+"long-lost": 44,
+"rediscovered": 15
 },
 "also": []
 },
@@ -19970,8 +19777,9 @@
 "Reptile": 2
 },
 "cls": {
-"lost": 4,
-"long-lost": 1
+"lost": 3,
+"long-lost": 1,
+"rediscovered": 1
 },
 "also": []
 },
@@ -19985,9 +19793,10 @@
 "Fish": 1
 },
 "cls": {
-"lost": 4,
+"lost": 3,
 "long-lost": 13,
-"unclassified": 2
+"unclassified": 2,
+"rediscovered": 1
 },
 "also": []
 },
@@ -20010,8 +19819,9 @@
 },
 "cls": {
 "long-lost": 13,
-"unclassified": 4,
-"lost": 3
+"unclassified": 1,
+"lost": 4,
+"rediscovered": 2
 },
 "also": []
 },
@@ -20044,15 +19854,16 @@
 "also": []
 },
 "Japan": {
-"n": 4,
+"n": 6,
 "grp": {
+"Snails & slugs": 3,
 "Fish": 2,
-"Mammal": 1,
-"Bird": 1
+"Mammal": 1
 },
 "cls": {
+"long-lost": 4,
 "lost": 1,
-"long-lost": 3
+"rediscovered": 1
 },
 "also": []
 },
@@ -20080,12 +19891,12 @@
 "also": []
 },
 "Kenya": {
-"n": 24,
+"n": 23,
 "grp": {
 "Plant - Mosses": 1,
 "Amphibian": 1,
 "Orchids": 1,
-"Insect": 2,
+"Insect": 1,
 "Fish": 12,
 "Reptile": 3,
 "Mammal": 1,
@@ -20093,8 +19904,8 @@
 "Snails & slugs": 1
 },
 "cls": {
-"lost": 13,
-"long-lost": 8,
+"lost": 14,
+"long-lost": 6,
 "rediscovered": 2,
 "unclassified": 1
 },
@@ -20170,9 +19981,9 @@
 "Amphibian": 1
 },
 "cls": {
-"rediscovered": 21,
-"long-lost": 44,
-"lost": 28,
+"rediscovered": 26,
+"long-lost": 36,
+"lost": 31,
 "unclassified": 7
 },
 "also": []
@@ -20190,9 +20001,9 @@
 "also": []
 },
 "Malaysia": {
-"n": 43,
+"n": 45,
 "grp": {
-"Reptile": 25,
+"Reptile": 27,
 "Cartilaginous Fish (sharks, rays, skates, and chimaeras)": 2,
 "Fish": 1,
 "Amphibian": 5,
@@ -20204,10 +20015,10 @@
 "Plant - Trees & Shrubs": 1
 },
 "cls": {
-"lost": 24,
+"lost": 22,
 "unclassified": 6,
-"long-lost": 11,
-"rediscovered": 2
+"long-lost": 9,
+"rediscovered": 8
 },
 "also": []
 },
@@ -20227,17 +20038,18 @@
 "Flowering plants": 1
 },
 "cls": {
-"long-lost": 1
+"rediscovered": 1
 },
 "also": []
 },
 "Martinique": {
-"n": 3,
+"n": 4,
 "grp": {
-"Reptile": 3
+"Reptile": 3,
+"Snails & slugs": 1
 },
 "cls": {
-"long-lost": 3
+"long-lost": 4
 },
 "also": []
 },
@@ -20252,18 +20064,17 @@
 "also": []
 },
 "Mauritius": {
-"n": 7,
+"n": 10,
 "grp": {
 "Orchids": 2,
 "Flowering plants": 1,
+"Snails & slugs": 5,
 "Insect": 1,
-"Snails & slugs": 1,
-"Reptile": 1,
 "Plant - Trees & Shrubs": 1
 },
 "cls": {
 "unclassified": 1,
-"long-lost": 5,
+"long-lost": 8,
 "lost": 1
 },
 "also": []
@@ -20281,10 +20092,10 @@
 "Mammal": 7
 },
 "cls": {
-"long-lost": 27,
+"long-lost": 21,
 "lost": 33,
-"unclassified": 3,
-"rediscovered": 6
+"rediscovered": 13,
+"unclassified": 2
 },
 "also": []
 },
@@ -20294,7 +20105,7 @@
 "Arachnids": 1
 },
 "cls": {
-"unclassified": 1
+"lost": 1
 },
 "also": []
 },
@@ -20330,10 +20141,10 @@
 "Flowering plants": 1
 },
 "cls": {
-"long-lost": 4,
-"lost": 2,
+"long-lost": 3,
+"lost": 1,
 "unclassified": 1,
-"rediscovered": 1
+"rediscovered": 3
 },
 "also": []
 },
@@ -20347,8 +20158,8 @@
 "Mammal": 1
 },
 "cls": {
-"rediscovered": 2,
-"long-lost": 4,
+"rediscovered": 3,
+"long-lost": 3,
 "unclassified": 1,
 "lost": 5
 },
@@ -20389,9 +20200,9 @@
 "Plant - Grasses & Sedges": 1
 },
 "cls": {
-"lost": 25,
+"long-lost": 8,
 "rediscovered": 7,
-"long-lost": 9
+"lost": 26
 },
 "also": []
 },
@@ -20407,7 +20218,8 @@
 },
 "cls": {
 "lost": 7,
-"long-lost": 9
+"long-lost": 6,
+"rediscovered": 3
 },
 "also": []
 },
@@ -20435,6 +20247,16 @@
 },
 "also": []
 },
+"Norfolk Island": {
+"n": 1,
+"grp": {
+"Snails & slugs": 1
+},
+"cls": {
+"long-lost": 1
+},
+"also": []
+},
 "North Korea": {
 "n": 2,
 "grp": {
@@ -20442,7 +20264,8 @@
 "Reptile": 1
 },
 "cls": {
-"long-lost": 2
+"long-lost": 1,
+"lost": 1
 },
 "also": []
 },
@@ -20478,7 +20301,8 @@
 },
 "cls": {
 "long-lost": 2,
-"lost": 9
+"lost": 7,
+"rediscovered": 2
 },
 "also": []
 },
@@ -20488,42 +20312,43 @@
 "Snails & slugs": 12
 },
 "cls": {
-"long-lost": 9,
-"lost": 2,
-"unclassified": 1
+"lost": 7,
+"unclassified": 1,
+"long-lost": 4
 },
 "also": []
 },
 "Panama": {
-"n": 22,
+"n": 21,
 "grp": {
 "Fish": 3,
-"Amphibian": 13,
+"Amphibian": 12,
 "Reptile": 3,
 "Flowering plants": 1,
 "Plant - Aquatic plant": 1,
 "Coral": 1
 },
 "cls": {
-"rediscovered": 2,
-"lost": 16,
+"rediscovered": 3,
+"lost": 14,
 "long-lost": 2,
 "unclassified": 2
 },
 "also": []
 },
 "Papua New Guinea": {
-"n": 32,
+"n": 36,
 "grp": {
-"Insect": 3,
-"Reptile": 24,
+"Insect": 4,
+"Reptile": 27,
 "Fish": 3,
 "Mammal": 2
 },
 "cls": {
-"long-lost": 16,
+"long-lost": 18,
 "unclassified": 1,
-"lost": 15
+"lost": 16,
+"rediscovered": 1
 },
 "also": []
 },
@@ -20541,23 +20366,23 @@
 "also": []
 },
 "People's Republic of China": {
-"n": 30,
+"n": 28,
 "grp": {
 "Plant - Trees & Shrubs": 2,
-"Amphibian": 4,
+"Amphibian": 3,
 "Fish": 10,
 "Cartilaginous Fish (sharks, rays, skates, and chimaeras)": 1,
 "Crustaceans": 2,
 "Reptile": 6,
 "Arachnids": 1,
 "Mammal": 2,
-"Snails & slugs": 1,
-"Bird": 1
+"Snails & slugs": 1
 },
 "cls": {
-"long-lost": 14,
 "lost": 11,
-"unclassified": 5
+"rediscovered": 3,
+"unclassified": 5,
+"long-lost": 9
 },
 "also": []
 },
@@ -20572,28 +20397,28 @@
 "Fish": 1
 },
 "cls": {
-"long-lost": 9,
-"rediscovered": 1,
-"lost": 23,
+"long-lost": 6,
+"rediscovered": 3,
+"lost": 24,
 "unclassified": 3
 },
 "also": []
 },
 "Philippines": {
-"n": 31,
+"n": 32,
 "grp": {
 "Fish": 4,
-"Reptile": 19,
+"Reptile": 20,
 "Mammal": 1,
 "Bird": 2,
 "Insect": 4,
 "Amphibian": 1
 },
 "cls": {
-"lost": 13,
-"long-lost": 13,
-"unclassified": 4,
-"rediscovered": 1
+"lost": 14,
+"long-lost": 12,
+"rediscovered": 4,
+"unclassified": 2
 },
 "also": []
 },
@@ -20605,8 +20430,8 @@
 "Snails & slugs": 8
 },
 "cls": {
-"long-lost": 16,
-"lost": 2,
+"long-lost": 15,
+"lost": 3,
 "unclassified": 8
 },
 "also": [
@@ -20614,13 +20439,12 @@
 ]
 },
 "Republic of the Congo": {
-"n": 2,
+"n": 1,
 "grp": {
-"Insect": 1,
 "Reptile": 1
 },
 "cls": {
-"long-lost": 2
+"lost": 1
 },
 "also": []
 },
@@ -20636,18 +20460,16 @@
 "also": []
 },
 "Russia": {
-"n": 5,
+"n": 3,
 "grp": {
-"Fish": 1,
 "Crustaceans": 1,
 "Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 1,
-"Arachnids": 1,
-"Bird": 1
+"Arachnids": 1
 },
 "cls": {
-"lost": 2,
 "unclassified": 1,
-"long-lost": 2
+"lost": 1,
+"long-lost": 1
 },
 "also": []
 },
@@ -20666,14 +20488,15 @@
 "also": []
 },
 "Saint Helena": {
-"n": 44,
+"n": 45,
 "grp": {
 "Insect": 38,
+"Snails & slugs": 1,
 "Arachnids": 3,
 "Crustaceans": 3
 },
 "cls": {
-"long-lost": 44
+"long-lost": 45
 },
 "also": []
 },
@@ -20746,8 +20569,8 @@
 "Centipede": 2
 },
 "cls": {
-"long-lost": 29,
-"lost": 2
+"long-lost": 27,
+"lost": 4
 },
 "also": []
 },
@@ -20794,8 +20617,9 @@
 "Mammal": 4
 },
 "cls": {
-"lost": 6,
-"long-lost": 10
+"lost": 5,
+"long-lost": 10,
+"rediscovered": 1
 },
 "also": []
 },
@@ -20824,21 +20648,20 @@
 "Flowering plants": 1
 },
 "cls": {
-"long-lost": 9,
-"rediscovered": 3,
-"lost": 6,
-"unclassified": 2
+"long-lost": 8,
+"rediscovered": 6,
+"lost": 5,
+"unclassified": 1
 },
 "also": []
 },
 "South Korea": {
-"n": 2,
+"n": 1,
 "grp": {
-"Reptile": 1,
-"Bird": 1
+"Reptile": 1
 },
 "cls": {
-"long-lost": 2
+"lost": 1
 },
 "also": []
 },
@@ -20855,10 +20678,10 @@
 "also": []
 },
 "Spain": {
-"n": 17,
+"n": 16,
 "grp": {
 "Snails & slugs": 2,
-"Arachnids": 6,
+"Arachnids": 5,
 "Insect": 4,
 "Fish": 2,
 "Reptile": 1,
@@ -20866,9 +20689,10 @@
 "Plant - Trees & Shrubs": 1
 },
 "cls": {
-"unclassified": 5,
+"unclassified": 4,
 "long-lost": 7,
-"lost": 5
+"lost": 4,
+"rediscovered": 1
 },
 "also": []
 },
@@ -20881,10 +20705,10 @@
 "Crustaceans": 1
 },
 "cls": {
-"long-lost": 12,
-"rediscovered": 4,
-"unclassified": 1,
-"lost": 3
+"rediscovered": 11,
+"lost": 4,
+"long-lost": 4,
+"unclassified": 1
 },
 "also": []
 },
@@ -20912,13 +20736,12 @@
 "also": []
 },
 "Syria": {
-"n": 7,
+"n": 6,
 "grp": {
-"Fish": 3,
+"Fish": 2,
 "Snails & slugs": 4
 },
 "cls": {
-"unclassified": 1,
 "lost": 2,
 "long-lost": 4
 },
@@ -20931,7 +20754,8 @@
 "Reptile": 1
 },
 "cls": {
-"long-lost": 2
+"lost": 1,
+"rediscovered": 1
 },
 "also": []
 },
@@ -20955,7 +20779,8 @@
 "Fish": 1
 },
 "cls": {
-"long-lost": 3
+"lost": 1,
+"long-lost": 2
 },
 "also": []
 },
@@ -20972,9 +20797,9 @@
 "Flowering plants": 4
 },
 "cls": {
-"long-lost": 38,
-"rediscovered": 7,
-"lost": 48
+"rediscovered": 12,
+"long-lost": 26,
+"lost": 55
 },
 "also": []
 },
@@ -20990,10 +20815,10 @@
 "Coral": 1
 },
 "cls": {
-"lost": 7,
+"rediscovered": 7,
+"lost": 6,
 "long-lost": 4,
-"rediscovered": 5,
-"unclassified": 6
+"unclassified": 5
 },
 "also": []
 },
@@ -21027,18 +20852,19 @@
 "Mammal": 1
 },
 "cls": {
-"long-lost": 2,
-"rediscovered": 1
+"rediscovered": 2,
+"long-lost": 1
 },
 "also": []
 },
 "Tonga": {
-"n": 2,
+"n": 3,
 "grp": {
-"Snails & slugs": 2
+"Snails & slugs": 2,
+"Reptile": 1
 },
 "cls": {
-"long-lost": 2
+"long-lost": 3
 },
 "also": []
 },
@@ -21055,16 +20881,16 @@
 "also": []
 },
 "Turkey": {
-"n": 11,
+"n": 9,
 "grp": {
-"Fish": 3,
 "Insect": 1,
-"Snails & slugs": 7
+"Snails & slugs": 7,
+"Fish": 1
 },
 "cls": {
-"unclassified": 1,
-"lost": 3,
-"long-lost": 7
+"lost": 4,
+"long-lost": 4,
+"rediscovered": 1
 },
 "also": []
 },
@@ -21090,8 +20916,8 @@
 "Reptile": 1
 },
 "cls": {
-"long-lost": 4,
-"lost": 23
+"long-lost": 3,
+"lost": 24
 },
 "also": []
 },
@@ -21107,30 +20933,30 @@
 "also": []
 },
 "United States of America": {
-"n": 108,
+"n": 149,
 "grp": {
+"Snails & slugs": 50,
 "Reptile": 9,
 "Plant - Ferns": 2,
 "Orchids": 1,
 "Crustaceans": 3,
-"Bird": 9,
-"Fish": 4,
-"Plant - Trees & Shrubs": 7,
+"Bird": 5,
+"Insect": 6,
+"Fish": 5,
+"Plant - Trees & Shrubs": 6,
 "Flowering plants": 48,
 "Plant - Grasses & Sedges": 3,
 "Amphibian": 4,
-"Snails & slugs": 10,
-"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 3,
+"Bivalve molluscs (clams, oysters, mussels, scallops, etc.)": 4,
 "Arachnids": 1,
-"Insect": 2,
 "Plant - Epiphytes": 1,
 "Coral": 1
 },
 "cls": {
-"long-lost": 65,
+"long-lost": 101,
 "unclassified": 8,
-"rediscovered": 7,
-"lost": 28
+"lost": 32,
+"rediscovered": 8
 },
 "also": []
 },
@@ -21142,7 +20968,7 @@
 },
 "cls": {
 "long-lost": 3,
-"lost": 1
+"rediscovered": 1
 },
 "also": []
 },
@@ -21178,9 +21004,9 @@
 "Amphibian": 20
 },
 "cls": {
-"lost": 32,
+"lost": 31,
 "long-lost": 4,
-"rediscovered": 1,
+"rediscovered": 2,
 "unclassified": 1
 },
 "also": []
@@ -21199,9 +21025,9 @@
 "Fish": 1
 },
 "cls": {
-"rediscovered": 3,
-"long-lost": 8,
-"lost": 24,
+"rediscovered": 7,
+"long-lost": 6,
+"lost": 22,
 "unclassified": 4
 },
 "also": []
@@ -21227,8 +21053,9 @@
 "Mammal": 1
 },
 "cls": {
-"long-lost": 2,
-"lost": 2
+"long-lost": 1,
+"lost": 2,
+"rediscovered": 1
 },
 "also": []
 },

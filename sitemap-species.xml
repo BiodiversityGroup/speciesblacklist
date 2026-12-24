@@ -352,11 +352,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/glyptothorax-kurdistanicus/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/gobiesox-marijeanae/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -573,6 +568,11 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/neobola-nilotica/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/oneirodes-epithales/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1127,6 +1127,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/hyperolius-raveni/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/hyperolius-vilhenai/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -1342,11 +1347,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/erythropitta-meeki/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/petrochelidon-perdita/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -1553,6 +1553,11 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/macrotarsomys-petteri/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/melomys-paveli/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2452,6 +2457,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/apistogramma-norberti/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/apistogramma-payaminonis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -3222,11 +3232,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/oxynoemacheilus-lenkoranensis/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/panaque-suttonorum/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -3682,6 +3687,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/alsodes-vittatus/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/ambystoma-bombypellum/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -3738,6 +3748,11 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/caecilia-antioquiaensis/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/callimedusa-duellmani/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -3952,17 +3967,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/litoria-fuscula/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/litoria-mareku/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/litoria-megalops/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -3972,12 +3977,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/litoria-wapogaensis/</loc>
+    <loc>https://speciesblacklist.org/species/megaelosia-jordanensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/megaelosia-jordanensis/</loc>
+    <loc>https://speciesblacklist.org/species/megophrys-shuichengensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -4003,11 +4008,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/noblella-peruviana/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/nyctimystes-tyleri/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -4207,17 +4207,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/telmatobius-colanensis/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/telmatobius-degener/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/telmatobius-necopinus/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -4238,6 +4228,16 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/uraeotyphlus-malabaricus/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/xenorhina-eiponis/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/xenorhina-macrodisca/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -4887,11 +4887,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/capoeta-kosswigi/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/catostomus-plebeius/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -5527,11 +5522,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/myzomela-albigula/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/abrocoma-budini/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -5837,12 +5827,27 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/apistogramma-atahualpa/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/apistogramma-huascar/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/apistogramma-nijsseni/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/apistogramma-pantalone/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/apistogramma-paulmuelleri/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -6577,11 +6582,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/cosmocampus-heraldi/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/cosmocampus-profundus/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -7022,11 +7022,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/garra-longipinnis/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/garra-qiaojiensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -7292,11 +7287,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/hippocampus-zebra/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/holanthias-caudalis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -7512,6 +7502,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/laubuka-siamensis/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/lebiasina-narinensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -7538,6 +7533,11 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/lestidiops-gracilis/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/lethrinops-microdon/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -7643,11 +7643,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/marcusenius-dundoensis/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/maroubra-yasudai/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -7778,11 +7773,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/misgurnus-multimaculatus/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/mitotichthys-meraculus/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -8122,16 +8112,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/oxynoemacheilus-araxensis/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/oxynoemacheilus-ceyhanensis/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/oxynoemacheilus-cinicus/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -8188,6 +8168,11 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/paracirrhites-bicolor/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/paraclinus-ditrichus/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -8378,6 +8363,16 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/pervagor-marginalis/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/pethia-macrogramma/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/pethia-nankyweensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -8662,11 +8657,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/pseudogastromyzon-elongatus/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/pseudogilbia-sanblasensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -8738,6 +8728,11 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/ptychochromis-makira/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/pungitius-tymensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -8997,6 +8992,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/scleropages-inscriptus/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/scorpaena-azorica/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -9158,11 +9158,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/spinibarbus-brevicephalus/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/squalius-seyhanensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -9777,11 +9772,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/chiasmocleis-migueli/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/chiromantis-punctatus/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -9803,11 +9793,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/colostethus-furviventris/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/colostethus-lynchi/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -10042,6 +10027,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/hyperolius-jackie/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/hyperolius-kibarae/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -10208,11 +10198,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/litoria-biakensis/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/litoria-pratti/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -10652,7 +10637,22 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/xenorhina-gigantea/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/xenorhina-huon/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/xenorhina-lanthanites/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/xenorhina-scheepstrai/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -10757,11 +10757,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/tanysiptera-hydrocharis/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/tityra-leucura/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -10798,11 +10793,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/amblyraja-taaf/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/bathyraja-ishiharai/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -10872,16 +10862,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/dipturus-melanospilus/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/dipturus-queenslandicus/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/fenestraja-maceachrani/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -10912,7 +10892,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/insentiraja-laxipella/</loc>
+    <loc>https://speciesblacklist.org/species/holohalaelurus-grennian/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -10923,11 +10903,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/leucoraja-compagnoi/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/mustelus-walkeri/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -10973,16 +10948,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/scymnodalatias-sherwoodi/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/sinobatis-caerulea/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/sinobatis-filicauda/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -11877,6 +11842,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/ochotona-coreana/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/olallamys-edax/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -12558,11 +12528,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/atractus-melanogaster/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/atractus-meridensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -13442,11 +13407,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/matoatoa-spannringi/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/mediodactylus-aspratilis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -13773,6 +13733,11 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/rhadinaea-omiltemana/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/rhadinaea-quinquelineata/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -14142,12 +14107,27 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/astroblepus-labialis/</loc>
+    <loc>https://speciesblacklist.org/species/arapaima-agassizii/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/batasio-affinis/</loc>
+    <loc>https://speciesblacklist.org/species/arapaima-gigas/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/arapaima-leptosoma/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/arapaima-mapae/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/astroblepus-labialis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -14233,11 +14213,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/discherodontus-colemani/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/eidinemacheilus-proudlovei/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -14632,6 +14607,21 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/lethrinops-macracanthus/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/lethrinops-micrentodon/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/lethrinops-stridei/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/liopropoma-longilepis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -14667,6 +14657,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/oneirodes-posti/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/oreonectes-furcocaudalis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -14688,6 +14683,11 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/pangasius-myanmar/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/paraclinus-altivelis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -14817,6 +14817,16 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://speciesblacklist.org/species/siniperca-roulei/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://speciesblacklist.org/species/siniperca-scherzeri/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://speciesblacklist.org/species/smilosicyopus-pentecost/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -14922,12 +14932,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/apus-sladeniae/</loc>
+    <loc>https://speciesblacklist.org/species/ara-guadeloupensis/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/ara-guadeloupensis/</loc>
+    <loc>https://speciesblacklist.org/species/cryptospiza-shelleyi/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -14962,11 +14972,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://speciesblacklist.org/species/atelomycterus-marnkalha/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://speciesblacklist.org/species/dipturus-lanceorostratus/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -14983,11 +14988,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/okamejei-philipi/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/rhinoptera-neglecta/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -15093,11 +15093,6 @@
   </url>
   <url>
     <loc>https://speciesblacklist.org/species/naemorhedus-griseus/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://speciesblacklist.org/species/nycteris-major/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>

@@ -2,21 +2,22 @@
 "generated_for": "reptiles, described 2015+, Reptile Database 2026_06 vs IUCN Red List v2026-1",
 "localities_withheld": "Coordinates and exact type localities are deliberately not published; see the page for why.",
 "counts": {
-"total": 1729,
+"total": 1701,
 "dropped_assessed": 51,
 "by_evidence": {
-"airtight": 1179,
+"airtight": 1151,
 "corroborated": 249,
 "uncorroborated": 301
 },
 "by_class": {
-"A": 57,
-"B": 1339,
-"C": 196,
-"D": 137
+"A": 56,
+"B": 1319,
+"C": 193,
+"D": 133
 },
-"single_country": 1592,
-"with_fine_detail": 1518
+"single_country": 1568,
+"with_fine_detail": 1493,
+"assessed_since": 28
 },
 "rows": [
 {
@@ -48,20 +49,6 @@
 "sites": 8,
 "km": 41.7,
 "v": "Sierra Morena Arboreal Alligator Lizard"
-},
-{
-"sp": "Alsophylax emilia",
-"yr": 2023,
-"au": "NAZAROV, ABDURAUPOV, SHEPELYA, GRITSINA, MELNIKOV, BUEHLER, LAPIN, POYARKOV & GRISMER 2023",
-"fam": "Gekkonidae",
-"ord": "Sauria",
-"ev": "airtight",
-"rc": "A",
-"rl": "one named landform, single administrative unit",
-"fine": "one known site",
-"dist": "Uzbekistan (Fergana Valley)",
-"sites": 0,
-"km": null
 },
 {
 "sp": "Anolis viridius",
@@ -2707,20 +2694,6 @@
 "v": "Franceses Lancehead"
 },
 {
-"sp": "Brachyorrhos pygmaeus",
-"yr": 2020,
-"au": "MURPHY & VORIS 2020",
-"fam": "Homalopsidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one island or unit",
-"fine": "",
-"dist": "Indonesia (Seram Island)",
-"sites": 0,
-"km": null
-},
-{
 "sp": "Bronchocela cyanopalpebra",
 "yr": 2023,
 "au": "CHANDRAMOULI, ADHIKARI, AMARASINGHE & ABINAWANTO 2023",
@@ -3094,21 +3067,6 @@
 "dist": "Mexico (Puebla)",
 "sites": 2,
 "km": 6.2
-},
-{
-"sp": "Chilabothrus ampelophis",
-"yr": 2021,
-"au": "LANDESTOY, REYNOLDS & HENDERSON 2021",
-"fam": "Boidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "",
-"dist": "Dominican Republic (Pedernales)",
-"sites": 0,
-"km": null,
-"v": "Hispaniolan Vine Boa"
 },
 {
 "sp": "Cnemaspis aaronbaueri",
@@ -4876,21 +4834,6 @@
 "v": "Kameng River Bent-toed Gecko"
 },
 {
-"sp": "Cyrtodactylus kampingpoiensis",
-"yr": 2025,
-"au": "QUAH, GRISMER, SINOVAS, CHOURN, CHHIN, HUN, COBOS, GEISSLER, CHING, MURDOCH, THI, GREGORY, NGUYEN, HERNANDEZ, KAATZ, GRISMER 2025",
-"fam": "Gekkonidae",
-"ord": "Sauria",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Cambodia (Battambang)",
-"sites": 0,
-"km": null,
-"v": "Kamping Poi Bent-toed Gecko"
-},
-{
 "sp": "Cyrtodactylus kanchanadit",
 "yr": 2024,
 "au": "TERMPRAYOON, RUJIRAWAN, GRISMER & AOWPHOL 2024",
@@ -6123,20 +6066,6 @@
 "v": "Central Whipsnake"
 },
 {
-"sp": "Dendrelaphis melanarkys",
-"yr": 2025,
-"au": "KRAUS 2025",
-"fam": "Colubridae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one island or unit",
-"fine": "one known site",
-"dist": "Papua New Guinea (Milne Bay Province: Rossel Island)",
-"sites": 0,
-"km": null
-},
-{
 "sp": "Dendrelaphis wickrorum",
 "yr": 2020,
 "au": "DANUSHKA, KANISHKA, AMARASINGHE, VOGEL & SENEVIRATNE 2020",
@@ -6447,20 +6376,6 @@
 "dist": "Laos (Khammouane)",
 "sites": 2,
 "km": 382.2
-},
-{
-"sp": "Dixonius noctivagus",
-"yr": 2025,
-"au": "GRISMER, SINOVAS, QUAH, THI, CHOURN, CHHIN,  HUN, COBOS, CHING, MURDOCH, GREGORY, NGUYEN, HERNANDEZ,  KAATZ & GRISMER 2025",
-"fam": "Gekkonidae",
-"ord": "Sauria",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Cambodia (Battambang)",
-"sites": 0,
-"km": null
 },
 {
 "sp": "Dixonius pawangkhananti",
@@ -7491,21 +7406,6 @@
 "km": null
 },
 {
-"sp": "Gerrhopilus addisoni",
-"yr": 2017,
-"au": "KRAUS 2017",
-"fam": "Gerrhopilidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "2 records, 4 km across",
-"dist": "Papua New Guinea (Milne Bay Province)",
-"sites": 2,
-"km": 3.5,
-"v": "Panaeate Island Blindsnake"
-},
-{
 "sp": "Gerrhopilus eurydice",
 "yr": 2017,
 "au": "KRAUS 2017",
@@ -7520,34 +7420,6 @@
 "km": 0.0
 },
 {
-"sp": "Gerrhopilus flavinotatus",
-"yr": 2023,
-"au": "KRAUS 2023",
-"fam": "Gerrhopilidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one island or unit",
-"fine": "2 records, 5 km across",
-"dist": "Papua New Guinea (Western Province) Only known from the type locality.",
-"sites": 2,
-"km": 5.0
-},
-{
-"sp": "Gerrhopilus lestes",
-"yr": 2017,
-"au": "KRAUS 2017",
-"fam": "Gerrhopilidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Papua New Guinea (New Ireland Province)",
-"sites": 1,
-"km": 0.0
-},
-{
 "sp": "Gerrhopilus lorealis",
 "yr": 2023,
 "au": "KRAUS 2023",
@@ -7558,48 +7430,6 @@
 "rl": "one country, one province",
 "fine": "one known site",
 "dist": "Papua New Guinea (Morobe Province)",
-"sites": 1,
-"km": 0.0
-},
-{
-"sp": "Gerrhopilus papuanorum",
-"yr": 2023,
-"au": "KRAUS 2023",
-"fam": "Gerrhopilidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "3 records within 6 km",
-"dist": "Papua New Guinea (Milne Bay Province)",
-"sites": 3,
-"km": 5.5
-},
-{
-"sp": "Gerrhopilus persephone",
-"yr": 2017,
-"au": "KRAUS 2017",
-"fam": "Gerrhopilidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Papua New Guinea (Milne Bay Province)",
-"sites": 1,
-"km": 0.0
-},
-{
-"sp": "Gerrhopilus polyadenus",
-"yr": 2023,
-"au": "KRAUS 2023",
-"fam": "Gerrhopilidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Papua New Guinea",
 "sites": 1,
 "km": 0.0
 },
@@ -7628,20 +7458,6 @@
 "rl": "one country, one province",
 "fine": "one known site",
 "dist": "Indonesia (SE Sumatra)",
-"sites": 1,
-"km": 0.0
-},
-{
-"sp": "Gerrhopilus wallachi",
-"yr": 2023,
-"au": "KRAUS 2023",
-"fam": "Gerrhopilidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Papua New Guinea (Oro Province)",
 "sites": 1,
 "km": 0.0
 },
@@ -8475,20 +8291,6 @@
 "v": "Khlong Lan Slender Gecko"
 },
 {
-"sp": "Hemiphyllodactylus khpoh",
-"yr": 2025,
-"au": "GRISMER, SINOVAS, QUAH, THI, CHOURN, CHHIN, HUN, COBOS, GEISSLER, CHING & MURDOCH 2025",
-"fam": "Gekkonidae",
-"ord": "Sauria",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Cambodia (Battambang)",
-"sites": 0,
-"km": null
-},
-{
 "sp": "Hemiphyllodactylus kyaiktiyoensis",
 "yr": 2020,
 "au": "GRISMER, WOOD, QUAH, THURA, OAKS & LIN 2020",
@@ -8800,20 +8602,6 @@
 "sites": 13,
 "km": 73.7,
 "v": "Tohu gecko"
-},
-{
-"sp": "Hypsiscopus indonesiensis",
-"yr": 2023,
-"au": "HAMIDY, ZAKKY, FITRIYANA & ENDARWIN 2023",
-"fam": "Homalopsidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "",
-"dist": "Indonesia (South Sulawesi)",
-"sites": 0,
-"km": null
 },
 {
 "sp": "Indotyphlops laca",
@@ -9335,20 +9123,6 @@
 "dist": "Perú (Moquegua)",
 "sites": 3,
 "km": 116.4
-},
-{
-"sp": "Liolaemus gardeli",
-"yr": 2017,
-"au": "VERRASTRO, MANEYRO, DA SILVA & FARIAS 2017",
-"fam": "Liolaemidae",
-"ord": "Sauria",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Uruguay (Tacuarembó)",
-"sites": 1,
-"km": 0.0
 },
 {
 "sp": "Liolaemus victormoralesii",
@@ -11296,48 +11070,6 @@
 "km": 109.6
 },
 {
-"sp": "Plagiopholis acuta",
-"yr": 2025,
-"au": "XU, MA & CAI 2025",
-"fam": "Colubridae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "China (Hunan)",
-"sites": 0,
-"km": null
-},
-{
-"sp": "Plagiopholis maculosa",
-"yr": 2025,
-"au": "QI, SONG, YANG, XU, FANG, SU & WANG 2025",
-"fam": "Colubridae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "China (Guangdong)",
-"sites": 0,
-"km": null
-},
-{
-"sp": "Plagiopholis pluvialis",
-"yr": 2025,
-"au": "CAI, XU & MA 2025",
-"fam": "Colubridae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "China (Sichuan)",
-"sites": 0,
-"km": null
-},
-{
 "sp": "Platyceps josephi",
 "yr": 2021,
 "au": "DEEPAK, NARAYANAN, MOHAPATRA, DUTTA, MELVINSELVAN, KHAN, MAHLOW & TILLACK 2021",
@@ -13183,20 +12915,6 @@
 "km": null
 },
 {
-"sp": "Toxicocalamus nigrescens",
-"yr": 2017,
-"au": "KRAUS 2017",
-"fam": "Elapidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Papua New Guinea (Milne Bay Province)",
-"sites": 0,
-"km": null
-},
-{
 "sp": "Toxicocalamus pumehanae",
 "yr": 2018,
 "au": "O’SHEA, ALLISON & KAISER 2018",
@@ -13210,20 +12928,6 @@
 "sites": 0,
 "km": null,
 "v": "Managalas Plateau Snake"
-},
-{
-"sp": "Toxicocalamus spilorhynchus",
-"yr": 2022,
-"au": "KRAUS, KAISER & O’SHEA 2022",
-"fam": "Elapidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "B",
-"rl": "one country, one province",
-"fine": "one known site",
-"dist": "Papua New Guinea",
-"sites": 1,
-"km": 0.0
 },
 {
 "sp": "Trachemys medemi",
@@ -22213,51 +21917,6 @@
 "v": "Nicéforo María's Shadow Snake"
 },
 {
-"sp": "Toxicocalamus atratus",
-"yr": 2022,
-"au": "KRAUS, KAISER & O’SHEA 2022",
-"fam": "Elapidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "C",
-"rl": "one country, several provinces",
-"fine": "8 records, 277 km across",
-"dist": "Papua New Guinea (Central Highlands of Papua New Guinea and extending as far east as the southern side of the Ekuti Dividing Range, Morobe Province, at elevations of 840–2140 m)",
-"sites": 8,
-"km": 277.0,
-"v": "Black forest snake"
-},
-{
-"sp": "Toxicocalamus mattisoni",
-"yr": 2020,
-"au": "KRAUS 2020",
-"fam": "Elapidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "C",
-"rl": "one country, several provinces",
-"fine": "3 records within 2 km",
-"dist": "Papua New Guinea (Milne Bay Province: north slope of Mt. Simpson, 1300–1490 m elevation)",
-"sites": 3,
-"km": 1.6,
-"v": "Mt Simpson Forest Snake"
-},
-{
-"sp": "Toxicocalamus vertebralis",
-"yr": 2022,
-"au": "KRAUS, KAISER & O’SHEA 2022",
-"fam": "Elapidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "C",
-"rl": "one country, several provinces",
-"fine": "one known site",
-"dist": "Papua New Guinea (Madang Province, Schrader and Bismarck Ranges at the eastern end of the Central Highlands of Papua New Guinea, the vicinity of Wau, Morobe Province, and the Star Mountains, at elevations from 1170–1880 m)",
-"sites": 0,
-"km": null,
-"v": "Striped forest snake"
-},
-{
 "sp": "Tropidurus azurduyae",
 "yr": 2018,
 "au": "CARVALHO, RIVAS, CÉSPEDES & RODRIGUES 2018",
@@ -23916,21 +23575,6 @@
 "km": null
 },
 {
-"sp": "Hemidactylus afarensis",
-"yr": 2020,
-"au": "ŠMÍD, MAZUCH, NOVÁKOVÁ, MODRY, MALONZA, ABDIRAHMAN-ELMI, CARRANZA & MORAVEC 2020",
-"fam": "Gekkonidae",
-"ord": "Sauria",
-"ev": "airtight",
-"rc": "D",
-"rl": "more than one country",
-"fine": "7 records, 535 km across",
-"dist": "Ethiopia (Afar Triangle), S/C Eritrea",
-"sites": 7,
-"km": 535.0,
-"v": "Afar Half-toed Gecko"
-},
-{
 "sp": "Hemidactylus pfindaensis",
 "yr": 2021,
 "au": "LOBÓN-ROVIRA, CONRADIE, IGLESIAS, ERNST, VERÍSSIMO, BAPTISTA & VAZ-PINTO 2021",
@@ -23960,21 +23604,6 @@
 "km": null
 },
 {
-"sp": "Hypsiscopus murphyi",
-"yr": 2022,
-"au": "BERNSTEIN, VORIS, STUART, PHIMMACHAK, SEATEUN, SIVONGXAY, NEANG, KARNS, ANDREWS, OSTERHAGE, PHIPPS & RUANE 2022",
-"fam": "Homalopsidae",
-"ord": "Serpentes",
-"ev": "airtight",
-"rc": "D",
-"rl": "more than one country",
-"fine": "one known site",
-"dist": "Laos (Khammouan), SE China (Hong Kong, Hainan, Fujian, Yunnan), Taiwan, Vietnam, Laos, Cambodia, Thailand.",
-"sites": 0,
-"km": null,
-"v": "Murphy's Mud Snake"
-},
-{
 "sp": "Lipinia trivittata",
 "yr": 2019,
 "au": "POYARKOV, GEISSLER, GORIN, DUNAYEV, HARTMANN & SUWANNAPOOM 2019",
@@ -24002,20 +23631,6 @@
 "sites": 0,
 "km": null,
 "v": "East Himalayan Banded Wolf Snake"
-},
-{
-"sp": "Lygodactylus lobeke",
-"yr": 2024,
-"au": "RÖLL, VAZ-PINTO & LOBÓN-ROVIRA 2024",
-"fam": "Gekkonidae",
-"ord": "Sauria",
-"ev": "airtight",
-"rc": "D",
-"rl": "more than one country",
-"fine": "one known site",
-"dist": "SE Cameroon (Lobeke region), Angola (Cabinda Province: Mayombe National Park)",
-"sites": 0,
-"km": null
 },
 {
 "sp": "Lygodactylus tsavoensis",
@@ -24254,21 +23869,6 @@
 "sites": 42,
 "km": 814.5,
 "v": "Mayer’s Sand Lizard"
-},
-{
-"sp": "Pelodiscus variegatus",
-"yr": 2019,
-"au": "FARKAS, ZIEGLER, PHAM, ONG & FRITZ 2019",
-"fam": "Trionychidae",
-"ord": "Testudines",
-"ev": "airtight",
-"rc": "D",
-"rl": "more than one country",
-"fine": "2 records, 652 km across",
-"dist": "Vietnam (Hai Duong), Laos",
-"sites": 2,
-"km": 652.1,
-"v": "Spotted Softshell Turtle"
 },
 {
 "sp": "Pelusios hyneki",

@@ -1,30 +1,30 @@
 {
 "generated_for": "amphibians described 2015+, AmphibiaWeb new-species listing vs IUCN Red List v4 API, checked one species at a time",
 "counts": {
-"total": 1048,
-"dropped_assessed": 747,
+"total": 1055,
+"dropped_assessed": 754,
 "by_evidence": {
-"uncorroborated": 190,
-"airtight": 810,
-"corroborated": 48
+"airtight": 876,
+"uncorroborated": 134,
+"corroborated": 45
 },
 "by_year": {
 "2015": 2,
-"2016": 5,
+"2016": 4,
 "2017": 31,
-"2018": 44,
-"2019": 50,
-"2020": 98,
-"2021": 123,
+"2018": 42,
+"2019": 49,
+"2020": 97,
+"2021": 121,
 "2022": 158,
-"2023": 124,
-"2024": 114,
+"2023": 127,
+"2024": 113,
 "2025": 147,
-"2026": 152
+"2026": 164
 },
-"single_country": 977,
-"with_reference": 1048,
-"families": 46,
+"single_country": 982,
+"with_reference": 1055,
+"families": 47,
 "countries": 90
 },
 "rows": [
@@ -32,7 +32,7 @@
 "sp": "Allobates tanaru",
 "yr": 2026,
 "fam": "Aromobatidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Brazil",
 "ref": "Pereira Dantas S, Ferrão M, Cunha-Machado AS, Lima AP. 2026. The first chlorotic species of the superfamily Dendrobatoidea: a new nurse frog of the Allobates albiventris complex (Anura, Aromobatidae) with remarkably greenish hatchlings from Brazilian Amazonia. Brevoria 579: 1–35. ( 10.3099/0006-9698",
 "one": true
@@ -50,7 +50,7 @@
 "sp": "Amnihyla homuncula",
 "yr": 2026,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Indonesia",
 "ref": "Oliver PM, Iskandar DT, Herlambang AEN, Richards SJ. 2026. A new species of torrent-breeding treefrog ( Amnihyla : Pelodryadidae) from the Maoke Mountains, Indonesia, that shows marked sexual size dimorphism. Zootaxa 5878: 389–404. ( 10.11646/zootaxa.5878.3.4 )",
 "one": true
@@ -59,7 +59,7 @@
 "sp": "Amolops ammachi",
 "yr": 2026,
 "fam": "Ranidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "India",
 "ref": "Biju SD, Ellepola G, Akalabya Sarmah AND, Upadhyaya K R, Bisht K, Tajo T, Hanken J, Garg S. 2026. Systematics, molecular phylogeny, diversification, and biogeography of Cascade Frogs(Ranidae: Amolops ) from India: an integrative assessment with description of three new species. Bulletin of the Museu",
 "one": true
@@ -68,7 +68,7 @@
 "sp": "Amolops bella",
 "yr": 2026,
 "fam": "Ranidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "India",
 "ref": "Biju SD, Ellepola G, Akalabya Sarmah AND, Upadhyaya K R, Bisht K, Tajo T, Hanken J, Garg S. 2026. Systematics, molecular phylogeny, diversification, and biogeography of Cascade Frogs(Ranidae: Amolops ) from India: an integrative assessment with description of three new species. Bulletin of the Museu",
 "one": true
@@ -105,7 +105,7 @@
 "sp": "Amolops orlovi",
 "yr": 2026,
 "fam": "Ranidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Viet Nam",
 "ref": "Pham CT, Duong LC, Hoang CV, Dang PH, Ngo HN, Ziegler T, Nguyen TQ. 2026. A new species of Amolops (Anura: Ranidae) from Bach Ma National Park, Central Vietnam. Zootaxa 5884: 326–346. ( 10.11646/zootaxa.5884.2.5 )",
 "one": true
@@ -114,7 +114,7 @@
 "sp": "Amolops sendenyu",
 "yr": 2026,
 "fam": "Ranidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "India",
 "ref": "Biju SD, Ellepola G, Akalabya Sarmah AND, Upadhyaya K R, Bisht K, Tajo T, Hanken J, Garg S. 2026. Systematics, molecular phylogeny, diversification, and biogeography of Cascade Frogs(Ranidae: Amolops ) from India: an integrative assessment with description of three new species. Bulletin of the Museu",
 "one": true
@@ -133,7 +133,7 @@
 "sp": "Arcovomer moqueca",
 "yr": 2026,
 "fam": "Microhylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Brazil",
 "ref": "Andrade FS de, Lyra ML, Baêta D, Toledo LF. 2026. Unveiling cryptic diversity in the genus Arcovomer (Anura: Microhylidae): description of two new species from the Brazilian Atlantic Forest. Salamandra 62: 77–96. ( 10.5281/zenodo.20267179 )",
 "one": true
@@ -151,7 +151,7 @@
 "sp": "Bolitoglossa chrysothyma",
 "yr": 2026,
 "fam": "Plethodontidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Peru",
 "ref": "Glaw F, Köhler J, Castillo-Urbina E, Siu-Ting K, Santa Cruz R, Aguilar-Puntriano C, von May R, Vences M. 2026. Translating phylogeny into taxonomy: a new plethodontid salamander species, genus Bolitoglossa , from Amazonian Peru. Studies on Neotropical Fauna and Environment: 1–19. ( 10.1080/01650521.",
 "one": true
@@ -169,7 +169,7 @@
 "sp": "Boulenophrys calciphila",
 "yr": 2026,
 "fam": "Megophryidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "China",
 "ref": "Zeng Z-C, Wang J, Qi S, Song H-M, Cai Y-Y, Zhu Y-S, Lin S-S, Li Y-H, Zhou D-Y, Yang H-C, Lyu Z-T, Yang Y-P, Wang Y-Y. 2026. A new species of Boulenophrys Fei, Ye & Jiang, 2016 (Anura, Megophryidae) from karst landscapes in northern Guangdong, China. Herpetozoa 39: 291–302. ( 10.3897/herpetozoa.39.e2",
 "one": true
@@ -178,7 +178,7 @@
 "sp": "Boulenophrys dongli",
 "yr": 2026,
 "fam": "Megophryidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "China",
 "ref": "Wang J, Zhan B-B, Xiao W-W, Tan L, Chen H-H, Li Y-H, Lin S-S, Lyu Z-T, Zeng Z-C. 2026. Survival in fragmented landscapes: Two new Boulenophrys species (Anura: Megophryidae) from the coastal mountains of eastern Guangdong, China. Vertebrate Zoology 76:381–399. ( 10.3897/vz.76.e195550 )",
 "one": true
@@ -187,7 +187,7 @@
 "sp": "Boulenophrys raoping",
 "yr": 2026,
 "fam": "Megophryidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "China",
 "ref": "Wang J, Zhan B-B, Xiao W-W, Tan L, Chen H-H, Li Y-H, Lin S-S, Lyu Z-T, Zeng Z-C. 2026. Survival in fragmented landscapes: Two new Boulenophrys species (Anura: Megophryidae) from the coastal mountains of eastern Guangdong, China. Vertebrate Zoology 76:381–399. ( 10.3897/vz.76.e195550 )",
 "one": true
@@ -233,7 +233,7 @@
 "sp": "Charadrahyla viruela",
 "yr": 2026,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Mexico",
 "ref": "Canseco-Márquez L, Grünwald CI, Reyes-Velasco J, Montaño-Ruvalcaba C, Campbell JA. 2026. A new treefrog of the genus Charadrahyla (Anura, Hylidae) from Oaxaca, Mexico, with comments on the conservation status and distribution of related species. Herpetozoa 39: 49–79. ( 10.3897/herpetozoa.39.e184954",
 "one": true
@@ -293,19 +293,37 @@
 "one": true
 },
 {
+"sp": "Cophixalus leptoglossa",
+"yr": 2026,
+"fam": "Microhylidae",
+"ev": "uncorroborated",
+"cty": "Papua New Guinea",
+"ref": "Günther R, Richards SJ. 2026. A new miniature species of microhylid frog in the genus Cophixalus Boettger, 1892 (Asterophryinae) from Papua New Guinea. Zootaxa 5900: 273–288. ( 10.11646/zootaxa.5900.3.4 )",
+"one": true
+},
+{
 "sp": "Dendropsophus liliae",
 "yr": 2026,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Brazil",
 "ref": "Santana DJ, Shepard DB, Carvalho PS, Müller MMP, de Assis CL, Feio RN. 2026. A new species of Dendropsophus (Anura, Hylidae) of the D. ruschii group from the Atlantic Forest in Serra da Mantiqueira, Minas Gerais, Brazil. PLoS One 21(6: e0351087): 1–14. ( 10.1371/journal.pone.0351087 )",
+"one": true
+},
+{
+"sp": "Dicamptodon wakei",
+"yr": 2026,
+"fam": "Dicamptodontidae",
+"ev": "uncorroborated",
+"cty": "United States",
+"ref": "Hernandez, A. 2026. Forever Young. Axolotls, Tiger Salamanders & Giant Pacific Salamanders of the Americas. The Genera Ambystoma and Dicamptodon · Volume 1. Frankfurt am Main: Edition Chimaira. pp. 124-141.",
 "one": true
 },
 {
 "sp": "Dryadobates caissara",
 "yr": 2026,
 "fam": "Aromobatidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Brazil",
 "ref": "Oliveira Homma MH, Noguiera Norbertino K, Grant T. 2026. A critically endangered new species of Dryadobates (Anura: Aromobatidae) from Espírito Santo, Brazil. Zootaxa 5845: 319–339. ( 10.11646/zootaxa.5845.2.6 )",
 "one": true
@@ -314,9 +332,18 @@
 "sp": "Duttaphrynus phawngpui",
 "yr": 2026,
 "fam": "Bufonidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "India",
 "ref": "Dawngliana M, Warjri H, Amarasignhe AAT, Bal AK, Hruaia V, Hlychho MD, Lalremsanga HT, Vabeiryureilai M, Purkayastha J. 2026. A new montane toad species (Anura: Bufonidae: Duttaphrynus ) from Mizoram, northeastern India. Taprobanica 15: 298–309. ( 10.47605/tapro.v15i2.423 )",
+"one": true
+},
+{
+"sp": "Epicrionops jameskenti",
+"yr": 2026,
+"fam": "Rhinatrematidae",
+"ev": "uncorroborated",
+"cty": "Ecuador",
+"ref": "Sánchez-Nivicela JC, Cisneros-Heredia DF, Yánez-Muñoz MH, Koch C & Ron SR. 2026. A new species of Epicrionops (amphibia: gymnophiona: rhinatrematidae) from Ecuador, with integrative morphological and phylogenetic insights into ecuadorian Epicrionops boulenger, 1883 and Amazops wilkinson, reynolds &",
 "one": true
 },
 {
@@ -369,7 +396,7 @@
 "sp": "Gastrotheca amaru",
 "yr": 2026,
 "fam": "Hemiphractidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Peru",
 "ref": "Vargas VJ, Rivera L, Catenazzi A. 2026 A new species of marsupial frog (Anura: Gastrotheca ) from the humid forests of the Mantaro basin in the central Andes, and first record of Hyloscirtus armatus and Rhinella leptoscelis in Huancavelica, Peru. Zootaxa 5884(1): 97–118. ( 10.11646/zootaxa.5884.1.4",
 "one": true
@@ -405,7 +432,7 @@
 "sp": "Gegeneophis chandgadi",
 "yr": 2026,
 "fam": "Grandisoniidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "India",
 "ref": "Shikalgar S, Patil RN, Adhav P, Kulkarni NU, Hiragond NC, Gramapurohit NP, Tripathy B, Dinesh KP. 2026. Exploring cryptic diversity in Gegeneophis Peters (Amphibia: Gymnophiona: Grandisoniidae) with a novel species from the northern Western Ghats, Maharashtra, India. Records of the Zoological Survey",
 "one": true
@@ -420,10 +447,19 @@
 "one": true
 },
 {
+"sp": "Ichthyosaura similis",
+"yr": 2026,
+"fam": "Salamandridae",
+"ev": "uncorroborated",
+"cty": "Bulgaria; Serbia",
+"ref": "Wielstra B, Cvijanović M, Džukić G, Vukov T. 2026. A new alpine newt species from the Vlasina region of Serbia and Bulgaria. Zootaxa 5897 435–442. ( 10.11646/zootaxa.5897.4.8 )",
+"one": false
+},
+{
 "sp": "Ingerana aizawl",
 "yr": 2026,
 "fam": "Dicroglossidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "India",
 "ref": "Tlawmte Lalremsanga H, Bharali M, Dawngliana M, Duasa Hlychho M, Malsawmtluanga, Bhattacharjee R, Kumar Hazarika A, Das N, Purkayastha J. 2026. Leaping from a university campus to the scientific records: a new species of Ingerana Dubois, 1987 (Anura: Dicroglossidae) from Mizoram, India. Zootaxa 5878",
 "one": true
@@ -451,9 +487,54 @@
 "sp": "Isthmohyla nacientes",
 "yr": 2026,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Costa Rica",
 "ref": "Chaves-Acuña W, Abarca J, Navarro-Picado J, Hidalgo-Mora E, Ureña-Chaves M, Valverde-Castillo A, Chaves G, Bolaños F, Faivovich J. 2026. A new species of stream-breeding Isthmohyla (Anura: Hylidae) from Costa Rica. Ichthyology & Herpetology 114: 337–356. ( 10.1643/h2024066 )",
+"one": true
+},
+{
+"sp": "Jingophrys hrdy",
+"yr": 2026,
+"fam": "Megophryidae",
+"ev": "uncorroborated",
+"cty": "India",
+"ref": "Garg SD, Biju SD, Tajo T, Upadhyaya K R, Hanken J. 2026. Two-fold hidden diversity of diminutive horned frogs (Megophryinae: Jingophrys ) highlights overlooked in situ diversification in the Himalayas. Royal Society Open Science 13: 261030. ( 10.1098/rsos.261030 )",
+"one": true
+},
+{
+"sp": "Jingophrys siangensis",
+"yr": 2026,
+"fam": "Megophryidae",
+"ev": "uncorroborated",
+"cty": "India",
+"ref": "Garg SD, Biju SD, Tajo T, Upadhyaya K R, Hanken J. 2026. Two-fold hidden diversity of diminutive horned frogs (Megophryinae: Jingophrys ) highlights overlooked in situ diversification in the Himalayas. Royal Society Open Science 13: 261030. ( 10.1098/rsos.261030 )",
+"one": true
+},
+{
+"sp": "Jingophrys taniitatii",
+"yr": 2026,
+"fam": "Megophryidae",
+"ev": "uncorroborated",
+"cty": "India",
+"ref": "Garg SD, Biju SD, Tajo T, Upadhyaya K R, Hanken J. 2026. Two-fold hidden diversity of diminutive horned frogs (Megophryinae: Jingophrys ) highlights overlooked in situ diversification in the Himalayas. Royal Society Open Science 13: 261030. ( 10.1098/rsos.261030 )",
+"one": true
+},
+{
+"sp": "Jingophrys tanogogo",
+"yr": 2026,
+"fam": "Megophryidae",
+"ev": "uncorroborated",
+"cty": "India",
+"ref": "Garg SD, Biju SD, Tajo T, Upadhyaya K R, Hanken J. 2026. Two-fold hidden diversity of diminutive horned frogs (Megophryinae: Jingophrys ) highlights overlooked in situ diversification in the Himalayas. Royal Society Open Science 13: 261030. ( 10.1098/rsos.261030 )",
+"one": true
+},
+{
+"sp": "Jingophrys wularsoni",
+"yr": 2026,
+"fam": "Megophryidae",
+"ev": "uncorroborated",
+"cty": "India",
+"ref": "Garg SD, Biju SD, Tajo T, Upadhyaya K R, Hanken J. 2026. Two-fold hidden diversity of diminutive horned frogs (Megophryinae: Jingophrys ) highlights overlooked in situ diversification in the Himalayas. Royal Society Open Science 13: 261030. ( 10.1098/rsos.261030 )",
 "one": true
 },
 {
@@ -488,7 +569,7 @@
 "sp": "Leptobrachella jinzhongshanensis",
 "yr": 2026,
 "fam": "Megophryidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "China",
 "ref": "Chen W-C, Su T-P, Yang H-J, Pan M-Y. 2026. A new species of Leptobrachella (Anura, Megophryidae) from Jinzhongshan National Nature Reserve, Guangxi, China. Zoosystematics and Evolution 102: 1089–1105. ( 10.3897/zse.102.195575 )",
 "one": true
@@ -551,7 +632,7 @@
 "sp": "Leptodactylus trinacria",
 "yr": 2026,
 "fam": "Leptodactylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Venezuela",
 "ref": "La Marca E. 2026. A new Andean rocket frog (Amphibia: Anura: Leptodactylidae: Leptodactylus ) from urban spaces at Mérida, Venezuela. Anartia 42: 18–39. ( 10.5281/zenodo.21083898 )",
 "one": true
@@ -579,7 +660,7 @@
 "sp": "Lynchius romolerouxae",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Ecuador",
 "ref": "Almendariz A, Brito J, Ron SR. 2026. A New Species of Frog of the Genus Lynchius (Strabomantidae: Strabomantinae) from Cordillera del Cóndor. Zootaxa 5874:126–140. ( 10.11646/zootaxa.5874.2.2 )",
 "one": true
@@ -588,7 +669,7 @@
 "sp": "Mantidactylus charlotteianus",
 "yr": 2026,
 "fam": "Mantellidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Vences, M., Köhler, J., Mitze, A. S., Petzold, A., Preick, M., Raselimanana, A. P., Rakotoarison, A., Riemann, J. C., Rödel, M.-O., Wastyn, L., Scherz, M. D. & Glaw, F. (2026). A review of molecular diversity of Malagasy frogs of the subgenera Chonomantis and Ochthomantis (genus Mantidactylus ), wit",
 "one": true
@@ -597,7 +678,7 @@
 "sp": "Mantidactylus chonodus",
 "yr": 2026,
 "fam": "Mantellidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Vences, M., Köhler, J., Mitze, A. S., Petzold, A., Preick, M., Raselimanana, A. P., Rakotoarison, A., Riemann, J. C., Rödel, M.-O., Wastyn, L., Scherz, M. D. & Glaw, F. (2026). A review of molecular diversity of Malagasy frogs of the subgenera Chonomantis and Ochthomantis (genus Mantidactylus ), wit",
 "one": true
@@ -606,7 +687,7 @@
 "sp": "Mantidactylus dichromus",
 "yr": 2026,
 "fam": "Mantellidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Vences, M., Köhler, J., Mitze, A. S., Petzold, A., Preick, M., Raselimanana, A. P., Rakotoarison, A., Riemann, J. C., Rödel, M.-O., Wastyn, L., Scherz, M. D. & Glaw, F. (2026). A review of molecular diversity of Malagasy frogs of the subgenera Chonomantis and Ochthomantis (genus Mantidactylus ), wit",
 "one": true
@@ -615,7 +696,7 @@
 "sp": "Mantidactylus kitrinolaimus",
 "yr": 2026,
 "fam": "Mantellidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Vences, M., Köhler, J., Mitze, A. S., Petzold, A., Preick, M., Raselimanana, A. P., Rakotoarison, A., Riemann, J. C., Rödel, M.-O., Wastyn, L., Scherz, M. D. & Glaw, F. (2026). A review of molecular diversity of Malagasy frogs of the subgenera Chonomantis and Ochthomantis (genus Mantidactylus ), wit",
 "one": true
@@ -624,7 +705,7 @@
 "sp": "Mantidactylus maharira",
 "yr": 2026,
 "fam": "Mantellidae",
-"ev": "corroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Vences, M., Köhler, J., Mitze, A. S., Petzold, A., Preick, M., Raselimanana, A. P., Rakotoarison, A., Riemann, J. C., Rödel, M.-O., Wastyn, L., Scherz, M. D. & Glaw, F. (2026). A review of molecular diversity of Malagasy frogs of the subgenera Chonomantis and Ochthomantis (genus Mantidactylus ), wit",
 "one": true
@@ -633,7 +714,7 @@
 "sp": "Mantidactylus malokila",
 "yr": 2026,
 "fam": "Mantellidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Vences, M., Köhler, J., Mitze, A. S., Petzold, A., Preick, M., Raselimanana, A. P., Rakotoarison, A., Riemann, J. C., Rödel, M.-O., Wastyn, L., Scherz, M. D. & Glaw, F. (2026). A review of molecular diversity of Malagasy frogs of the subgenera Chonomantis and Ochthomantis (genus Mantidactylus ), wit",
 "one": true
@@ -642,7 +723,7 @@
 "sp": "Mantidactylus rabibisoai",
 "yr": 2026,
 "fam": "Mantellidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Vences, M., Köhler, J., Mitze, A. S., Petzold, A., Preick, M., Raselimanana, A. P., Rakotoarison, A., Riemann, J. C., Rödel, M.-O., Wastyn, L., Scherz, M. D. & Glaw, F. (2026). A review of molecular diversity of Malagasy frogs of the subgenera Chonomantis and Ochthomantis (genus Mantidactylus ), wit",
 "one": true
@@ -651,7 +732,7 @@
 "sp": "Mantidactylus temachikus",
 "yr": 2026,
 "fam": "Mantellidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Vences, M., Köhler, J., Mitze, A. S., Petzold, A., Preick, M., Raselimanana, A. P., Rakotoarison, A., Riemann, J. C., Rödel, M.-O., Wastyn, L., Scherz, M. D. & Glaw, F. (2026). A review of molecular diversity of Malagasy frogs of the subgenera Chonomantis and Ochthomantis (genus Mantidactylus ), wit",
 "one": true
@@ -660,19 +741,10 @@
 "sp": "Mantidactylus ventrilineatus",
 "yr": 2026,
 "fam": "Mantellidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Vences, M., Köhler, J., Mitze, A. S., Petzold, A., Preick, M., Raselimanana, A. P., Rakotoarison, A., Riemann, J. C., Rödel, M.-O., Wastyn, L., Scherz, M. D. & Glaw, F. (2026). A review of molecular diversity of Malagasy frogs of the subgenera Chonomantis and Ochthomantis (genus Mantidactylus ), wit",
 "one": true
-},
-{
-"sp": "Mesotriton simili",
-"yr": 2026,
-"fam": "Salamandridae",
-"ev": "uncorroborated",
-"cty": "Bulgaria; Serbia",
-"ref": "Wielstra B, Cvijanović M, Džukić G, Vukov T. 2026. A new alpine newt species from the Vlasina region of Serbia and Bulgaria. Zootaxa 5897 435–442. ( 10.11646/zootaxa.5897.4.8 )",
-"one": false
 },
 {
 "sp": "Nanorana wenshanensis",
@@ -705,7 +777,7 @@
 "sp": "Niceforonia florezarum",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Colombia",
 "ref": "Pisso-Florez GA, Cardona-Giraldo A, Ramírez-Chaves HE, Liévano-Bonilla AF, Mazepa GO, Mulder KP. 2026. A new species of Niceforonia (Anura: Craugastoridae) from the Colombian Massif, southwestern Colombia. Zootaxa 5881: 301–326. ( 10.11646/zootaxa.5881.3.1 )",
 "one": true
@@ -723,7 +795,7 @@
 "sp": "Niceforonia tempestuosa",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Colombia",
 "ref": "Ospina-Sarria JJ, Rodríguez-Betancourt AF, Gómez-Sepúlveda X, Morales-Vertel ID, Vélez-Franco V, Gallego-Posada N, Herrera-Rengifo JD, Grajales Escobar JE, Ceballos-Castro I, García-Gómez I, Velásquez-Trujillo DA, Ortiz Baez AS, Mendez Narvaez J. 2026. A new species of Niceforonia (Amphibia, Anura,",
 "one": true
@@ -807,7 +879,7 @@
 "sp": "Oreobates azulensis",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Peru",
 "ref": "Venegas PJ, Ttito JW, García-Ayachi LA, Gulman M, Valencia JD, Catenazzi A. 2026. Four New Species of Direct-Developing Frogs, Genus Oreobates (Anura: Strabomantidae), from Peru. Diversity 18:458. DOI: 10.3390/d18080458. ( 10.3390/d18080458 )",
 "one": true
@@ -816,7 +888,7 @@
 "sp": "Oreobates chirimoto",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Peru",
 "ref": "Venegas PJ, Ttito JW, García-Ayachi LA, Gulman M, Valencia JD, Catenazzi A. 2026. Four New Species of Direct-Developing Frogs, Genus Oreobates (Anura: Strabomantidae), from Peru. Diversity 18:458. DOI: 10.3390/d18080458. ( 10.3390/d18080458 )",
 "one": true
@@ -825,7 +897,7 @@
 "sp": "Oreobates foliaspectrum",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Peru",
 "ref": "Venegas PJ, Ttito JW, García-Ayachi LA, Gulman M, Valencia JD, Catenazzi A. 2026. Four New Species of Direct-Developing Frogs, Genus Oreobates (Anura: Strabomantidae), from Peru. Diversity 18:458. DOI: 10.3390/d18080458. ( 10.3390/d18080458 )",
 "one": true
@@ -834,7 +906,7 @@
 "sp": "Oreobates nigrumcompletum",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Peru",
 "ref": "Venegas PJ, Ttito JW, García-Ayachi LA, Gulman M, Valencia JD, Catenazzi A. 2026. Four New Species of Direct-Developing Frogs, Genus Oreobates (Anura: Strabomantidae), from Peru. Diversity 18:458. DOI: 10.3390/d18080458. ( 10.3390/d18080458 )",
 "one": true
@@ -843,7 +915,7 @@
 "sp": "Oreolalax lizipingensis",
 "yr": 2026,
 "fam": "Megophryidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "China",
 "ref": "Huang SN, Dai QL, Hou YM, Lin YH, Wang YF, Yu HQ, Lin XQ, Xie F. 2026. A new Oreolalax (Anura, Megophryidae) from southwest Sichuan, China. Zoosystematics and Evolution 102: 1107–1125. ( 10.3897/zse.102.183210 )",
 "one": true
@@ -852,7 +924,7 @@
 "sp": "Oreolalax wumengmontis",
 "yr": 2026,
 "fam": "Megophryidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "China",
 "ref": "Li X, Li Z, Jiahan B, Liu X, Zhang Y, Li P, Zhang W, Li F, Huang J, Li X, Yuan Z. 2026. A new species of Oreolalax Myers & Leviton, 1962 (Anura, Megophryidae) from northeast Yunnan, China. Asian Herpetological Research 17: 67–83. ( 10.3724/ahr.2095-0357.2026.0014 )",
 "one": true
@@ -861,7 +933,7 @@
 "sp": "Pachytriton yeae",
 "yr": 2026,
 "fam": "Salamandridae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "China",
 "ref": "Zhang C, Xu S, Zhang H, Yi F, Shen Y, Yu L, Wang H, Yang J, Ye Y, Wengel PP, Wang B, Xie F, Li C, Jiang J, Zhang B. 2026. A new species of Pachytriton (Caudata: Salamandridae) from Jiangxi, China, honoring the partnership of Liang Fei and Changyuan Ye. Asian Herpetological Research 17: 107–121 ( 10.",
 "one": true
@@ -942,7 +1014,7 @@
 "sp": "Pristimantis cantrix",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "corroborated",
+"ev": "airtight",
 "cty": "Ecuador",
 "ref": "Franco-Mena D, Vega-Yánez MA, Bustos M, Guayasamin JM, Batallas D. 2026. Four new species of Pristimantis myersi group (Anura: Craugastoridae) from Carchi, Ecuador: cryptic diversity in unique and threatened high-Andean ecosystems. PeerJ 14: e21618. ( 10.7717/peerj.21618 )",
 "one": true
@@ -951,7 +1023,7 @@
 "sp": "Pristimantis carchi",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "corroborated",
+"ev": "airtight",
 "cty": "Ecuador",
 "ref": "Franco-Mena D, Vega-Yánez MA, Bustos M, Guayasamin JM, Batallas D. 2026. Four new species of Pristimantis myersi group (Anura: Craugastoridae) from Carchi, Ecuador: cryptic diversity in unique and threatened high-Andean ecosystems. PeerJ 14: e21618. ( 10.7717/peerj.21618 )",
 "one": true
@@ -998,7 +1070,7 @@
 "sp": "Pristimantis etsa",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Ecuador",
 "ref": "Figueroa-Coronel E, Cisneros-Heredia DF, Brito-Zapata D, Carrión-Olmedo JC, Reyes-Puig C. 2026. A new rain frog of the genus Pristimantis (Anura, Craugastoridae) from the Cordillera del Cóndor, southeastern Ecuador. ZooKeys 1282:205–228. DOI: 10.3897/zookeys.1282.187506.",
 "one": true
@@ -1016,7 +1088,7 @@
 "sp": "Pristimantis levi",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Ecuador",
 "ref": "Franco-Mena D, Vega-Yánez MA, Bustos M, Guayasamin JM, Batallas D. 2026. Four new species of Pristimantis myersi group (Anura: Craugastoridae) from Carchi, Ecuador: cryptic diversity in unique and threatened high-Andean ecosystems. PeerJ 14: e21618. ( 10.7717/peerj.21618 )",
 "one": true
@@ -1025,7 +1097,7 @@
 "sp": "Pristimantis marquezi",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Ecuador",
 "ref": "Franco-Mena D, Vega-Yánez MA, Bustos M, Guayasamin JM, Batallas D. 2026. Four new species of Pristimantis myersi group (Anura: Craugastoridae) from Carchi, Ecuador: cryptic diversity in unique and threatened high-Andean ecosystems. PeerJ 14: e21618. ( 10.7717/peerj.21618 )",
 "one": true
@@ -1052,7 +1124,7 @@
 "sp": "Pristimantis milpe",
 "yr": 2026,
 "fam": "Strabomantidae",
-"ev": "corroborated",
+"ev": "airtight",
 "cty": "Ecuador",
 "ref": "Ron SR, Paredes-Aguirre P, Paucar DA, López Y, Apunte K, Ortega JA. 2026. Long overdue: a new, widespread, species of Pristimantis (Anura, Strabomantidae) from the Chocó region and the synonymy of Pristimantis subsigillatus . ZooKeys 1286: 121–152. ( 10.3897/zookeys.1286.194383 )",
 "one": true
@@ -1269,10 +1341,37 @@
 "one": false
 },
 {
+"sp": "Rhacophorus kurniatiae",
+"yr": 2026,
+"fam": "Rhacophoridae",
+"ev": "uncorroborated",
+"cty": "Indonesia",
+"ref": "Trilaksono W, Racho A, Engilis A, Hitch AT, Herlambang AEN. 2026. Montane endemism and cryptic diversity in Sulawesi: A new species of flying frog with derived breeding traits. Zootaxa 5900: 349–370. ( 10.11646/zootaxa.5900.4.3 )",
+"one": true
+},
+{
+"sp": "Rhinella guianensis",
+"yr": 2026,
+"fam": "Bufonidae",
+"ev": "uncorroborated",
+"cty": "Brazil; French Guiana",
+"ref": "Avila RW, Ramos ARL, Dewynter M, Foquet A. 2026. Two new species of the Rhinella margaritifera species group (Anura: Bufonidae) from the Eastern Guiana Shield. European Journal of Taxonomy 1118: 1–25. ( 10.5852/ejt.2026.1118.3353 )",
+"one": false
+},
+{
+"sp": "Rhinella latebrosa",
+"yr": 2026,
+"fam": "Bufonidae",
+"ev": "uncorroborated",
+"cty": "Brazil; French Guiana",
+"ref": "Avila RW, Ramos ARL, Dewynter M, Foquet A. 2026. Two new species of the Rhinella margaritifera species group (Anura: Bufonidae) from the Eastern Guiana Shield. European Journal of Taxonomy 1118: 1–25. ( 10.5852/ejt.2026.1118.3353 )",
+"one": false
+},
+{
 "sp": "Rhombophryne anatiala",
 "yr": 2026,
 "fam": "Microhylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Scherz MD, Glaw F, Petzold A, Andreone F, Köhler J, Raselimanana AP, Hutter C, Belluardo F, Rakotoarison A, Hofreiter M, Vences M, Crottini A. 2026. A wealth of riches: A comprehensive revision of diamond frogs, genus Rhombophryne Boettger, 1880 (Microhylidae: Cophylinae), with the description of se",
 "one": true
@@ -1281,7 +1380,7 @@
 "sp": "Rhombophryne kilonjy",
 "yr": 2026,
 "fam": "Microhylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Scherz MD, Glaw F, Petzold A, Andreone F, Köhler J, Raselimanana AP, Hutter C, Belluardo F, Rakotoarison A, Hofreiter M, Vences M, Crottini A. 2026. A wealth of riches: A comprehensive revision of diamond frogs, genus Rhombophryne Boettger, 1880 (Microhylidae: Cophylinae), with the description of se",
 "one": true
@@ -1290,7 +1389,7 @@
 "sp": "Rhombophryne kotrobaratra",
 "yr": 2026,
 "fam": "Microhylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Scherz MD, Glaw F, Petzold A, Andreone F, Köhler J, Raselimanana AP, Hutter C, Belluardo F, Rakotoarison A, Hofreiter M, Vences M, Crottini A. 2026. A wealth of riches: A comprehensive revision of diamond frogs, genus Rhombophryne Boettger, 1880 (Microhylidae: Cophylinae), with the description of se",
 "one": true
@@ -1299,7 +1398,7 @@
 "sp": "Rhombophryne maraorao",
 "yr": 2026,
 "fam": "Microhylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Scherz MD, Glaw F, Petzold A, Andreone F, Köhler J, Raselimanana AP, Hutter C, Belluardo F, Rakotoarison A, Hofreiter M, Vences M, Crottini A. 2026. A wealth of riches: A comprehensive revision of diamond frogs, genus Rhombophryne Boettger, 1880 (Microhylidae: Cophylinae), with the description of se",
 "one": true
@@ -1308,7 +1407,7 @@
 "sp": "Rhombophryne mavokely",
 "yr": 2026,
 "fam": "Microhylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Scherz MD, Glaw F, Petzold A, Andreone F, Köhler J, Raselimanana AP, Hutter C, Belluardo F, Rakotoarison A, Hofreiter M, Vences M, Crottini A. 2026. A wealth of riches: A comprehensive revision of diamond frogs, genus Rhombophryne Boettger, 1880 (Microhylidae: Cophylinae), with the description of se",
 "one": true
@@ -1317,7 +1416,7 @@
 "sp": "Rhombophryne quentini",
 "yr": 2026,
 "fam": "Microhylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Scherz MD, Glaw F, Petzold A, Andreone F, Köhler J, Raselimanana AP, Hutter C, Belluardo F, Rakotoarison A, Hofreiter M, Vences M, Crottini A. 2026. A wealth of riches: A comprehensive revision of diamond frogs, genus Rhombophryne Boettger, 1880 (Microhylidae: Cophylinae), with the description of se",
 "one": true
@@ -1326,7 +1425,7 @@
 "sp": "Rhombophryne sonaliae",
 "yr": 2026,
 "fam": "Microhylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Madagascar",
 "ref": "Scherz MD, Glaw F, Petzold A, Andreone F, Köhler J, Raselimanana AP, Hutter C, Belluardo F, Rakotoarison A, Hofreiter M, Vences M, Crottini A. 2026. A wealth of riches: A comprehensive revision of diamond frogs, genus Rhombophryne Boettger, 1880 (Microhylidae: Cophylinae), with the description of se",
 "one": true
@@ -1362,7 +1461,7 @@
 "sp": "Siphonops maria",
 "yr": 2026,
 "fam": "Siphonopidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Brazil",
 "ref": "Oliveira Maciel A, de Oliveira Drummond L, Melo-Sampaio PR, Hernández-Morales C, Vieira dos Santos M, Sampaio I, Schneider H, de Souza Almeida L, Marcial de Castro T, Muscat E, Toledo LF, Kupfer A, Prudente ALC. 2026. Phylogenetic and osteological assessment of specimens assigned to Siphonops hardyi",
 "one": true
@@ -1413,6 +1512,15 @@
 "ev": "uncorroborated",
 "cty": "Brazil",
 "ref": "Vaz-Silva W, Pereira de Andrade S, Filho Rocha C, Pereira Victor Jr. E, Albuquerque Brandão R, Medeiros Maciel N. 2026. Unveiling a small new glassfrog of the genus Vitreorana (Anura, Centrolenidae) from Cerrado, central Brazil. ZooKeys 1291: 93–110. ( 10.3897/zookeys.1291.193210 )",
+"one": true
+},
+{
+"sp": "Xenophrys vuquangensis",
+"yr": 2026,
+"fam": "Megophryidae",
+"ev": "uncorroborated",
+"cty": "Viet Nam",
+"ref": "Pham AV, Le M, Nguyen TQ, Pham CT, Luong MA, Nguyen KD, Thai TC, Ninh HT, Nguyen VTH, Nguyen TT. 2026. Xenophrys vuquangensis sp. nov. (Anura, Megophryidae), a new horned frog species from Ha Tinh Province, Vietnam. Zootaxa 5900: 201–231. ( 10.11646/zootaxa.5900.3.1 )",
 "one": true
 },
 {
@@ -1476,7 +1584,7 @@
 "sp": "Amolops shillong",
 "yr": 2025,
 "fam": "Ranidae",
-"ev": "airtight",
+"ev": "uncorroborated",
 "cty": "India",
 "ref": "Saikia, B., Bikramjit, S., Shabnam, A., Lyngkhoi, E., Pdah, D. S. M., & Dinesh, K. P. (2025). Concealed in the Urban Landscape: Description of a new shallow divergent lineage of Amolops Cope (Amphibia: Anura: Ranidae) from Meghalaya, Northeast India. Records of the Zoological Survey of India 125 (2)",
 "one": true
@@ -1695,7 +1803,7 @@
 "sp": "Colleeneremia larisonans",
 "yr": 2025,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Australia",
 "ref": "Purser, W. A., Doughty, P., Rowley, J. J. L., Böhme, W., Donnellan, S. C., Anstis, M., Mitchell, N., Shea, G. M., Amey, A. P., Mitchell, B., and Catullo, R. A. (2025). Systematics of the Little Red Tree Frog, Litoria rubella (Anura: Pelodryadidae), with the description of two new species from easter",
 "one": true,
@@ -1705,7 +1813,7 @@
 "sp": "Colleeneremia pyrina",
 "yr": 2025,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Australia",
 "ref": "Purser, W. A., Doughty, P., Rowley, J. J. L., Böhme, W., Donnellan, S. C., Anstis, M., Mitchell, N., Shea, G. M., Amey, A. P., Mitchell, B., and Catullo, R. A. (2025). Systematics of the Little Red Tree Frog, Litoria rubella (Anura: Pelodryadidae), with the description of two new species from easter",
 "one": true,
@@ -2186,7 +2294,7 @@
 "sp": "Litoria eungellensis",
 "yr": 2025,
 "fam": "Hylidae",
-"ev": "airtight",
+"ev": "uncorroborated",
 "cty": "Australia",
 "ref": "Price LC, Hoskin CJ, Mahony M, Donnellan SC. 2025. Systematic evaluation of molecular genetic, morphological and acoustic variation reveals three species in the Litoria revelata complex (Anura: Pelodryadidae). Zootaxa 5584(3): 301-338. ( 10.11646/zootaxa.5584.3.1 )",
 "one": true
@@ -2195,7 +2303,7 @@
 "sp": "Litoria stellarum",
 "yr": 2025,
 "fam": "Hylidae",
-"ev": "airtight",
+"ev": "uncorroborated",
 "cty": "Papua New Guinea",
 "ref": "Richards, S. J., Johnston, G., & Oliver, P. M. (2025). A new montane species of stream-dwelling treefrog (Pelodryadidae) from the Star Mountains, Papua New Guinea. Zootaxa 5661 (2), 221-236. ( 10.11646/zootaxa.5661.2.4 )",
 "one": true
@@ -2694,7 +2802,7 @@
 "sp": "Rhinatrema koki",
 "yr": 2025,
 "fam": "Rhinatrematidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Guyana",
 "ref": "Wilkinson, M., and Bittencourt-Silva, G. B. (2025). Re-diagnoses of rhinatrematid genera and description of a new species of Guyanese Rhinatrema Duméril & Bibron, 1841 (Amphibia: Gymnophiona: Rhinatrematidae). J. Vertebr. Biol. 2025, 74 , 25060 ( 10.25225/jvb.25060 )",
 "one": true,
@@ -2713,7 +2821,7 @@
 "sp": "Sarcohyla gretae",
 "yr": 2025,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Mexico",
 "ref": "Kaplan M, Heimes P, McCormack J, Torres Pérez-Coeto J. 2025. A new species of Sarcohyla Duellman et al. 2016 (Anura: Hylidae: Hylinae) from the Transvolcanic Belt of Mexico. South American Journal of Herpetology 37: 30–40. ( 10.2994/SAJH-D-24-00003.1 )",
 "one": true
@@ -2741,7 +2849,7 @@
 "sp": "Scutiger khumbu",
 "yr": 2025,
 "fam": "Megophryidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Nepal",
 "ref": "Hofmann S, Ohler A, Baniya C, Dubois A, Flecks M, Jablonski D, Schmidt J, and C Dufresnes. 2025. Resolving taxonomic ambiguities in extant Himalayan lazy toads: A new species of the genus Scutiger (Anura, Megophryidae) from eastern Nepal. European Journal of Taxonomy 989(1): 189-214. ( 10.5852/ejt.2",
 "one": true
@@ -3392,7 +3500,7 @@
 "sp": "Litoria grinpela",
 "yr": 2024,
 "fam": "Hylidae",
-"ev": "airtight",
+"ev": "uncorroborated",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Oliver PM. 2024. Two new species of torrent-breeding treefrogs ( Litoria : Pelodryadidae) from hill forests on the southern edge of New Guinea’s Central Cordillera. Vertebrate Zoology 74: 417-433. ( 10.3897/vz.74.e123251 )",
 "one": true
@@ -3401,7 +3509,7 @@
 "sp": "Litoria kikori",
 "yr": 2024,
 "fam": "Hylidae",
-"ev": "airtight",
+"ev": "uncorroborated",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Oliver PM. 2024 Two new species of torrent-breeding treefrogs ( Litoria : Pelodryadidae) from hill forests on the southern edge of New Guinea’s Central Cordillera. Vertebrate Zoology 74: 417-433. ( 10.3897/vz.74.e123251 )",
 "one": true
@@ -3410,7 +3518,7 @@
 "sp": "Litoria skeliphros",
 "yr": 2024,
 "fam": "Hylidae",
-"ev": "airtight",
+"ev": "uncorroborated",
 "cty": "Papua New Guinea",
 "ref": "Oliver PM, McDonald PJ, Dahl G, Nagombi E, Richards SJ. 2024 A new species of treefrog ( Litoria : Pelodryadidae) from the karstic South-fold Mountains of New Guinea. Zootaxa 5514: 559–576. ( 10.11646/zootaxa.5514.6.4 )",
 "one": true
@@ -3482,15 +3590,6 @@
 "ref": "Brandão RA, de Queiroz PP, Ferreira PL, Álvares GFR, Blotto BL, Garda AA, dos Santos Gedraite L, Santoro GRCC, Faivovich J. 2024. A New Casque-Headed Treefrog Species of Nyctimantis Boulenger (Anura, Hylidae, Lophyohylini) from the Brazilian Cerrado Backlands. Herpetologica, 80: 347-357. ( 10.1655/H",
 "one": true,
 "v": "Brazilian-backland Casque-headed Treefrog"
-},
-{
-"sp": "Nyctimystes hanwara",
-"yr": 2024,
-"fam": "Hylidae",
-"ev": "airtight",
-"cty": "Papua New Guinea",
-"ref": "Richards SJ. 2024. A new species of torrent-breeding treefrog (Pelodryadidae, Nyctimystes Stejneger) from the mountains of New Guinea with comments on the distribution of the genus. Raffles Bulletin of Zoology 72: 268–279. ( 10.26107/RBZ-2024-0022 )",
-"one": true
 },
 {
 "sp": "Odorrana damingshanensis",
@@ -3665,7 +3764,7 @@
 "sp": "Rawlinsonia sibilus",
 "yr": 2024,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Australia",
 "ref": "Parkin T, Rowley JJL, Elliott-Tate J, Mahony MJ, Sumner J, Melville J, and Donnellan SC. 2024. Systematic assessment of the brown tree frog (Anura: Pelodryadidae: Litoria ewingii ) reveals two endemic species in South Australia. Zootaxa 5406: 1–36 ( 10.11646/zootaxa.5406.1.1 )",
 "one": true,
@@ -3836,7 +3935,7 @@
 "sp": "Tylototriton soimalai",
 "yr": 2024,
 "fam": "Salamandridae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Thailand",
 "ref": "Pomchote P, Peerachidacho P, Khonsue W, Sapewisut P, Hernandez A, Phalaraksh C, Siriput P, Nishikawa K. 2024. The seventh species of the newt genus Tylototriton in Thailand: a new species (Urodela, Salamandridae) from Tak Province, northwestern Thailand. ZooKeys 1215: 185–208. ( 10.3897/zookeys.1215",
 "one": true,
@@ -3939,7 +4038,7 @@
 "sp": "Amnihyla lakekamu",
 "yr": 2023,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Bickford D. 2023. A new species of small green treefrog (Pelodryadidae: Litoria ) from the Lakekamu Basin in southern Papua New Guinea. Current Herpetology 42: 43-54. ( 10.5358/hsj.42.43 )",
 "one": true,
@@ -3980,15 +4079,6 @@
 "ev": "airtight",
 "cty": "India",
 "ref": "Saikia B, Sinha B, Shabnam A, Dinesh KP. 2023. Description of a new species of Amolops (Anura: Ranidae) from a cave ecosystem in Meghalaya, Northeast India. Journal of Animal Diversity 5(1):36-54. ( 10.52547/JAD.2023.5.1.2 )",
-"one": true
-},
-{
-"sp": "Amolops truongi",
-"yr": 2023,
-"fam": "Ranidae",
-"ev": "airtight",
-"cty": "Viet Nam",
-"ref": "Pham AV, CT Pham HT Ngo, NB Sung, T Ziegler, and MD Le. 2023. A new species of Amolops (Anura: Ranidae) from Son La Province, northwestern Vietnam. Raffles Bulletin of Zoology. Singapore 71: 59–69 ( 10.26107/RBZ-2023-0004 )",
 "one": true
 },
 {
@@ -4430,7 +4520,7 @@
 "sp": "Hyalotos naispela",
 "yr": 2023,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Donnellan SC, Oliver PM. 2023. Five new species of the pelodryadid genus Litoria Tschudi from the southern versant of Papua New Guinea’s Central Cordillera, with observations on the diversification of reproductive strategies in Melanesian treefrogs. Zootaxa 5263: 151–190. ( 10.11646/zoo",
 "one": true,
@@ -4480,7 +4570,7 @@
 "sp": "Ischnohyla daraiensis",
 "yr": 2023,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Donnellan SC, Oliver PM. 2023. Five new species of the pelodryadid genus Litoria Tschudi from the southern versant of Papua New Guinea’s Central Cordillera, with observations on the diversification of reproductive strategies in Melanesian treefrogs. Zootaxa 5263: 151–190. ( 10.11646/zoo",
 "one": true,
@@ -4490,7 +4580,7 @@
 "sp": "Ischnohyla gracilis",
 "yr": 2023,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Donnellan SC, Oliver PM. 2023. Five new species of the pelodryadid genus Litoria Tschudi from the southern versant of Papua New Guinea’s Central Cordillera, with observations on the diversification of reproductive strategies in Melanesian treefrogs. Zootaxa 5263: 151–190. ( 10.11646/zoo",
 "one": true,
@@ -4500,7 +4590,7 @@
 "sp": "Kallistobatrachus beryllinus",
 "yr": 2023,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Donnellan SC. 2023. Two new species of green treefrogs (Pelodryadidae: Litoria ) from the northern slopes of Papua New Guinea’s Central Cordillera. Zootaxa 5271: 477–502. ( 10.11646/zootaxa.5271.3.3 )",
 "one": true,
@@ -4510,7 +4600,7 @@
 "sp": "Kallistobatrachus haematogaster",
 "yr": 2023,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Donnellan SC, Oliver PM. 2023. Five new species of the pelodryadid genus Litoria Tschudi from the southern versant of Papua New Guinea’s Central Cordillera, with observations on the diversification of reproductive strategies in Melanesian treefrogs. Zootaxa 5263: 151–190. ( 10.11646/zoo",
 "one": true,
@@ -4520,7 +4610,7 @@
 "sp": "Kallistobatrachus lisae",
 "yr": 2023,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Donnellan SC, Oliver PM. 2023. Five new species of the pelodryadid genus Litoria Tschudi from the southern versant of Papua New Guinea’s Central Cordillera, with observations on the diversification of reproductive strategies in Melanesian treefrogs. Zootaxa 5263: 151–190. ( 10.11646/zoo",
 "one": true,
@@ -4610,6 +4700,42 @@
 "ev": "airtight",
 "cty": "Venezuela",
 "ref": "La Marca E, Mijares-Urrutia A, Saavedra LA. Gottberg C. 2023. Some new species can be foretold: An endemic collared frog (Aromobatidae: Mannophryne La Marca, 1992) is discovered in a still herpetologically unexplored mountain range in northern Venezuela. Anartia 36: 63–74. ( 10.5281/zenodo.10429600",
+"one": true
+},
+{
+"sp": "Mantidactylus danieli",
+"yr": 2023,
+"fam": "Mantellidae",
+"ev": "uncorroborated",
+"cty": "Madagascar",
+"ref": "Rabibisoa NHC, R Welt, CJ Raxworthy. 2023. Revision of the subgenus Ochthomantis frogs from Madagascar (Amphibia: Mantellidae) with the description of four species and resurrection of Mantidactylus catalai and M. poissoni. Animals. Basel, Switzerland 13(17: 2800): 1–67. ( 10.3390/ani13172800 )",
+"one": true
+},
+{
+"sp": "Mantidactylus macrotympanum",
+"yr": 2023,
+"fam": "Mantellidae",
+"ev": "corroborated",
+"cty": "Madagascar",
+"ref": "Rabibisoa NHC, R Welt, CJ Raxworthy. 2023. Revision of the subgenus Ochthomantis frogs from Madagascar (Amphibia: Mantellidae) with the description of four species and resurrection of Mantidactylus catalai and M. poissoni. Animals. Basel, Switzerland 13(17: 2800): 1–67. ( 10.3390/ani13172800 )",
+"one": true
+},
+{
+"sp": "Mantidactylus olgae",
+"yr": 2023,
+"fam": "Mantellidae",
+"ev": "uncorroborated",
+"cty": "Madagascar",
+"ref": "Rabibisoa NHC, R Welt, CJ Raxworthy. 2023. Revision of the subgenus Ochthomantis frogs from Madagascar (Amphibia: Mantellidae) with the description of four species and resurrection of Mantidactylus catalai and M. poissoni. Animals. Basel, Switzerland 13(17: 2800): 1–67. ( 10.3390/ani13172800 )",
+"one": true
+},
+{
+"sp": "Mantidactylus tavaratra",
+"yr": 2023,
+"fam": "Mantellidae",
+"ev": "uncorroborated",
+"cty": "Madagascar",
+"ref": "Rabibisoa NHC, R Welt, CJ Raxworthy. 2023. Revision of the subgenus Ochthomantis frogs from Madagascar (Amphibia: Mantellidae) with the description of four species and resurrection of Mantidactylus catalai and M. poissoni. Animals. Basel, Switzerland 13(17: 2800): 1–67. ( 10.3390/ani13172800 )",
 "one": true
 },
 {
@@ -4908,7 +5034,7 @@
 "sp": "Sandyrana azuroscelis",
 "yr": 2023,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Indonesia",
 "ref": "Günther R, Richards SJ, Hamidy A, Trilaksono W, Sulaeman TN, and Oliver PM. 2023. A new large green treefrog (Litoria: Pelodryadidae) from western New Guinea, with the description of a new diagnostic character for the Litoria graminea group. Raffles Bulletin of Zoology. Singapore 71: 417–429. ( 10.2",
 "one": true,
@@ -5021,7 +5147,7 @@
 "sp": "Viridihyla spectabilis",
 "yr": 2023,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ, Donnellan SC. 2023. Two new species of green treefrogs (Pelodryadidae: Litoria ) from the northern slopes of Papua New Guinea’s Central Cordillera. Zootaxa 5271: 477–502. ( 10.11646/zootaxa.5271.3.3 )",
 "one": true,
@@ -5117,7 +5243,7 @@
 "sp": "Amolops chanakya",
 "yr": 2022,
 "fam": "Ranidae",
-"ev": "airtight",
+"ev": "uncorroborated",
 "cty": "India",
 "ref": "Saikia B, Laskar MA, Dinesh KP, Shabnam A, and Sinha B. 2022. Description of two new species of Amolops (Anura: Ranidae) from Arunachal Pradesh, Northeast India under the morphological ‘Viridimaculatus species group’. Rec. of the Zoological Survey of India. 122(3): 247–266. ( 10.26515/rzsi/v122/i3/2",
 "one": true
@@ -5145,7 +5271,7 @@
 "sp": "Amolops terraorchis",
 "yr": 2022,
 "fam": "Ranidae",
-"ev": "airtight",
+"ev": "uncorroborated",
 "cty": "India",
 "ref": "Saikia B, Sinha B, Laskar MA, Shabnam A, Dinesh KP. 2022. A new species of Amolops (Anura: Ranidae) representing the morphological ‘Marmoratus species group’ from Sessa Orchid Sanctuary, Arunachal Pradesh, Northeast India. Rec. of the Zoological Survey of India. 122(3):303-322. ( 10.26515/rzsi/v122/",
 "one": true
@@ -5698,7 +5824,7 @@
 "sp": "Leptobatrachus insularis",
 "yr": 2022,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards SJ & PM Oliver. 2022. A new species of insular treefrog in the Litoria thesaurensis species group from the Nakanai Mountains, New Britain, Papua New Guinea. Vertebrate Zoology 72: 1067-1076. ( 10.3897/vz.72.e91422 )",
 "one": true
@@ -6546,7 +6672,7 @@
 "sp": "Tylototriton joe",
 "yr": 2022,
 "fam": "Salamandridae",
-"ev": "airtight",
+"ev": "uncorroborated",
 "cty": "China",
 "ref": "Rao, D. 2022 \"2020\". Atlas of Wildlife in Southwest China: Amphibian [in Chinese]. Zhu, J-G, Rao, D (Eds.). Atlas of Wildlife in Southwest China: Amphibian: 1–448 (printed in 2020 but not distributed until 2022). Beijing, Beijing Publishing Group.",
 "one": true,
@@ -6613,7 +6739,7 @@
 "sp": "Amnihyla amnicola",
 "yr": 2021,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Indonesia",
 "ref": "Richards SJ, B Tjaturadi, K Krey, and SC Donnellan. 2021. A new stream-dwelling frog of the genus Litoria Tschudi, 1838 (Anura: Pelodryadidae) from Salawati Island, Indonesia. Telnov, D, MVL Barclay, and OSG Pauwels (eds.), Biodiversity, biogeography and nature conservation in Wallacea and New Guine",
 "one": true,
@@ -6823,26 +6949,6 @@
 "cty": "Indonesia",
 "ref": "Munir, M, A Hamidy, MD Kusrini, UF Kennedi, MA Ridha, DI Qayyim, R Rafsanzani, and K Nishikawa. 2021. A new species of Chirixalus Boulenger, 1893 (Anura: Rhacophoridae) from the lowland forests of Java. Raffles Bulletin of Zoology 69: 219–234. ( 10.26107/RBZ-2021-0018 )",
 "one": true
-},
-{
-"sp": "Colleeneremia balatus",
-"yr": 2021,
-"fam": "Hylidae",
-"ev": "uncorroborated",
-"cty": "Australia",
-"ref": "Rowley JJL, Mahony MJ, Hines HB, Myers S, Price LC, Shea GM and Donnellan SC. 2021. Two new frog species from the Litoria rubella species group from eastern Australia. Zootaxa 5071(1): 1-41. ( 10.11646/zootaxa.5071.1.1 )",
-"one": true,
-"v": "Slender bleating tree frog"
-},
-{
-"sp": "Colleeneremia quiritatus",
-"yr": 2021,
-"fam": "Hylidae",
-"ev": "uncorroborated",
-"cty": "Australia",
-"ref": "Rowley JJL, Mahony MJ, Hines HB, Myers S, Price LC, Shea GM and Donnellan SC. 2021. Two new frog species from the Litoria rubella species group from eastern Australia. Zootaxa 5071(1): 1-41. ( 10.11646/zootaxa.5071.1.1 )",
-"one": true,
-"v": "screaming tree frog"
 },
 {
 "sp": "Corythomantis botoque",
@@ -7652,7 +7758,7 @@
 "sp": "Sandyrana lubisi",
 "yr": 2021,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Indonesia",
 "ref": "Oliver P, R Günther, B Tjaturadi, and SJ Richards. 2021. A new species of large green treefrog (Litoria, Pelodryadidae) from Papua, Indonesia. Zootaxa 4903: 117-126. ( 10.11646/zootaxa.4903.1.7 )",
 "one": true,
@@ -8079,7 +8185,7 @@
 "sp": "Kallistobatrachus aplini",
 "yr": 2020,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Richards, SJ, and SC Donnellan. 2020. Litoria aplini sp. nov., a new species of treefrog (Pelodryadidae) from Papua New Guinea. In J. Louys, S. O'Connor, and K. M. Helgen (eds.), Papers in Honour of Ken Aplin. Records of the Australian Museum, 5 72:325-337. ( 10.3853/j.2201-4349.72.2020.1729 )",
 "one": true,
@@ -8382,7 +8488,7 @@
 "sp": "Pelodryas mira",
 "yr": 2020,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Oliver PM, EN Rittmeyer, J Torkkola, SC Donnellan, C Dahl, and SJ Richards. 2020. Multiple trans-Torres Strait colonisations by tree frogs in the Litoria caerulea group, with the description of a new species from New Guinea. Australian Journal of Zoology 68: 25–39. ( 10.1071/ZO20071 )",
 "one": true,
@@ -8618,16 +8724,6 @@
 "ref": "Gowande GG, SR Ganesh, and ZA Mirza. 2020. A new cryptic species of bush frog (Amphibia: Anura: Raorchestes) from the southern eastern Ghats, India. Taprobanica 9: 164–173. ( 10.47605/tapro.v9i2.229 )",
 "one": true,
 "v": "Kollimalai Bush Frog"
-},
-{
-"sp": "Rawlinsonia watsoni",
-"yr": 2020,
-"fam": "Hylidae",
-"ev": "uncorroborated",
-"cty": "Australia",
-"ref": "Mahony M, B Moses, SV Mahony, FL Lemckert, and S Donnellan. 2020. A new species of frog in the Litoria ewingii species group (Anura: Pelodryadidae) from south-eastern Australia. Zootaxa 4858: 201-230. ( 10.11646/zootaxa.4858.2.3 )",
-"one": true,
-"v": "Southern Heath Frog"
 },
 {
 "sp": "Rentapia flavomaculata",
@@ -8933,20 +9029,10 @@
 "one": true
 },
 {
-"sp": "Nasutibatrachus pinocchio",
-"yr": 2019,
-"fam": "Hylidae",
-"ev": "uncorroborated",
-"cty": "Indonesia",
-"ref": "Oliver PM, R Günther, Mumpuni, and SJ Richards. 2019. Systematics of New Guinea treefrogs (Litoria: Pelodryadidae) with erectile rostral spikes: an extended description of Litoria pronimia and a new species from the Foja Mountains. Zootaxa 4604: 335-348. ( 10.11646/zootaxa.4604.2.6 )",
-"one": true,
-"v": "Pinocchio Frog"
-},
-{
 "sp": "Nasutibatrachus vivissimia",
 "yr": 2019,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Oliver PM, SJ Richards, and SC Donnellan. 2019. Two new species of treefrog (Pelodrydidae [sic]: Litoria) from southern New Guinea elucidated by DNA barcoding. Zootaxa 4609: 469-484. ( 10.11646/zootaxa.4609.3.4 )",
 "one": true,
@@ -9089,7 +9175,7 @@
 "sp": "Sandyrana pterodactyla",
 "yr": 2019,
 "fam": "Hylidae",
-"ev": "uncorroborated",
+"ev": "airtight",
 "cty": "Papua New Guinea",
 "ref": "Oliver PM, SJ Richards, and SC Donnellan. 2019. Two new species of treefrog (Pelodrydidae [sic]: Litoria) from southern New Guinea elucidated by DNA barcoding. Zootaxa 4609: 469-484. ( 10.11646/zootaxa.4609.3.4 )",
 "one": true,
@@ -9461,24 +9547,6 @@
 "ev": "corroborated",
 "cty": "Honduras",
 "ref": "Luque-Montes, I., Austin, J.D., Weinfurther, K.D., Wilson, L.D., Hofmann, E.P., Townsend, J.H. 2018. An integrative assessment of the taxonomic status of putative hybrid leopard frogs (Anura: Ranidae) from the Chortís Highlands of Central America, with description of a new species. Systematics and B",
-"one": true
-},
-{
-"sp": "Sandyrana nullicedens",
-"yr": 2018,
-"fam": "Hylidae",
-"ev": "uncorroborated",
-"cty": "Papua New Guinea",
-"ref": "Kraus F. 2018. Taxonomy of Litoria graminea (Anura: Hylidae), with descriptions of two closely related new species. Zootaxa 4457: 264-284. ( 10.11646/zootaxa.4457.2.3 )",
-"one": true
-},
-{
-"sp": "Sandyrana pallidofemora",
-"yr": 2018,
-"fam": "Hylidae",
-"ev": "uncorroborated",
-"cty": "Papua New Guinea",
-"ref": "Kraus F. 2018. Taxonomy of Litoria graminea (Anura: Hylidae), with descriptions of two closely related new species. Zootaxa 4457: 264-284. ( 10.11646/zootaxa.4457.2.3 )",
 "one": true
 },
 {
@@ -9885,16 +9953,6 @@
 "ref": "Original: Bourret, R. 1937. Notes herpétologiques sur l’Indochine française. XIV. Les batraciens de la collection du Laboratoire des Sciences Naturelles de l’Université. Descriptions de quinze especes ou variétés nouvelles. Annexe au Bulletin Général de l'Instruction Publique. Resurrected from synon",
 "one": false,
 "v": "Maoson Horned Toad"
-},
-{
-"sp": "Chlorohyla bella",
-"yr": 2016,
-"fam": "Hylidae",
-"ev": "uncorroborated",
-"cty": "Australia",
-"ref": "McDonald KR, Rowley JJL, Richards SJ, Frankham GJ. 2016. A new species of treefrog (Litoria) from Cape York Peninsula, Australia. Zootaxa 4171: 153-169.",
-"one": true,
-"v": "Beautiful Tree Frog"
 },
 {
 "sp": "Hyperolius drewesi",

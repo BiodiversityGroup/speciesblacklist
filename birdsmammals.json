@@ -853,16 +853,6 @@
 "v": "Atropatene Brush-tailed Mouse"
 },
 {
-"sp": "Caprimulgus ritae",
-"cls": "bird",
-"yr": 2024,
-"fam": "Caprimulgidae",
-"rc": "D",
-"rcwhy": "Timor, Rote and Wetar -- Timor spans two states",
-"cty": "Indonesia",
-"v": "Timor Nightjar"
-},
-{
 "sp": "Chalinolobus orarius",
 "cls": "mammal",
 "yr": 2024,
@@ -1551,16 +1541,6 @@
 "rcwhy": "",
 "cty": "Peru",
 "v": "Shallqa Oldfield Mouse"
-},
-{
-"sp": "Uropsilus fansipanensis",
-"cls": "mammal",
-"yr": 2023,
-"fam": "Talpidae",
-"rc": "",
-"rcwhy": "",
-"cty": "Vietnam",
-"v": "Fansipan Shrew Mole"
 },
 {
 "sp": "Uropsilus huanggangensis",
@@ -2463,66 +2443,6 @@
 "v": "Guafo Island Long-clawed Mouse"
 },
 {
-"sp": "Grallaria alvarezi",
-"cls": "bird",
-"yr": 2020,
-"fam": "Grallariidae",
-"rc": "C",
-"rcwhy": "w Colombia (nw Antioquia to nw Cauca)",
-"cty": "Colombia",
-"v": "Chami Antpitta"
-},
-{
-"sp": "Grallaria ayacuchensis",
-"cls": "bird",
-"yr": 2020,
-"fam": "Grallariidae",
-"rc": "B",
-"rcwhy": "sc Peru (Ayacucho) -- one department",
-"cty": "Peru",
-"v": "Ayacucho Antpitta"
-},
-{
-"sp": "Grallaria centralis",
-"cls": "bird",
-"yr": 2020,
-"fam": "Grallariidae",
-"rc": "C",
-"rcwhy": "ec Peru (Huanuco through Pasco)",
-"cty": "Peru",
-"v": "Oxapampa Antpitta"
-},
-{
-"sp": "Grallaria gravesi",
-"cls": "bird",
-"yr": 2020,
-"fam": "Grallariidae",
-"rc": "C",
-"rcwhy": "nc, c Peru (Amazonas and San Martin)",
-"cty": "Peru",
-"v": "Chachapoyas Antpitta"
-},
-{
-"sp": "Grallaria oneilli",
-"cls": "bird",
-"yr": 2020,
-"fam": "Grallariidae",
-"rc": "C",
-"rcwhy": "ec Peru (Huanuco and Pasco)",
-"cty": "Peru",
-"v": "Panao Antpitta"
-},
-{
-"sp": "Grallaria sinaensis",
-"cls": "bird",
-"yr": 2020,
-"fam": "Grallariidae",
-"rc": "D",
-"rcwhy": "s Peru (Puno) and extreme w Bolivia (w La Paz)",
-"cty": "Peru, Bolivia",
-"v": "Puno Antpitta"
-},
-{
 "sp": "Hylomyscus mpungamachagorum",
 "cls": "mammal",
 "yr": 2020,
@@ -2811,36 +2731,6 @@
 "rcwhy": "montane Peleng (Banggai Is.) -- one island, montane",
 "cty": "Indonesia",
 "v": "Peleng Fantail"
-},
-{
-"sp": "Scytalopus frankeae",
-"cls": "bird",
-"yr": 2020,
-"fam": "Rhinocryptidae",
-"rc": "C",
-"rcwhy": "c Peru (Huanuco to Junin)",
-"cty": "Peru",
-"v": "Jalca Tapaculo"
-},
-{
-"sp": "Scytalopus krabbei",
-"cls": "bird",
-"yr": 2020,
-"fam": "Rhinocryptidae",
-"rc": "C",
-"rcwhy": "nc Peru (n Amazonas to Huanuco)",
-"cty": "Peru",
-"v": "White-winged Tapaculo"
-},
-{
-"sp": "Scytalopus whitneyi",
-"cls": "bird",
-"yr": 2020,
-"fam": "Rhinocryptidae",
-"rc": "C",
-"rcwhy": "s Peru (Ayacucho and Apurimac)",
-"cty": "Peru",
-"v": "Ampay Tapaculo"
 },
 {
 "sp": "Sorex cruzi",

@@ -1,6 +1,6 @@
 # The Species Black List — Methods
 
-**The Biodiversity Group** · pipeline rebuilt August 2026 against IUCN Red List v2026-1
+**The Biodiversity Group** · pipeline rebuilt August 2026; data at IUCN Red List v2026-2 since December 2026
 
 ---
 
@@ -8,19 +8,19 @@
 
 Two claims, deliberately kept separate because they are not equally strong.
 
-**List 1 — Data Deficient: 3,031 species**, of which **1,113 are tranche A**, the
+**List 1 — Data Deficient: 3,031 species**, of which **1,111 are tranche A**, the
 validated priority stratum. IUCN has assessed these and returned *we don't know*. A
 Cambridge University Press reference documents most of them as narrowly restricted,
 often to a single river or a single collecting event. Ranked by how severe that
 restriction is.
 
-**List 2 — Not Evaluated: 31 species.** IUCN has never assessed these at all, yet the
+**List 2 — Not Evaluated: 30 species.** IUCN has never assessed these at all, yet the
 same reference treats them as threatened or recently extinct. Small because the claim
 is hard to make safely — see §5.
 
 ### What the register is a sample OF
 
-This belongs before any figure above is quoted. **IUCN v2026-1 holds 8,659 Data Deficient
+This belongs before any figure above is quoted. **IUCN v2026-2 holds 8,716 Data Deficient
 species in vertebrate classes. This register covers 3,031 of them — 35%.**
 
 The remainder is accounted for exactly, because an earlier version of this section got it
@@ -33,18 +33,18 @@ the accounting closes:
 
 | | |
 |---|---|
-| IUCN DD vertebrates, v2026-1 | 8,659 |
+| IUCN DD vertebrates, v2026-2 | 8,716 |
 | named in the corpus under IUCN's own name | 2,964 |
 | named under another name (a synonym or another rank), matched to IUCN's | 67 |
 | named in the corpus in all | 3,031 |
 | of those, in the register | **3,031, all of them** |
-| never named in the corpus | 5,628 (65%) |
+| never named in the corpus | 5,685 (65%) |
 
 So the honest statement is narrow and checkable: **every Data Deficient vertebrate this
 corpus names is in the register, and two thirds of IUCN's DD vertebrates are not in the
 corpus at all.**
 
-### The 5,628 outside were screened out, not overlooked
+### The 5,685 outside were screened out, not overlooked
 
 An earlier draft of this section called them "unexamined". That is also wrong, and it
 matters more than the arithmetic did. Richardson discusses the Data Deficient category
@@ -100,15 +100,15 @@ this, and it reframes the register.
 | | |
 |---|---|
 | median years Data Deficient | **16** |
-| Data Deficient for 10+ years | 2,889 of 3,021 (96%) |
-| Data Deficient for 20+ years | **475** |
+| Data Deficient for 10+ years | 2,885 of 3,021 (95%) |
+| Data Deficient for 20+ years | **477** |
 | longest | 32 years |
-| assessed more than once, still Data Deficient | **1,210 (40%)** |
+| assessed more than once, still Data Deficient | **1,211 (40%)** |
 | median time IUCN has taken to actually resolve a DD listing | 16 years |
-| register species already past that median | **1,011** |
+| register species already past that median | **1,010** |
 
-**The re-affirmation figure is the one that matters.** 1,210 species have been assessed
-more than once and left Data Deficient — 179 of them three times, and 51 four or more times. Those are not backlog awaiting a first assessment; they are cases where the Red List
+**The re-affirmation figure is the one that matters.** 1,211 species have been assessed
+more than once and left Data Deficient — 181 of them three times, and 49 four or more times. Those are not backlog awaiting a first assessment; they are cases where the Red List
 has looked, and looked again, and had nothing to say. That is the population this register
 exists to name.
 
@@ -122,7 +122,7 @@ recorded because it was tested.
 and returns every assessment ever placed in Data Deficient, superseded ones included — 35,678
 assessments over 357 pages, which replaced 3,031 per-species history calls that the rate limit
 would have turned into a four-hour job. Duration is the span from a species' earliest Data
-Deficient assessment to v2026-1.
+Deficient assessment to the current release (v2026-2).
 
 Three defects were found in that path after it first published, all of them in the join rather
 than the data:
@@ -176,14 +176,14 @@ where assessment effort would most likely convert a blank into a threatened list
 | Source | Detail |
 |---|---|
 | Species corpus | Matthew Richardson, *Threatened and Recently Extinct Vertebrates of the World: A Biogeographic Approach*, Cambridge University Press, 2023. Working copy is the January 2022 final manuscript. Vertebrates only — the scope of this project follows the scope of the book. |
-| Extinction risk | IUCN Red List **v2026-1**, obtained as a Darwin Core Archive from GBIF's mirror (`hosted-datasets.gbif.org/datasets/iucn/iucn-latest.zip`, published 2026-07-28). 178,011 taxa. No API key required. |
+| Extinction risk | IUCN Red List **v2026-2**, the latest global species-level assessment of every taxon, read from IUCN's own API v4 in December 2026: 180,117 species. 68 plants are missing because the API's paging repeats records; no animal is. Until December 2026 this was v2026-1, from the Darwin Core Archive GBIF hosts, which had not yet been republished for v2026-2. The two routes gave identical categories for v2026-1. |
 | Taxonomic backbone | GBIF Backbone Taxonomy via the public `species/match` API, for synonym resolution and higher classification. |
 | Independent verification | GBIF's curated backbone-to-IUCN linkage (`species/{key}/iucnRedListCategory`), which is built independently of name-string matching. |
 | Assessment history and citations | IUCN Red List **API v4** (`api.iucnredlist.org/api/v4`), for per-taxon assessment history and each assessment's own reference list. Requires a token. This is what makes "did the reassessment rest on anything new?" countable — see §4a. |
 
 **Required citation** when any of this is published:
-> IUCN (2026). *The IUCN Red List of Threatened Species.* Version 2026-1.
-> https://www.iucnredlist.org — doi:10.15468/0qnb58, accessed via GBIF.org.
+> IUCN (2026). *The IUCN Red List of Threatened Species.* Version 2026-2.
+> https://www.iucnredlist.org
 
 IUCN Red List Terms of Use apply and a copy sits in each of the legacy export folders.
 
@@ -204,9 +204,9 @@ stable over four consecutive runs.
 
 | Script | Does |
 |---|---|
-| `01_build_iucn_index.py` | Parses the DwC-A into a flat name → category index. Carries family and order, without which the audit in 06 cannot run. |
+| `01_build_iucn_index.py` | Writes the IUCN release as a flat name → category index, one row per species, plus the previous release's name for any species IUCN renamed. Carries family and order, without which the audit in 06 cannot run. |
 | `02a_expand_corpus.py` | Resolves the corpus's abbreviated genus names and recovers the species reachable only that way. **Run before 02** — it supplies 3,430 names the 2024 list lacks. |
-| `02_refresh_and_diff.py` | Cross-references the 12,592 book names against v2026-1 and diffs against the September 2024 baseline. |
+| `02_refresh_and_diff.py` | Cross-references the 12,592 book names against the current release and diffs against the September 2024 baseline. |
 | `03_extract_and_score.py` | Re-extracts evidence using the book's biogeographic structure and scores geographic restriction. |
 | `04_validate_score.py` | Tests the score against species IUCN reassessed independently. **Run this before trusting anything downstream.** |
 | `05_triage_unmatched.py` | Resolves names absent from IUCN against the GBIF backbone. |
@@ -274,7 +274,40 @@ contains *river* and would otherwise claim *"confined to the Kapuas River draina
 basin the size of a country — as "a single named site". A drainage named only as context
 for a real point (*"a single locality within the Ganges River drainage"*) still scores 4.
 
-### The validation
+### The validation, at v2026-2
+
+Between the September 2024 export and v2026-2, IUCN independently reassessed **173** of the
+book's DD species. The scoring rules never saw those outcomes.
+
+| | n | threatened or extinct | 95% CI |
+|---|---|---|---|
+| **Tier 3–5** (priority) | 36 | **58.3%** | 42–73% |
+| Tier 1–2 | 137 | 21.2% | 15–29% |
+| *All 173* | *173* | *28.9%* | *23–36%* |
+
+**Fisher exact two-sided p = 0.00005, odds ratio 5.21 (exact 95% CI 2.2–12.3).** The matched
+baseline, computed as described below, is 24.6%.
+
+The ranking was fixed before v2026-2 came out, so its outcomes are as independent of the rules
+as the earlier ones, and they are pooled. They add less than their number suggests. Of the 28
+new outcomes, all 7 frogs came out threatened whatever their tier, against 1 of the other 21.
+The rest of the growth from the 140 below is five outcomes from earlier releases that the
+corrected genus expansion now reaches.
+
+What the larger set changes in the robustness checks (`analysis/validation_robustness.py`):
+
+* **Survey effort.** Species with few GBIF records are now significantly more likely to be
+  threatened (p = 0.03 beside the ranking), but that disappears once amphibians are accounted
+  for (p = 0.16). The ranking holds in both models (odds ratios 4.11 and 3.40).
+* **Description date.** Meiri's expectation, that restriction means more in long-described
+  species, comes out backwards: the ranking separates outcomes among species described after
+  1976 (17 of 22 against 7 of 62) and not among older ones (4 of 14 against 22 of 75). Without
+  amphibians the difference is not significant (p = 0.10). Treat it as exploratory.
+
+The analysis below is the one run on the 140 outcomes available at v2026-1. It is kept as
+written because it is how the boundary at tier 3 was chosen.
+
+### The validation at v2026-1, and how the boundary was chosen
 
 Between the 2024 export and v2026-1, IUCN independently reassessed **140** of the book's
 DD species. Those 140 are a held-out labelled set the scoring rules never saw.
@@ -486,6 +519,8 @@ That converts the question from a judgement about prose into a count:
 
 Three results, and the third is the one that matters.
 
+*This section was run on the 140 outcomes available at v2026-1.*
+
 **1. The labelled set is confirmed independently.** All **140** validation species have a Data
 Deficient assessment in their API history and at least two Global assessments — so the
 DD → reassessed transition this project inferred from two Red List snapshots is real in every
@@ -607,11 +642,11 @@ The exposure is not evenly spread:
 
 | | species | in the priority stratum (tier 3–5) |
 |---|---|---|
-| List 1 — Data Deficient | 3,031 | 1,124 |
-| List 2 — Not Evaluated | 35 | **7** |
+| List 1 — Data Deficient | 3,031 | 1,111 |
+| List 2 — Not Evaluated | 30 | **7** |
 
 List 2 is the more acute case, because "never assessed" is a category IUCN is actively
-retiring rather than one that persists. The eight priority-stratum species on it are the ones
+retiring rather than one that persists. The seven priority-stratum species on it are the ones
 whose removal would cost the most:
 
 | Tier | Class | Species |
@@ -743,20 +778,20 @@ it grew from 2,305 to 2,372 while the NE list shrank.
 
 Recorded two ways, and the site distinguishes them.
 
-**From a locality account (518 species).** Richardson organises geographically, so most
+**From a locality account (519 species).** Richardson organises geographically, so most
 species sit inside a paragraph introduced by a place. That place, and its opening
 sentence, attach to every species in the paragraph. The stronger provenance.
 
-**From the species entry itself (1,211 species).** Where a species is not inside a
+**From the species entry itself (1,201 species).** Where a species is not inside a
 locality account, the place is usually named in its own sentence anyway — *"collected
 from the upper Pungwe River"*, *"collected off Mauritius"*. `_locality.py` extracts
 those. Named physical features are preferred over a bare capitalised word after a
 preposition, and a capture is rejected when it collides with the species' own common
 name or genus.
 
-Coverage went from **19% to 60%** of the register (1,729 of 3,062) and the site list from
-42 to 102. Clusters that were entirely invisible appeared — the Gulf of California holds
-19 species, none of which had a locality before. **1,333 still have none**, because their
+Coverage went from **19% to 56%** of the register (1,720 of 3,061) and the site list from
+42 to 126. Clusters that were entirely invisible appeared — the Gulf of California holds
+19 species, none of which had a locality before. **1,341 still have none**, because their
 sentence names no place specific enough to record. Nothing is invented to fill that gap.
 
 A later audit of the recovered localities found two more classes of defect in the captured strings, both
@@ -808,21 +843,21 @@ locality and realm agree by construction rather than by luck.
 | Realm | Register species |
 |---|---|
 | Arctic | 2 |
-| Palearctic | 283 |
-| Afrotropical | 564 |
-| Madagascan | 72 |
-| Indo-Malaysian | 531 |
-| Papua-Melanesian | 186 |
+| Palearctic | 280 |
+| Afrotropical | 569 |
+| Madagascan | 71 |
+| Indo-Malaysian | 534 |
+| Papua-Melanesian | 183 |
 | Australian | 9 |
-| Polynesian | 12 |
+| Polynesian | 11 |
 | Nearctic | 22 |
 | Caribbean | 12 |
-| Neotropical | 641 |
-| Patagonian | 48 |
+| Neotropical | 646 |
+| Patagonian | 47 |
 | Antarctic | 1 |
-| Oceanic | 682 |
+| Oceanic | 674 |
 
-All 3,066 species are assigned; none are blank. The fourteen are close to the
+All 3,061 species are assigned; none are blank. The fourteen are close to the
 zoogeographic realms of Holt et al. (2013), with marine and polar realms added.
 
 **Assignment is by document position, not interpretation.** The fourteen appear as standalone
@@ -867,7 +902,7 @@ number is what exposed the bug. The fetcher now backs off exponentially, uses fo
 threads, and **never caches a failure** — a cached failure is indistinguishable from a
 genuine absence and makes the miss permanent.
 
-Corrected: **2,257 of 3,062** species mappable from **21,786** points; **805** have no
+Corrected: **2,256 of 3,061** species mappable from **21,635** points; **805** have no
 georeferenced record anywhere in GBIF.
 
 ### Geocoding the locality names, with two independent checks
@@ -878,7 +913,7 @@ geocoded — but one check is not enough.
 *Type agreement* catches the obvious failures: asked for "The Cordillera Central",
 Nominatim returns a **university** in Baguio. Names ending *River* must resolve as
 waterways, *Island* as islands; buildings, roads and campuses are rejected outright.
-That removed 357 of 932 candidates.
+That removed 354 of 923 candidates.
 
 *But type agreement cannot see a same-type homonym*, and those are common. "Congo River"
 resolved to a real river of that name in **Sierra Leone**, 4,000 km from the Congo,
@@ -888,7 +923,7 @@ at that locality — an independent witness already held:
 
 | | |
 |---|---|
-| Agree within 500 km — plotted | **378** |
+| Agree within 500 km — plotted | **372** |
 | Disagree by more — discarded | **71** |
 | No records to check against — off by default | **126** |
 
@@ -915,7 +950,7 @@ hemisphere. It cannot stop a differently named feature that happens to sit insid
 box, which is why every candidate was read against the species living at the locality
 before it was kept.
 
-**Total placeable: 2,336 of 3,062 (76%). 726 cannot be placed at all.**
+**Total placeable: 2,335 of 3,061 (76%). 726 cannot be placed at all.**
 
 **Locality strings are not all localities.** The `site` field holds whatever geographic
 resolution the book gives for that species. 1,729 rows carry a value, and 819 of them
@@ -959,8 +994,8 @@ build script asserts that rather than trusting it.
 2. **Single source.** Everything rests on one author's synthesis. Richardson is
    credible and peer-reviewed, but no second corpus corroborates the restriction
    statements.
-3. **n=28 in the validated stratum.** The tier 3–5 result is significant but thin.
-   The next Red List release adds labels and should be used to re-run script 04.
+3. **n=36 in the validated stratum.** The tier 3–5 result is significant but thin.
+   v2026-2 added labels, and the next release should be used to re-run script 04 again.
 4. **Restriction is inferred from prose, not from range data.** No area of occupancy
    has been computed. Tier 3–5 is an argument that Criterion B *should be evaluated*,
    not a finding that it is met.
@@ -981,7 +1016,7 @@ build script asserts that rather than trusting it.
 8. **The map maps collecting effort.** Density clusters where institutions and
    expeditions have worked, so it is a picture of where the evidence sits rather than
    where risk is concentrated.
-9. **1,330 species have no locality and 726 cannot be placed at all.** Both numbers are
+9. **1,341 species have no locality and 726 cannot be placed at all.** Both numbers are
    published rather than rounded away, because the least documented species are the ones
    the register exists to surface.
 10. **65 localities name two places and are deliberately never mapped.** *"Athi and Tana

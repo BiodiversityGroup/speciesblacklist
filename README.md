@@ -16,26 +16,27 @@ taxa. This register is an attempt to say which of those species most deserve a l
 | | |
 |---|---|
 | Data Deficient | **3,031** species |
-| of those, priority stratum | **1,124** (tier 3–5) |
-| coverage of IUCN's DD vertebrates | **35%** (3,031 of 8,659) |
-| Never assessed by IUCN | **31** |
-| Red List version | v2026-1 (accessed 2026-07-28) |
+| of those, priority stratum | **1,111** (tier 3–5) |
+| coverage of IUCN's DD vertebrates | **35%** (3,031 of 8,716) |
+| Never assessed by IUCN | **30** |
+| Red List version | v2026-2 (read from IUCN's API, December 2026) |
 
 ## The ranking is tested, not asserted
 
-Between the previous data and v2026-1, IUCN independently reassessed **140** of these
+Between September 2024 and v2026-2, IUCN independently reassessed **173** of these
 species. Those outcomes are a held-out answer key the ranking rules never saw.
 
 | | n | proved threatened or extinct |
 |---|---|---|
-| Priority (restriction tier 3–5) | 28 | **53.6%** (95% CI 36–70%) |
-| Rest (tier 1–2) | 112 | 21.4% (95% CI 15–30%) |
-| All 140, undifferentiated | 140 | 27.9% |
+| Priority (restriction tier 3–5) | 36 | **58.3%** (95% CI 42–73%) |
+| Rest (tier 1–2) | 137 | 21.2% (95% CI 15–29%) |
+| All 173, undifferentiated | 173 | 28.9% |
 
-Fisher exact two-sided **p = 0.0016**, odds ratio **4.23**.
+Fisher exact two-sided **p = 0.00005**, odds ratio **5.21**. Of the 28 outcomes new in
+v2026-2, all 7 frogs came out threatened whatever their rank, against 1 of the other 21.
 
-Read that honestly: taken as one flat group, these species proved threatened at about
-the ordinary all-species rate. **Data Deficient status by itself predicts very
+Read that honestly: taken as one flat group, 28.9% of these species proved threatened,
+against 24.6% for assessed vertebrates of the same classes. **Data Deficient status by itself predicts very
 little.** The ranking is what carries the signal, and the priority rate lands near the
 56% that Borgelt et al. (2022, *Communications Biology*) predicted for Data Deficient
 species generally — suggesting that figure belongs to the narrowly restricted subset.
@@ -53,7 +54,7 @@ Treat it as a prioritised research agenda: an argument about where to look.
 
 ```
 index.html      the site (self-contained; no build step, no dependencies)
-data.json       2,408 species accounts
+data.json       3,061 species accounts
 og-image.png    the shared-link preview card, drawn from data.json
 METHODS.md      full method, validation, and limitations
 pipeline/       the scripts that build it, in run order
@@ -68,8 +69,8 @@ are not committed — see `METHODS.md` for how to fetch them and re-run.
 
 - Richardson, M. (2023) *Threatened and Recently Extinct Vertebrates of the World: A
   Biogeographic Approach.* Cambridge University Press.
-- IUCN (2026). *The IUCN Red List of Threatened Species.* Version 2026-1.
-  https://www.iucnredlist.org — doi:10.15468/0qnb58, accessed via GBIF.org.
+- IUCN (2026). *The IUCN Red List of Threatened Species.* Version 2026-2.
+  https://www.iucnredlist.org
   IUCN Red List Terms of Use apply.
 - GBIF Backbone Taxonomy, for synonym resolution and independent verification.
 

@@ -2,7 +2,7 @@
  "rows": [
   {
    "sp": "Acaena exigua",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5371196), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Acaena exigua",
@@ -10,17 +10,33 @@
     "country": "United States (Hawaii)",
     "last": 2000,
     "rl_2026": "EX",
-    "gbif_usage_key": 5371196,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Acaena exigua A.Gray",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5371196), checked 2026-11-27"
+    "iucn_sis_id": "44072",
+    "iucn_assessment_id": 101442020,
+    "iucn_name": "Acaena exigua",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Acanthobrama centisquama",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Acanthobrama centisquama",
+    "group": "Fish",
+    "country": "Syria, Turkey",
+    "last": 1950,
+    "rl_2026": "EX",
+    "iucn_sis_id": "60633",
+    "iucn_assessment_id": 135066099,
+    "iucn_name": "Acanthobrama centisquama",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Achyranthes atollensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3085167), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Achyranthes atollensis",
@@ -28,17 +44,38 @@
     "country": "United States (Hawaii)",
     "last": 1964,
     "rl_2026": "EX",
-    "gbif_usage_key": 3085167,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Achyranthes atollensis H.St.John",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3085167), checked 2026-11-27"
+    "iucn_sis_id": "44074",
+    "iucn_assessment_id": 10847953,
+    "iucn_name": "Achyranthes atollensis",
+    "iucn_year": 2003,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Acipenser mikadoi",
+   "why": "The list's last record is from the 1980s. Verified records follow with no ten-year gap, most recently in 2019, so the listing was the error; source: https://doi.org/10.26428/1606-9919-2020-200-791-808",
+   "class": "records all along: a species that was never lost"
+  },
+  {
+   "sp": "Alosa vistonica",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Alosa vistonica",
+    "group": "Fish",
+    "country": "Greece",
+    "last": null,
+    "rl_2026": "EX",
+    "iucn_sis_id": "61393",
+    "iucn_assessment_id": 102879586,
+    "iucn_name": "Alosa vistonica",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Amaranthus brownii",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5384352), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Amaranthus brownii",
@@ -46,17 +83,16 @@
     "country": "United States (Hawaii)",
     "last": 1983,
     "rl_2026": "EX",
-    "gbif_usage_key": 5384352,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Amaranthus brownii Christoph. & Caum",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5384352), checked 2026-11-27"
+    "iucn_sis_id": "44077",
+    "iucn_assessment_id": 83794603,
+    "iucn_name": "Amaranthus brownii",
+    "iucn_year": 2018,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Ameles fasciipennis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5048703), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Ameles fasciipennis",
@@ -64,12 +100,11 @@
     "country": "Italy",
     "last": 1871,
     "rl_2026": "EX",
-    "gbif_usage_key": 5048703,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Ameles fasciipennis Kaltenbach, 1963",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5048703), checked 2026-11-27"
+    "iucn_sis_id": "44791445",
+    "iucn_assessment_id": 170111359,
+    "iucn_name": "Ameles fasciipennis",
+    "iucn_year": 2020,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24"
    }
   },
   {
@@ -94,7 +129,7 @@
   },
   {
    "sp": "Angraecopsis dolabriformis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2804526), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Angraecopsis dolabriformis",
@@ -102,17 +137,16 @@
     "country": "Sao Tome and Principe",
     "last": 1892,
     "rl_2026": "EX",
-    "gbif_usage_key": 2804526,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Angraecopsis dolabriformis (Rolfe) Schltr.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2804526), checked 2026-11-27"
+    "iucn_sis_id": "87583558",
+    "iucn_assessment_id": 87739847,
+    "iucn_name": "Angraecopsis dolabriformis",
+    "iucn_year": 2018,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Angraecum astroarche",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2833787), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Angraecum astroarche",
@@ -120,12 +154,11 @@
     "country": "Sao Tome and Principe",
     "last": 1888,
     "rl_2026": "EX",
-    "gbif_usage_key": 2833787,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Angraecum astroarche Ridl.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2833787), checked 2026-11-27"
+    "iucn_sis_id": "87583728",
+    "iucn_assessment_id": 87739867,
+    "iucn_name": "Angraecum astroarche",
+    "iucn_year": 2018,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24"
    }
   },
   {
@@ -139,6 +172,11 @@
    "class": "records all along: a species that was never lost"
   },
   {
+   "sp": "Apareiodon machrisi",
+   "why": "The list's last record is from 1957. It was found again in 1981 and has been recorded since with no ten-year gap, most recently in 2023; source: https://www.gbif.org/species/2354815",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Aquilegia micrantha",
    "why": "the row means var. mancosana, one cavern in Colorado, presumed extinct and observed again at the original site; the binomial is a widespread living columbine. The page's unit is the species",
    "class": "a widespread species carried for a state-level or infraspecific record",
@@ -146,7 +184,7 @@
   },
   {
    "sp": "Argyroxiphium virescens",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3118116), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Argyroxiphium virescens",
@@ -154,12 +192,11 @@
     "country": "United States (Hawaii)",
     "last": 1996,
     "rl_2026": "EX",
-    "gbif_usage_key": 3118116,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Argyroxiphium virescens Hillebr.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3118116), checked 2026-11-27"
+    "iucn_sis_id": "44078",
+    "iucn_assessment_id": 10848934,
+    "iucn_name": "Argyroxiphium virescens",
+    "iucn_year": 2003,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24"
    }
   },
   {
@@ -181,14 +218,64 @@
    "evidence": "Canada human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/363869393; Canada human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/363867345; Canada human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/363108796"
   },
   {
+   "sp": "Astyanax brevirhinus",
+   "why": "The list's last record is from 1908. It was found again in 1995 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/5204285",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Astyanax hastatus",
+   "why": "The list's last record is from 1928. It was found again in 1940 and has been recorded since with no ten-year gap, most recently in 2021; source: https://www.gbif.org/species/5204197",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Astyanax obscurus",
+   "why": "The list's last record is from 1870. It was found again in 1982 and has been recorded since with no ten-year gap, most recently in 2020; source: https://www.gbif.org/species/5204243",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Astyanax paranae",
+   "why": "The list's last record is from 1914. It was found again in 1965 and has been recorded since with no ten-year gap, most recently in 2023; source: https://www.gbif.org/species/5204331",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Astyanax pedri",
+   "why": "The list's last record is from 1908. It was found again in 1988 and has been recorded since with no ten-year gap, most recently in 2024; source: https://www.gbif.org/species/5204389",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Astyanax ribeirae",
+   "why": "The list's last record is from 1911. It was found again in 1953 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/5204390",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Astyanax scabripinnis",
+   "why": "The list's last record is from 1842. It was found again in 1908 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/5204198",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Asymblepharus tragbulense",
+   "why": "= Asymblepharus tragbulensis, also on this list; IUCN sis_id 114619068 (Ablepharus tragbulensis)",
+   "class": "the same species twice, under two names"
+  },
+  {
+   "sp": "Atelopus palmatus",
+   "why": "The list gives no year. Verified records run with no ten-year gap to 2023, so the species was never lost; source: https://www.gbif.org/species/5216610",
+   "class": "records all along: a species that was never lost"
+  },
+  {
    "sp": "Atriplex halimus",
    "why": "indigenous and very common in Malta today and Least Concern globally; the 1875 entity behind 'Gussone's Maltese Sea Orache' could not be identified after three search routes",
    "class": "a widespread species carried for a state-level or infraspecific record",
    "evidence": "France human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/333173410; Portugal human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/333557474; Portugal human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/334085335"
   },
   {
+   "sp": "Austrolebias adloffi",
+   "why": "The list's last record is from 1922. It was found again in 1955 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2349031",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Barbodes pachycheilus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 7684154), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Barbodes pachycheilus",
@@ -196,17 +283,16 @@
     "country": "Philippines",
     "last": 1921,
     "rl_2026": "EX",
-    "gbif_usage_key": 7684154,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Barbodes pachycheilus (Herre, 1924)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 7684154), checked 2026-11-27"
+    "iucn_sis_id": "4135",
+    "iucn_assessment_id": 192624182,
+    "iucn_name": "Barbodes pachycheilus",
+    "iucn_year": 2020,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Belgrandiella boetersi",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 4560466), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Belgrandiella boetersi",
@@ -214,17 +300,16 @@
     "country": "Austria",
     "last": null,
     "rl_2026": "EX",
-    "gbif_usage_key": 4560466,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Belgrandiella boetersi P. Reischütz & Falkner, 1998",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 4560466), checked 2026-11-27"
+    "iucn_sis_id": "155972",
+    "iucn_assessment_id": 222447608,
+    "iucn_name": "Belgrandiella boetersi",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Blutaparon rigidum",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3674721), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Blutaparon rigidum",
@@ -232,17 +317,16 @@
     "country": "Ecuador",
     "last": 1906,
     "rl_2026": "EX",
-    "gbif_usage_key": 3674721,
-    "gbif_match": "EXACT",
-    "gbif_status": "SYNONYM",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Blutaparon rigidum (B.L.Rob. & Greenm.) Mears",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3674721), checked 2026-11-27"
+    "iucn_sis_id": "39087",
+    "iucn_assessment_id": 61481721,
+    "iucn_name": "Blutaparon rigidum",
+    "iucn_year": 2014,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Boana cymbalum (formerly Hypsiboas cymbalum)",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 10837805), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2023 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Boana cymbalum (formerly Hypsiboas cymbalum)",
@@ -250,12 +334,11 @@
     "country": "Brazil",
     "last": 1965,
     "rl_2026": "EX",
-    "gbif_usage_key": 10837805,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Boana cymbalum (Bokermann, 1963)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 10837805), checked 2026-11-27"
+    "iucn_sis_id": "55461",
+    "iucn_assessment_id": 172203252,
+    "iucn_name": "Boana cymbalum",
+    "iucn_year": 2023,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2023 assessment), checked 2026-12-24"
    }
   },
   {
@@ -264,13 +347,18 @@
    "class": "records all along: a species that was never lost"
   },
   {
+   "sp": "Brachycephalus nodoterga",
+   "why": "The list's last record is from 1920. It was found again in 1998 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/5217427",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Brachymeles lukbani",
    "why": "in-range records from 2008 to 2026 (214 GBIF records plus the verified ones) with no ten-year silence anywhere; the listing was the error; source: https://www.gbif.org/occurrence/6456553309",
    "class": "records all along: a species that was never lost"
   },
   {
    "sp": "Bradycellus chavesi",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 7546630), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Bradycellus chavesi",
@@ -278,17 +366,16 @@
     "country": "Azores",
     "last": 1919,
     "rl_2026": "EX",
-    "gbif_usage_key": 7546630,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Bradycellus chavesi Alluaud, 1919",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 7546630), checked 2026-11-27"
+    "iucn_sis_id": "96986314",
+    "iucn_assessment_id": 96986338,
+    "iucn_name": "Bradycellus chavesi",
+    "iucn_year": 2018,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Brunoniella neocaledonica",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3777978), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Brunoniella neocaledonica",
@@ -296,12 +383,11 @@
     "country": "New Caledonia",
     "last": 1968,
     "rl_2026": "EX",
-    "gbif_usage_key": 3777978,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Brunoniella neocaledonica (Heine) Moylan",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3777978), checked 2026-11-27"
+    "iucn_sis_id": "115537131",
+    "iucn_assessment_id": 277416122,
+    "iucn_name": "Brunoniella neocaledonica",
+    "iucn_year": 2025,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24"
    }
   },
   {
@@ -310,8 +396,18 @@
    "class": "the same species twice, under two names"
   },
   {
+   "sp": "Brycon opalinus",
+   "why": "The list's last record is from 1877. It was found again in 1980 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2353456",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Bryconamericus microcephalus",
+   "why": "The list's last record is from 1877. It was found again in 1975 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2352874",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Calathus extensicollis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5755300), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Calathus extensicollis",
@@ -319,17 +415,16 @@
     "country": "Azores",
     "last": 1859,
     "rl_2026": "EX",
-    "gbif_usage_key": 5755300,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Calathus extensicollis Putzeys, 1863",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5755300), checked 2026-11-27"
+    "iucn_sis_id": "97104847",
+    "iucn_assessment_id": 99166529,
+    "iucn_name": "Calathus extensicollis",
+    "iucn_year": 2018,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Calathus vicenteorum",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5755306), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Calathus vicenteorum",
@@ -337,17 +432,16 @@
     "country": "Azores",
     "last": 1957,
     "rl_2026": "EX",
-    "gbif_usage_key": 5755306,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Calathus vicenteorum Schatzmayr, 1939",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5755306), checked 2026-11-27"
+    "iucn_sis_id": "97111002",
+    "iucn_assessment_id": 99166539,
+    "iucn_name": "Calathus vicenteorum",
+    "iucn_year": 2018,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cambarellus alvarezi",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2227430), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2010 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cambarellus alvarezi",
@@ -355,17 +449,16 @@
     "country": "Mexico",
     "last": 1952,
     "rl_2026": "EX",
-    "gbif_usage_key": 2227430,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cambarellus alvarezi Villalobos, 1952",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2227430), checked 2026-11-27"
+    "iucn_sis_id": "153825",
+    "iucn_assessment_id": 4550209,
+    "iucn_name": "Cambarellus alvarezi",
+    "iucn_year": 2010,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2010 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cambarellus chihuahuae",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2227431), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2010 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cambarellus chihuahuae",
@@ -373,12 +466,11 @@
     "country": "Mexico",
     "last": 1980,
     "rl_2026": "EX",
-    "gbif_usage_key": 2227431,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cambarellus chihuahuae Hobbs, 1980",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2227431), checked 2026-11-27"
+    "iucn_sis_id": "153621",
+    "iucn_assessment_id": 4521607,
+    "iucn_name": "Cambarellus chihuahuae",
+    "iucn_year": 2010,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2010 assessment), checked 2026-12-24"
    }
   },
   {
@@ -388,8 +480,23 @@
    "evidence": "United States human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/279448205; Canada human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/283833173; United States human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/292429243"
   },
   {
+   "sp": "Characidium lauroi",
+   "why": "The list's last record is from 1949. It was found again in 1989 and has been recorded since with no ten-year gap, most recently in 2023; source: https://www.gbif.org/species/2352357",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Characidium timbuiense",
+   "why": "The list's last record is from 1949. It was found again in 1987 and has been recorded since with no ten-year gap, most recently in 2019; source: https://www.gbif.org/species/2352366",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Characidium vidali",
+   "why": "The list's last record is from 1949. It was found again in 1989 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2352363",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Clermontia multiflora",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5407755), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Clermontia multiflora",
@@ -397,12 +504,11 @@
     "country": "United States (Hawaii)",
     "last": 1870,
     "rl_2026": "EX",
-    "gbif_usage_key": 5407755,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Clermontia multiflora Hillebr.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5407755), checked 2026-11-27"
+    "iucn_sis_id": "44126",
+    "iucn_assessment_id": 10861706,
+    "iucn_name": "Clermontia multiflora",
+    "iucn_year": 2003,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24"
    }
   },
   {
@@ -411,8 +517,25 @@
    "class": "recorded alive since the list called it lost"
   },
   {
+   "sp": "Cobitis kellei",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Cobitis kellei",
+    "group": "Fish",
+    "country": "Turkey",
+    "last": 2000,
+    "rl_2026": "EX",
+    "iucn_sis_id": "19085174",
+    "iucn_assessment_id": 135118307,
+    "iucn_name": "Cobitis kellei",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
+   }
+  },
+  {
    "sp": "Conus lugubris",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5728364), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Conus lugubris",
@@ -420,17 +543,16 @@
     "country": "Cape Verde",
     "last": 1985,
     "rl_2026": "EX",
-    "gbif_usage_key": 5728364,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Conus lugubris Reeve, 1849",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5728364), checked 2026-11-27"
+    "iucn_sis_id": "192286",
+    "iucn_assessment_id": 246857823,
+    "iucn_name": "Conus lugubris",
+    "iucn_year": 2025,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Coregonus bezola (also spelled Coregonis bezola)",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2351227), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Coregonus bezola (also spelled Coregonis bezola)",
@@ -438,13 +560,34 @@
     "country": "France",
     "last": 1850,
     "rl_2026": "EX",
-    "gbif_usage_key": 2351227,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Coregonus bezola Fatio, 1888",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2351227), checked 2026-11-27"
+    "iucn_sis_id": "135556",
+    "iucn_assessment_id": 137245925,
+    "iucn_name": "Coregonus bezola",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
    }
+  },
+  {
+   "sp": "Coregonus hoferi",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Coregonus hoferi",
+    "group": "Fish",
+    "country": "Germany",
+    "last": 1985,
+    "rl_2026": "EX",
+    "iucn_sis_id": "135529",
+    "iucn_assessment_id": 137245243,
+    "iucn_name": "Coregonus hoferi",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Corydoras flaveolus",
+   "why": "The list's last record is from 1876. It was found again in 1981 and has been recorded since with no ten-year gap, most recently in 2019; source: https://www.gbif.org/species/2342690",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Crassula aquatica",
@@ -453,8 +596,30 @@
    "evidence": "United States human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/369903551; United States human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/343256126; United States human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/343870919"
   },
   {
+   "sp": "Craugastor punctariolus",
+   "why": "The list's last record is from 2010. Verified records follow with no ten-year gap, most recently in 2019, so the listing was the error; source: https://www.gbif.org/species/2430797",
+   "class": "records all along: a species that was never lost"
+  },
+  {
+   "sp": "Crocidura trichura",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Crocidura trichura",
+    "group": "Mammal",
+    "country": "Christmas Island",
+    "last": 1985,
+    "rl_2026": "EX",
+    "iucn_sis_id": "136379",
+    "iucn_assessment_id": 254622730,
+    "iucn_name": "Crocidura trichura",
+    "iucn_year": 2025,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24"
+   }
+  },
+  {
    "sp": "Cryptoblepharus egeriae",
-   "why": "IUCN Red List lists it Extinct in the Wild; GBIF's Red List mirror returns EXTINCT_IN_THE_WILD for the exact name match (usage 2463625), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct in the Wild (2017 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cryptoblepharus egeriae",
@@ -462,12 +627,11 @@
     "country": "Christmas Island",
     "last": 2010,
     "rl_2026": "EW",
-    "gbif_usage_key": 2463625,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT_IN_THE_WILD",
-    "iucn_name": "Cryptoblepharus egeriae (Boulenger, 1888)",
-    "reason": "IUCN Red List lists it Extinct in the Wild; GBIF's Red List mirror returns EXTINCT_IN_THE_WILD for the exact name match (usage 2463625), checked 2026-11-27"
+    "iucn_sis_id": "102327291",
+    "iucn_assessment_id": 102327566,
+    "iucn_name": "Cryptoblepharus egeriae",
+    "iucn_year": 2017,
+    "reason": "IUCN Red List v2026-2 lists it Extinct in the Wild (2017 assessment), checked 2026-12-24"
    }
   },
   {
@@ -477,7 +641,7 @@
   },
   {
    "sp": "Cyanea arborea",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412167), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea arborea",
@@ -485,17 +649,16 @@
     "country": "United States (Hawaii)",
     "last": 1928,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412167,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea arborea Hillebr.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412167), checked 2026-11-27"
+    "iucn_sis_id": "34005",
+    "iucn_assessment_id": 9826972,
+    "iucn_name": "Cyanea arborea",
+    "iucn_year": 2003,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea comata",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412323), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea comata",
@@ -503,17 +666,16 @@
     "country": "United States (Hawaii)",
     "last": 1870,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412323,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea comata Hillebr.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412323), checked 2026-11-27"
+    "iucn_sis_id": "44101",
+    "iucn_assessment_id": 10855528,
+    "iucn_name": "Cyanea comata",
+    "iucn_year": 2003,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea cylindrocalyx",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412233), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea cylindrocalyx",
@@ -521,17 +683,16 @@
     "country": "United States (Hawaii)",
     "last": 1909,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412233,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea cylindrocalyx (Gaudich.) Lammers, Givnish & Sytsma",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412233), checked 2026-11-27"
+    "iucn_sis_id": "44093",
+    "iucn_assessment_id": 10851418,
+    "iucn_name": "Cyanea cylindrocalyx",
+    "iucn_year": 2003,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea dolichopoda",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412327), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea dolichopoda",
@@ -539,17 +700,16 @@
     "country": "United States (Hawaii)",
     "last": 1992,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412327,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea dolichopoda Lammers & Lorence",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412327), checked 2026-11-27"
+    "iucn_sis_id": "44094",
+    "iucn_assessment_id": 83790763,
+    "iucn_name": "Cyanea dolichopoda",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea eleeleensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412149), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea eleeleensis",
@@ -557,17 +717,16 @@
     "country": "United States (Hawaii)",
     "last": 1970,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412149,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea eleeleensis (H.St.John) Lammers",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412149), checked 2026-11-27"
+    "iucn_sis_id": "44096",
+    "iucn_assessment_id": 83790877,
+    "iucn_name": "Cyanea eleeleensis",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea giffardii",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412190), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea giffardii",
@@ -575,17 +734,16 @@
     "country": "United States (Hawaii)",
     "last": 1917,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412190,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea giffardii Rock",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412190), checked 2026-11-27"
+    "iucn_sis_id": "30919",
+    "iucn_assessment_id": 9590372,
+    "iucn_name": "Cyanea giffardii",
+    "iucn_year": 2003,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea linearifolia",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412133), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea linearifolia",
@@ -593,17 +751,16 @@
     "country": "United States (Hawaii)",
     "last": 1962,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412133,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea linearifolia Rock",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412133), checked 2026-11-27"
+    "iucn_sis_id": "91172297",
+    "iucn_assessment_id": 91172324,
+    "iucn_name": "Cyanea linearifolia",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea mauiensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412324), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea mauiensis",
@@ -611,17 +768,16 @@
     "country": "United States (Hawaii)",
     "last": 1870,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412324,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea mauiensis (Rock) Lammers",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412324), checked 2026-11-27"
+    "iucn_sis_id": "78777379",
+    "iucn_assessment_id": 78777410,
+    "iucn_name": "Cyanea mauiensis",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea minutiflora",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412090), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea minutiflora",
@@ -629,17 +785,16 @@
     "country": "United States (Hawaii)",
     "last": 1916,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412090,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea minutiflora Lammers",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412090), checked 2026-11-27"
+    "iucn_sis_id": "91172490",
+    "iucn_assessment_id": 91172534,
+    "iucn_name": "Cyanea minutiflora",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea parvifolia",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412136), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea parvifolia",
@@ -647,17 +802,16 @@
     "country": "United States (Hawaii)",
     "last": 1909,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412136,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea parvifolia (C.N.Forbes) Lammers, Givnish & Sytsma",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412136), checked 2026-11-27"
+    "iucn_sis_id": "91172805",
+    "iucn_assessment_id": 91172818,
+    "iucn_name": "Cyanea parvifolia",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea pohaku",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412162), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea pohaku",
@@ -665,17 +819,16 @@
     "country": "United States (Hawaii)",
     "last": 1910,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412162,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea pohaku Lammers",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412162), checked 2026-11-27"
+    "iucn_sis_id": "33554",
+    "iucn_assessment_id": 9793135,
+    "iucn_name": "Cyanea pohaku",
+    "iucn_year": 1998,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea pycnocarpa",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412138), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea pycnocarpa",
@@ -683,17 +836,16 @@
     "country": "United States (Hawaii)",
     "last": 1872,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412138,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea pycnocarpa (Hillebr.) E.Wimm.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412138), checked 2026-11-27"
+    "iucn_sis_id": "30921",
+    "iucn_assessment_id": 9591046,
+    "iucn_name": "Cyanea pycnocarpa",
+    "iucn_year": 1998,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea quercifolia",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412334), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea quercifolia",
@@ -701,17 +853,16 @@
     "country": "United States (Hawaii)",
     "last": 1870,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412334,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea quercifolia (Hillebr.) E.Wimm.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412334), checked 2026-11-27"
+    "iucn_sis_id": "34035",
+    "iucn_assessment_id": 9833077,
+    "iucn_name": "Cyanea quercifolia",
+    "iucn_year": 1998,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyanea sessilifolia",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412197), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyanea sessilifolia",
@@ -719,12 +870,11 @@
     "country": "United States (Hawaii)",
     "last": 1960,
     "rl_2026": "EX",
-    "gbif_usage_key": 5412197,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyanea sessilifolia (O.Deg.) Lammers",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5412197), checked 2026-11-27"
+    "iucn_sis_id": "78777637",
+    "iucn_assessment_id": 115496789,
+    "iucn_name": "Cyanea sessilifolia",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
@@ -733,8 +883,25 @@
    "class": "recorded alive since the list called it lost"
   },
   {
+   "sp": "Cynops wolterstorffi",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Cynops wolterstorffi",
+    "group": "Amphibian",
+    "country": "China",
+    "last": 1979,
+    "rl_2026": "EX",
+    "iucn_sis_id": "59445",
+    "iucn_assessment_id": 63869216,
+    "iucn_name": "Hypselotriton wolterstorffi",
+    "iucn_year": 2020,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24"
+   }
+  },
+  {
    "sp": "Cyperus rockii",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2715278), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyperus rockii",
@@ -742,17 +909,16 @@
     "country": "United States (Hawaii)",
     "last": 1900,
     "rl_2026": "EX",
-    "gbif_usage_key": 2715278,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyperus rockii Kük.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2715278), checked 2026-11-27"
+    "iucn_sis_id": "91177012",
+    "iucn_assessment_id": 91177028,
+    "iucn_name": "Cyperus rockii",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyprinus yilongensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2367192), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2011 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyprinus yilongensis",
@@ -760,17 +926,16 @@
     "country": "China",
     "last": 1981,
     "rl_2026": "EX",
-    "gbif_usage_key": 2367192,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyprinus yilongensis Yang et al., 1977",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2367192), checked 2026-11-27"
+    "iucn_sis_id": "6179",
+    "iucn_assessment_id": 12546193,
+    "iucn_name": "Cyprinus yilongensis",
+    "iucn_year": 2011,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2011 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyrtandra olona",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5415207), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyrtandra olona",
@@ -778,17 +943,16 @@
     "country": "United States (Hawaii)",
     "last": 1909,
     "rl_2026": "EX",
-    "gbif_usage_key": 5415207,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Cyrtandra olona C.N.Forbes",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5415207), checked 2026-11-27"
+    "iucn_sis_id": "91178520",
+    "iucn_assessment_id": 91178537,
+    "iucn_name": "Cyrtandra olona",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Cyrtandra waiolani",
-   "why": "IUCN Red List lists it Extinct in the Wild; GBIF's Red List mirror returns EXTINCT_IN_THE_WILD for the exact name match (usage 5415164), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct in the Wild (2003 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Cyrtandra waiolani",
@@ -796,17 +960,21 @@
     "country": "United States (Hawaii)",
     "last": 1943,
     "rl_2026": "EW",
-    "gbif_usage_key": 5415164,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT_IN_THE_WILD",
-    "iucn_name": "Cyrtandra waiolani Wawra",
-    "reason": "IUCN Red List lists it Extinct in the Wild; GBIF's Red List mirror returns EXTINCT_IN_THE_WILD for the exact name match (usage 5415164), checked 2026-11-27"
+    "iucn_sis_id": "44056",
+    "iucn_assessment_id": 10854084,
+    "iucn_name": "Cyrtandra waiolani",
+    "iucn_year": 2003,
+    "reason": "IUCN Red List v2026-2 lists it Extinct in the Wild (2003 assessment), checked 2026-12-24"
    }
   },
   {
+   "sp": "Dasypops schirchi",
+   "why": "The list gives no year. Verified records run with no ten-year gap to 2025, so the species was never lost; source: https://www.gbif.org/species/2422064",
+   "class": "records all along: a species that was never lost"
+  },
+  {
    "sp": "Delilia inelegans",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3088791), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Delilia inelegans",
@@ -814,17 +982,16 @@
     "country": "Ecuador",
     "last": 1835,
     "rl_2026": "EX",
-    "gbif_usage_key": 3088791,
-    "gbif_match": "EXACT",
-    "gbif_status": "SYNONYM",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Delilia inelegans (Hook.f.) Kuntze",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3088791), checked 2026-11-27"
+    "iucn_sis_id": "61483949",
+    "iucn_assessment_id": 61483979,
+    "iucn_name": "Delilia inelegans",
+    "iucn_year": 2014,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Delissea niihauensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3164989), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Delissea niihauensis",
@@ -832,17 +999,16 @@
     "country": "United States (Hawaii)",
     "last": 1867,
     "rl_2026": "EX",
-    "gbif_usage_key": 3164989,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Delissea niihauensis H.St.John",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3164989), checked 2026-11-27"
+    "iucn_sis_id": "34039",
+    "iucn_assessment_id": 79862750,
+    "iucn_name": "Delissea niihauensis",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Delissea sinuata",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3164978), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Delissea sinuata",
@@ -850,17 +1016,16 @@
     "country": "United States (Hawaii)",
     "last": 1937,
     "rl_2026": "EX",
-    "gbif_usage_key": 3164978,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Delissea sinuata Hillebr.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3164978), checked 2026-11-27"
+    "iucn_sis_id": "173119104",
+    "iucn_assessment_id": 173119116,
+    "iucn_name": "Delissea sinuata",
+    "iucn_year": 2025,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Delissea undulata",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3164965), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Delissea undulata",
@@ -868,13 +1033,37 @@
     "country": "United States (Hawaii)",
     "last": 1872,
     "rl_2026": "EX",
-    "gbif_usage_key": 3164965,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Delissea undulata Gaudich.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3164965), checked 2026-11-27"
+    "iucn_sis_id": "34040",
+    "iucn_assessment_id": 183183404,
+    "iucn_name": "Delissea undulata",
+    "iucn_year": 2020,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24"
    }
+  },
+  {
+   "sp": "Delturus carinotus",
+   "why": "The list's last record is from 1877. It was found again in 1990 and has been recorded since with no ten-year gap, most recently in 2026; source: https://www.gbif.org/species/2339550",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Dendrophidion atlantica",
+   "why": "The list gives no year. Verified records run with no ten-year gap to 2026, so the species was never lost; source: https://www.gbif.org/species/7456196",
+   "class": "records all along: a species that was never lost"
+  },
+  {
+   "sp": "Deuterodon langei",
+   "why": "The list's last record is from 1957. It was found again in 1975 and has been recorded since with no ten-year gap, most recently in 2024; source: https://www.gbif.org/species/2353210",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Deuterodon longirostris",
+   "why": "The list's last record is from 1907. It was found again in 1985 and has been recorded since with no ten-year gap, most recently in 2024; source: https://www.gbif.org/species/2353206",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Deuterodon stigmaturus",
+   "why": "The list's last record is from 1947. It was found again in 1981 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2353207",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Dicentra cucullaria",
@@ -905,7 +1094,7 @@
   },
   {
    "sp": "Erythrolamprus perfuscus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 9619895), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Erythrolamprus perfuscus",
@@ -913,12 +1102,11 @@
     "country": "Barbados",
     "last": 1963,
     "rl_2026": "EX",
-    "gbif_usage_key": 9619895,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Erythrolamprus perfuscus (Cope, 1862)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 9619895), checked 2026-11-27"
+    "iucn_sis_id": "12081",
+    "iucn_assessment_id": 115104581,
+    "iucn_name": "Erythrolamprus perfuscus",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
@@ -932,6 +1120,11 @@
    "class": "records all along: a species that was never lost"
   },
   {
+   "sp": "Farlowella jauruensis",
+   "why": "The list's last record is from 1918. It was found again in 1998 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2340454",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Fibigia thesigeri",
    "why": "German et al. (2016, Phytotaxa 258, doi:10.11646/phytotaxa.258.1.5) showed it is the widespread Physoptychis caspica, and GBIF, WCVP and the Catalogue of Life follow them; the Red List holds no assessment of either name. Research-grade photographs from Iraq itself in 2025 and specialist-identified Iranian sheets of 2016",
    "class": "records all along: a species that was never lost",
@@ -939,7 +1132,7 @@
   },
   {
    "sp": "Galba vancouverensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 10212133), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2017 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Galba vancouverensis",
@@ -947,18 +1140,91 @@
     "country": "Canada",
     "last": null,
     "rl_2026": "EX",
-    "gbif_usage_key": 10212133,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Galba vancouverensis (Baker, 1939)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 10212133), checked 2026-11-27"
+    "iucn_sis_id": "69620808",
+    "iucn_assessment_id": 69633018,
+    "iucn_name": "Galba vancouverensis",
+    "iucn_year": 2017,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2017 assessment), checked 2026-12-24"
    }
+  },
+  {
+   "sp": "Geophagus iporangensis",
+   "why": "The list's last record is from 1911. It was found again in 1997 and has been recorded since with no ten-year gap, most recently in 2026; source: https://doi.org/10.15468/ab3s5x",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Geophagus megasema",
+   "why": "The list's last record is from 1911. It was found again in 1980 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/5208425",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Glandulocauda melanogenys",
    "why": "IUCN lists it as a synonym of Glandulocauda melanopleura (IUCN EN); GBIF agrees. Checked 2026-11-23",
    "class": "IUCN treats it as part of another species"
+  },
+  {
+   "sp": "Glandulocauda melanopleura",
+   "why": "The list's last record is from 1907. It was found again in 1977 and has been recorded since with no ten-year gap, most recently in 2017; source: https://www.gbif.org/species/2353863",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Glanidium ribeiroi",
+   "why": "The list's last record is from 1918. It was found again in 1990 and has been recorded since with no ten-year gap, most recently in 2020; source: https://www.gbif.org/species/2344598",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Gymnogeophagus labiatus",
+   "why": "The list's last record is from 1911. It was found again in 1996 and has been recorded since with no ten-year gap, most recently in 2026; source: https://doi.org/10.15468/ab3s5x",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Harttia kronei",
+   "why": "The list's last record is from 1908. It was found again in 1984 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/5202417",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hasemania nana",
+   "why": "The list's last record is from 1911. It was found again in 1978 and has been recorded since with no ten-year gap, most recently in 2019; source: https://www.gbif.org/species/2353385",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hemignathus affinis",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Hemignathus affinis",
+    "group": "Bird",
+    "country": "United States (Hawaii)",
+    "last": 1896,
+    "rl_2026": "EX",
+    "iucn_sis_id": "103823664",
+    "iucn_assessment_id": 209512755,
+    "iucn_name": "Hemignathus affinis",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Hemignathus hanapepe",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Hemignathus hanapepe",
+    "group": "Bird",
+    "country": "United States (Hawaii)",
+    "last": 1899,
+    "rl_2026": "EX",
+    "iucn_sis_id": "103823616",
+    "iucn_assessment_id": 250432785,
+    "iucn_name": "Hemignathus hanapepe",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Hemigrammus brevis",
+   "why": "The list's last record is from 1911. It was found again in 1983 and has been recorded since with no ten-year gap, most recently in 2017; source: https://www.gbif.org/species/2354352",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Hesperis kurdica",
@@ -980,7 +1246,7 @@
   },
   {
    "sp": "Hibiscadelphus bombycinus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3152784), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Hibiscadelphus bombycinus",
@@ -988,17 +1254,16 @@
     "country": "United States (Hawaii)",
     "last": 1868,
     "rl_2026": "EX",
-    "gbif_usage_key": 3152784,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Hibiscadelphus bombycinus C.N.Forbes",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3152784), checked 2026-11-27"
+    "iucn_sis_id": "30774",
+    "iucn_assessment_id": 9577547,
+    "iucn_name": "Hibiscadelphus bombycinus",
+    "iucn_year": 1998,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Hibiscadelphus crucibracteatus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3152787), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Hibiscadelphus crucibracteatus",
@@ -1006,17 +1271,16 @@
     "country": "United States (Hawaii)",
     "last": 1985,
     "rl_2026": "EX",
-    "gbif_usage_key": 3152787,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Hibiscadelphus crucibracteatus Hobdy",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3152787), checked 2026-11-27"
+    "iucn_sis_id": "33556",
+    "iucn_assessment_id": 9793280,
+    "iucn_name": "Hibiscadelphus crucibracteatus",
+    "iucn_year": 1998,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Hibiscadelphus wilderianus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3152790), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Hibiscadelphus wilderianus",
@@ -1024,17 +1288,41 @@
     "country": "United States (Hawaii)",
     "last": 1913,
     "rl_2026": "EX",
-    "gbif_usage_key": 3152790,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Hibiscadelphus wilderianus Rock",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3152790), checked 2026-11-27"
+    "iucn_sis_id": "30397",
+    "iucn_assessment_id": 9536660,
+    "iucn_name": "Hibiscadelphus wilderianus",
+    "iucn_year": 1998,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24"
    }
   },
   {
+   "sp": "Hisonotus leucofrenatus",
+   "why": "The list's last record is from 1908. It was found again in 1969 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2339240",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hoplias brasiliensis",
+   "why": "The list's last record is from 1916. It was found again in 1985 and has been recorded since with no ten-year gap, most recently in 2026; source: https://www.gbif.org/species/2352228",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hyloscirtus pantostictus",
+   "why": "The list gives no year. Verified records run with no ten-year gap to 2025, so the species was never lost; source: https://www.gbif.org/species/2428289",
+   "class": "records all along: a species that was never lost"
+  },
+  {
+   "sp": "Hyphessobrycon flammeus",
+   "why": "The list's last record is from 1916. It was found again in 1997 and has been recorded since with no ten-year gap, most recently in 2023; source: https://www.gbif.org/species/2354538",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hyphessobrycon parvellus",
+   "why": "The list's last record is from 1916. It was found again in 1998 and has been recorded since with no ten-year gap, most recently in 2022; source: https://www.gbif.org/species/2354588",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Hypolimnus pedderensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 9300059), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Hypolimnus pedderensis",
@@ -1042,12 +1330,98 @@
     "country": "Australia",
     "last": 1972,
     "rl_2026": "EX",
-    "gbif_usage_key": 9300059,
-    "gbif_match": "EXACT",
-    "gbif_status": "SYNONYM",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Hypolimnus pedderensis (Jamieson, 1974)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 9300059), checked 2026-11-27"
+    "iucn_sis_id": "41254",
+    "iucn_assessment_id": 10424837,
+    "iucn_name": "Hypolimnus pedderensis",
+    "iucn_year": 2003,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2003 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Hypostomus agna",
+   "why": "The list's last record is from 1908. It was found again in 1976 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/5202198",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hypostomus interruptus",
+   "why": "The list's last record is from 1918. It was found again in 1977 and has been recorded since with no ten-year gap, most recently in 2017; source: https://www.gbif.org/species/5202127",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hypostomus jaguribensis",
+   "why": "The list's last record is from 1915. It was found again in 1997 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/5202263",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hypostomus lima",
+   "why": "The list's last record is from 1874. It was found again in 1993 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/5202164",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hypostomus luteus",
+   "why": "The list's last record is from 1980. Verified records follow with no ten-year gap, most recently in 2026, so the listing was the error; source: https://www.gbif.org/species/5202268",
+   "class": "records all along: a species that was never lost"
+  },
+  {
+   "sp": "Hypostomus macrops",
+   "why": "The list's last record is from 1888. It was found again in 1978 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/5202192",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hypostomus paulinus",
+   "why": "The list's last record is from 1905. It was found again in 1990 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/5202243",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hypostomus tietensis",
+   "why": "The list's last record is from 1905. It was found again in 1976 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/5202149",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hypostomus topavae",
+   "why": "The list's last record is from 1969. It was found again in 1983 and has been recorded since with no ten-year gap, most recently in 2026; source: https://www.gbif.org/species/5202273",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Hypotrigona gribodoi",
+   "why": "The list's last record is from 1932. Verified records follow with no ten-year gap, most recently in 2020, so the listing was the error; source: https://www.gbif.org/species/1341195",
+   "class": "records all along: a species that was never lost"
+  },
+  {
+   "sp": "Imparfinis minutus",
+   "why": "The list's last record is from 1912. It was found again in 1962 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2343559",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Imparfinis schubarti",
+   "why": "The list's last record is from 1956. Verified records follow with no ten-year gap, most recently in 2024, so the listing was the error; source: https://www.gbif.org/species/2343553",
+   "class": "records all along: a species that was never lost"
+  },
+  {
+   "sp": "Isbrueckerichthys alipionis",
+   "why": "The list's last record is from 1956. It was found again in 1984 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2340483",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Isbrueckerichthys duseni",
+   "why": "The list's last record is from 1956. It was found again in 1988 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2340480",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Isoetes heldreichii",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Isoetes heldreichii",
+    "group": "Plant - Mosses",
+    "country": "Greece",
+    "last": 1995,
+    "rl_2026": "EX",
+    "iucn_sis_id": "175294",
+    "iucn_assessment_id": 211763685,
+    "iucn_name": "Isoetes heldreichii",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1057,13 +1431,33 @@
    "evidence": "China human observation iNaturalist research-grade observations https://www.inaturalist.org/observations/175868116"
   },
   {
+   "sp": "Ituglanis amazonicus",
+   "why": "The list's last record is from 1956. Verified records follow with no ten-year gap, most recently in 2026, so the listing was the error; source: https://doi.org/10.15468/ab3s5x",
+   "class": "records all along: a species that was never lost"
+  },
+  {
+   "sp": "Ituglanis eichorniarum",
+   "why": "The list's last record is from 1956. It was found again in 1979 and has been recorded since with no ten-year gap, most recently in 2024; source: https://doi.org/10.15468/ab3s5x",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Ituglanis herberti",
+   "why": "The list's last record is from 1956. It was found again in 1998 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2342908",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Jupiaba minor",
+   "why": "The list's last record is from 1964. It was found again in 1986 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2353595",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Knodus calliurus",
    "why": "IUCN lists it as a synonym of Moenkhausia lepidura (IUCN LC); GBIF agrees. Checked 2026-11-23",
    "class": "IUCN treats it as part of another species"
   },
   {
    "sp": "Kokia lanceolata",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5406801), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Kokia lanceolata",
@@ -1071,17 +1465,31 @@
     "country": "United States (Hawaii)",
     "last": 1900,
     "rl_2026": "EX",
-    "gbif_usage_key": 5406801,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Kokia lanceolata Lewton",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5406801), checked 2026-11-27"
+    "iucn_sis_id": "30777",
+    "iucn_assessment_id": 9577749,
+    "iucn_name": "Kokia lanceolata",
+    "iucn_year": 1998,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24"
    }
   },
   {
+   "sp": "Kronichthys lacerta",
+   "why": "The list's last record is from 1956. It was found again in 1988 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2339572",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Kronichthys subteres",
+   "why": "The list's last record is from 1956. It was found again in 1985 and has been recorded since with no ten-year gap, most recently in 2017; source: https://www.gbif.org/species/2339577",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Kryptolebias brasiliensis",
+   "why": "The list's last record is from 1911. It was found again in 1973 and has been recorded since with no ten-year gap, most recently in 2025; source: https://doi.org/10.15468/ab3s5x",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Labidura herculeana",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 4394021), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Labidura herculeana",
@@ -1089,13 +1497,17 @@
     "country": "Saint Helena",
     "last": 1967,
     "rl_2026": "EX",
-    "gbif_usage_key": 4394021,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Labidura herculeana (Fabricius, 1798)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 4394021), checked 2026-11-27"
+    "iucn_sis_id": "11073",
+    "iucn_assessment_id": 21425735,
+    "iucn_name": "Labidura herculeana",
+    "iucn_year": 2014,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24"
    }
+  },
+  {
+   "sp": "Lampiella gibbosa",
+   "why": "The list's last record is from 1956. It was found again in 1990 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2340029",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Lankascincus munindradasai",
@@ -1109,7 +1521,7 @@
   },
   {
    "sp": "Leporillus apicalis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2437781), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Leporillus apicalis",
@@ -1117,13 +1529,17 @@
     "country": "Australia",
     "last": 1933,
     "rl_2026": "EX",
-    "gbif_usage_key": 2437781,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Leporillus apicalis (J. Gould, 1853)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2437781), checked 2026-11-27"
+    "iucn_sis_id": "11633",
+    "iucn_assessment_id": 254614193,
+    "iucn_name": "Leporillus apicalis",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
    }
+  },
+  {
+   "sp": "Leporinus steindachneri",
+   "why": "The list's last record is from 1964. It was found again in 1977 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2355331",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Linum aristatum",
@@ -1137,7 +1553,7 @@
   },
   {
    "sp": "Lithobates fisheri",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2427129), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Lithobates fisheri",
@@ -1145,17 +1561,16 @@
     "country": "United States",
     "last": 1942,
     "rl_2026": "EX",
-    "gbif_usage_key": 2427129,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Lithobates fisheri (Stejneger, 1893)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2427129), checked 2026-11-27"
+    "iucn_sis_id": "19148",
+    "iucn_assessment_id": 54357815,
+    "iucn_name": "Lithobates fisheri",
+    "iucn_year": 2022,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Litoria nyakalensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2427729), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Litoria nyakalensis",
@@ -1163,12 +1578,28 @@
     "country": "Australia",
     "last": 1990,
     "rl_2026": "EX",
-    "gbif_usage_key": 2427729,
-    "gbif_match": "EXACT",
-    "gbif_status": "SYNONYM",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Litoria nyakalensis Liem, 1974",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2427729), checked 2026-11-27"
+    "iucn_sis_id": "12149",
+    "iucn_assessment_id": 78434814,
+    "iucn_name": "Mosleyia nyakalensis",
+    "iucn_year": 2022,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Loxops ochraceus",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Loxops ochraceus",
+    "group": "Bird",
+    "country": "United States (Hawaii)",
+    "last": 1988,
+    "rl_2026": "EX",
+    "iucn_sis_id": "103824084",
+    "iucn_assessment_id": 250520617,
+    "iucn_name": "Loxops ochraceus",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1184,26 +1615,19 @@
    "evidence": "Colombia human observation Consultoría Colombiana S.A.; Colombia human observation Consultoría Colombiana S.A.; Colombia human observation Consultoría Colombiana S.A."
   },
   {
-   "sp": "Megadytes ducalis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5791515), checked 2026-11-27",
-   "class": "IUCN lists it Extinct or Extinct in the Wild",
-   "evidence": {
-    "sp": "Megadytes ducalis",
-    "group": "Insect",
-    "country": "Brazil",
-    "last": 1882,
-    "rl_2026": "EX",
-    "gbif_usage_key": 5791515,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Megadytes ducalis Sharp, 1882",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5791515), checked 2026-11-27"
-   }
+   "sp": "Megalancistrus barrae",
+   "why": "The list's last record is from 1910. It was found again in 1987 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2340023",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Melicope balloui",
+   "why": "The list's last record is from 1927. It was found again in 1983 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/3190220",
+   "class": "found again before 2000, and recorded since",
+   "evidence": "United States preserved specimen BISH https://pacific.symbiota.org/portal/collections/individual/index.php?occid=1512732"
   },
   {
    "sp": "Melicope macropus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3190277), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Melicope macropus",
@@ -1211,17 +1635,16 @@
     "country": "United States (Hawaii)",
     "last": 1995,
     "rl_2026": "EX",
-    "gbif_usage_key": 3190277,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Melicope macropus (Hillebr.) T.G.Hartley & B.C.Stone",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3190277), checked 2026-11-27"
+    "iucn_sis_id": "33670",
+    "iucn_assessment_id": 183183123,
+    "iucn_name": "Melicope macropus",
+    "iucn_year": 2020,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Melicope obovata",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3190357), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Melicope obovata",
@@ -1229,17 +1652,16 @@
     "country": "United States (Hawaii)",
     "last": 1880,
     "rl_2026": "EX",
-    "gbif_usage_key": 3190357,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Melicope obovata (H.St.John) T.G.Hartley & B.C.Stone",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3190357), checked 2026-11-27"
+    "iucn_sis_id": "33673",
+    "iucn_assessment_id": 9801837,
+    "iucn_name": "Melicope obovata",
+    "iucn_year": 1998,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (1998 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Melomys rubicola",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2439012), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Melomys rubicola",
@@ -1247,12 +1669,11 @@
     "country": "Australia",
     "last": null,
     "rl_2026": "EX",
-    "gbif_usage_key": 2439012,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Melomys rubicola Thomas, 1924",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2439012), checked 2026-11-27"
+    "iucn_sis_id": "13132",
+    "iucn_assessment_id": 254623401,
+    "iucn_name": "Melomys rubicola",
+    "iucn_year": 2025,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1263,7 +1684,7 @@
   },
   {
    "sp": "Mirogrex hulensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5787926), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Mirogrex hulensis",
@@ -1271,12 +1692,11 @@
     "country": "Israel",
     "last": 1975,
     "rl_2026": "EX",
-    "gbif_usage_key": 5787926,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Mirogrex hulensis Goren, Fishelson & Trewavas, 1973",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5787926), checked 2026-11-27"
+    "iucn_sis_id": "73",
+    "iucn_assessment_id": 135082235,
+    "iucn_name": "Mirogrex hulensis",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1286,8 +1706,18 @@
    "evidence": "United States preserved specimen Vascular plants http://sweetgum.nybg.org/science/vh/specimen_details.php?irn=3049729; United States preserved specimen RENO https://intermountainbiota.org/portal/collections/individual/index.php?occid=15544062; United States preserved specimen RSA https://cch2.org/portal/collections/individual/index.php?occid=1216322"
   },
   {
+   "sp": "Nannacara taenia",
+   "why": "The list's last record is from 1912. It was found again in 1999 and has been recorded since with no ten-year gap, most recently in 2017; source: https://www.gbif.org/species/5208105",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Nelima atrorubra",
+   "why": "The list gives no year. Verified records run with no ten-year gap to 2026, so the species was never lost; source: https://doi.org/10.15468/ab3s5x",
+   "class": "records all along: a species that was never lost"
+  },
+  {
    "sp": "Neocnemis occidentalis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 1214631), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Neocnemis occidentalis",
@@ -1295,12 +1725,11 @@
     "country": "Azores",
     "last": 1867,
     "rl_2026": "EX",
-    "gbif_usage_key": 1214631,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Neocnemis occidentalis Crotch, 1867",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 1214631), checked 2026-11-27"
+    "iucn_sis_id": "97161884",
+    "iucn_assessment_id": 99166654,
+    "iucn_name": "Neocnemis occidentalis",
+    "iucn_year": 2018,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2018 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1310,7 +1739,7 @@
   },
   {
    "sp": "Nyctophilus howensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 4266175), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Nyctophilus howensis",
@@ -1318,17 +1747,16 @@
     "country": "Australia",
     "last": 1972,
     "rl_2026": "EX",
-    "gbif_usage_key": 4266175,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Nyctophilus howensis McKean, 1975",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 4266175), checked 2026-11-27"
+    "iucn_sis_id": "15006",
+    "iucn_assessment_id": 22009211,
+    "iucn_name": "Nyctophilus howensis",
+    "iucn_year": 2020,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Ochrosia kilaueaensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3169633), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Ochrosia kilaueaensis",
@@ -1336,18 +1764,22 @@
     "country": "United States (Hawaii)",
     "last": 1927,
     "rl_2026": "EX",
-    "gbif_usage_key": 3169633,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Ochrosia kilaueaensis H.St.John",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3169633), checked 2026-11-27"
+    "iucn_sis_id": "33562",
+    "iucn_assessment_id": 83804687,
+    "iucn_name": "Ochrosia kilaueaensis",
+    "iucn_year": 2020,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Onoclea sensibilis",
    "why": "sensitive fern, Least Concern, 110,472 GBIF records, observed 2026",
    "class": "recorded alive since the list called it lost"
+  },
+  {
+   "sp": "Ossancora fimbriata (formerly Doras fimbriatus)",
+   "why": "The list's last record is from 1855. It was found again in 1976 and has been recorded since with no ten-year gap, most recently in 2023; source: https://www.gbif.org/species/8155597",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Pachystoma pubescens",
@@ -1357,7 +1789,7 @@
   },
   {
    "sp": "Pacifastacus nigrescens",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2226996), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2010 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Pacifastacus nigrescens",
@@ -1365,17 +1797,16 @@
     "country": "United States",
     "last": 1850,
     "rl_2026": "EX",
-    "gbif_usage_key": 2226996,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Pacifastacus nigrescens (Stimpson, 1857)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2226996), checked 2026-11-27"
+    "iucn_sis_id": "15867",
+    "iucn_assessment_id": 5247659,
+    "iucn_name": "Pacifastacus nigrescens",
+    "iucn_year": 2010,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2010 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Pantanodon madagascariensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2349775), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Pantanodon madagascariensis",
@@ -1383,18 +1814,32 @@
     "country": "Madagascar",
     "last": 1963,
     "rl_2026": "EX",
-    "gbif_usage_key": 2349775,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Pantanodon madagascariensis (Arnoult, 1963)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2349775), checked 2026-11-27"
+    "iucn_sis_id": "15949",
+    "iucn_assessment_id": 58297104,
+    "iucn_name": "Pantanodon madagascariensis",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Paralipinia rara",
    "why": "= Scincella rara, also on this list; IUCN indexes Scincella rara (sis_id 102658130)",
    "class": "the same species twice, under two names"
+  },
+  {
+   "sp": "Pareiorhaphis garbei",
+   "why": "The list's last record is from 1911. It was found again in 1990 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2340206",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Pareiorhaphis steindachneri",
+   "why": "The list's last record is from 1918. It was found again in 1985 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2340203",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Pareiorhina rudolphi",
+   "why": "The list's last record is from 1911. It was found again in 1980 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2339858",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Parietaria rechingeri",
@@ -1404,7 +1849,7 @@
   },
   {
    "sp": "Partula guamensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5783032), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Partula guamensis",
@@ -1412,17 +1857,16 @@
     "country": "Micronesia",
     "last": 1936,
     "rl_2026": "EX",
-    "gbif_usage_key": 5783032,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Partula guamensis (L. Pfeiffer, 1846)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5783032), checked 2026-11-27"
+    "iucn_sis_id": "16289",
+    "iucn_assessment_id": 112361961,
+    "iucn_name": "Partula guamensis",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Partula sagitta",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5783058), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Partula sagitta",
@@ -1430,17 +1874,16 @@
     "country": "French Polynesia",
     "last": 1908,
     "rl_2026": "EX",
-    "gbif_usage_key": 5783058,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Partula sagitta Crampton & C.M. Cooke, 1953",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5783058), checked 2026-11-27"
+    "iucn_sis_id": "16343",
+    "iucn_assessment_id": 221485950,
+    "iucn_name": "Partula sagitta",
+    "iucn_year": 2022,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Pentagenia robusta",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 1409015), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Pentagenia robusta",
@@ -1448,17 +1891,16 @@
     "country": "United States",
     "last": 1926,
     "rl_2026": "EX",
-    "gbif_usage_key": 1409015,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Pentagenia robusta McDunnough, 1926",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 1409015), checked 2026-11-27"
+    "iucn_sis_id": "40726",
+    "iucn_assessment_id": 21425929,
+    "iucn_name": "Pentagenia robusta",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Peperomia degeneri",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3086487), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2023 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Peperomia degeneri",
@@ -1466,12 +1908,28 @@
     "country": "United States (Hawaii)",
     "last": 1928,
     "rl_2026": "EX",
-    "gbif_usage_key": 3086487,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Peperomia degeneri Yunck.",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3086487), checked 2026-11-27"
+    "iucn_sis_id": "201053876",
+    "iucn_assessment_id": 201053885,
+    "iucn_name": "Peperomia degeneri",
+    "iucn_year": 2023,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2023 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Phelsuma edwardnewtoni",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2021 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Phelsuma edwardnewtoni",
+    "group": "Reptile",
+    "country": "Mauritius",
+    "last": 1917,
+    "rl_2026": "EX",
+    "iucn_sis_id": "17432631",
+    "iucn_assessment_id": 17432636,
+    "iucn_name": "Phelsuma edwardnewtonii",
+    "iucn_year": 2021,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2021 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1480,8 +1938,13 @@
    "class": "records all along: a species that was never lost"
   },
   {
+   "sp": "Phrynobatrachus intermedius",
+   "why": "The list gives no year. Verified records run with no ten-year gap to 2024, so the species was never lost; source: https://www.gbif.org/species/2430120",
+   "class": "records all along: a species that was never lost"
+  },
+  {
    "sp": "Pieris wollastoni",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 4535297), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Pieris wollastoni",
@@ -1489,13 +1952,22 @@
     "country": "Portugal",
     "last": 1986,
     "rl_2026": "EX",
-    "gbif_usage_key": 4535297,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Pieris wollastoni (Butler, 1886)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 4535297), checked 2026-11-27"
+    "iucn_sis_id": "39483",
+    "iucn_assessment_id": 211437583,
+    "iucn_name": "Pieris wollastoni",
+    "iucn_year": 2025,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2025 assessment), checked 2026-12-24"
    }
+  },
+  {
+   "sp": "Pimelodella avanhandavae",
+   "why": "The list's last record is from 1917. It was found again in 1964 and has been recorded since with no ten-year gap, most recently in 2022; source: https://www.gbif.org/species/2343484",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Pimelodella transitoria",
+   "why": "The list's last record is from 1907. It was found again in 1977 and has been recorded since with no ten-year gap, most recently in 2018; source: https://www.gbif.org/species/2343394",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Piper molliusculum",
@@ -1505,7 +1977,7 @@
   },
   {
    "sp": "Platytropius siamensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2341710), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2011 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Platytropius siamensis",
@@ -1513,17 +1985,16 @@
     "country": "Thailand",
     "last": 1977,
     "rl_2026": "EX",
-    "gbif_usage_key": 2341710,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Platytropius siamensis (Sauvage, 1883)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2341710), checked 2026-11-27"
+    "iucn_sis_id": "180996",
+    "iucn_assessment_id": 7657156,
+    "iucn_name": "Platytropius siamensis",
+    "iucn_year": 2011,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2011 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Plethodon ainsworthi",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2431522), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2023 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Plethodon ainsworthi",
@@ -1531,13 +2002,27 @@
     "country": "United States",
     "last": 1964,
     "rl_2026": "EX",
-    "gbif_usage_key": 2431522,
-    "gbif_match": "EXACT",
-    "gbif_status": "SYNONYM",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Plethodon ainsworthi Lazell, 1998",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2431522), checked 2026-11-27"
+    "iucn_sis_id": "29488",
+    "iucn_assessment_id": 197853547,
+    "iucn_name": "Plethodon ainsworthi",
+    "iucn_year": 2023,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2023 assessment), checked 2026-12-24"
    }
+  },
+  {
+   "sp": "Pogonopoma wertheimeri",
+   "why": "The list's last record is from 1867. It was found again in 1988 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2339864",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Potamoglanis hasemani (formerly Trichomycterus hasemani)",
+   "why": "The list's last record is from 1914. It was found again in 1998 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/9455625",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Potamoglanis johnsoni (formerly Trichomycterus johnsoni)",
+   "why": "The list's last record is from 1932. It was found again in 1991 and has been recorded since with no ten-year gap, most recently in 2019; source: https://www.gbif.org/species/9503098",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Proablepharus barrylyoni",
@@ -1546,7 +2031,7 @@
   },
   {
    "sp": "Procambarus angustatus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2227156), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2010 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Procambarus angustatus",
@@ -1554,17 +2039,16 @@
     "country": "United States",
     "last": 1958,
     "rl_2026": "EX",
-    "gbif_usage_key": 2227156,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Procambarus angustatus (LeConte, 1856)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2227156), checked 2026-11-27"
+    "iucn_sis_id": "18220",
+    "iucn_assessment_id": 129681244,
+    "iucn_name": "Procambarus angustatus",
+    "iucn_year": 2010,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2010 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Prototroctes oxyrhynchus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2410419), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Prototroctes oxyrhynchus",
@@ -1572,12 +2056,11 @@
     "country": "New Zealand",
     "last": 1930,
     "rl_2026": "EX",
-    "gbif_usage_key": 2410419,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Prototroctes oxyrhynchus Günther, 1870",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2410419), checked 2026-11-27"
+    "iucn_sis_id": "18384",
+    "iucn_assessment_id": 20887241,
+    "iucn_name": "Prototroctes oxyrhynchus",
+    "iucn_year": 2014,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1588,7 +2071,7 @@
   },
   {
    "sp": "Psephurus gladius",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2402078), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Psephurus gladius",
@@ -1596,17 +2079,21 @@
     "country": "China",
     "last": 2003,
     "rl_2026": "EX",
-    "gbif_usage_key": 2402078,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Psephurus gladius (Martens, 1862)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2402078), checked 2026-11-27"
+    "iucn_sis_id": "18428",
+    "iucn_assessment_id": 146104283,
+    "iucn_name": "Psephurus gladius",
+    "iucn_year": 2022,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24"
    }
   },
   {
+   "sp": "Pseudauchenipterus affinis",
+   "why": "The list's last record is from 1876. It was found again in 1991 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2344752",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Pseudoeurycea exspectata",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2431402), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Pseudoeurycea exspectata",
@@ -1614,17 +2101,55 @@
     "country": "Guatemala",
     "last": 1976,
     "rl_2026": "EX",
-    "gbif_usage_key": 2431402,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Pseudoeurycea exspectata Stuart, 1954",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2431402), checked 2026-11-27"
+    "iucn_sis_id": "59376",
+    "iucn_assessment_id": 54381158,
+    "iucn_name": "Pseudoeurycea exspectata",
+    "iucn_year": 2020,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2020 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Pseudophoxinus sojuchbulagi",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Pseudophoxinus sojuchbulagi",
+    "group": "Fish",
+    "country": "Azerbaijan",
+    "last": 1948,
+    "rl_2026": "EX",
+    "iucn_sis_id": "19449338",
+    "iucn_assessment_id": 146243651,
+    "iucn_name": "Rutilus sojuchbulagi",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Pseudotocinclus tietensis",
+   "why": "The list's last record is from 1907. It was found again in 1969 and has been recorded since with no ten-year gap, most recently in 2023; source: https://www.gbif.org/species/2340096",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Psittirostra psittacea",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Psittirostra psittacea",
+    "group": "Bird",
+    "country": "United States",
+    "last": 1967,
+    "rl_2026": "EX",
+    "iucn_sis_id": "22720734",
+    "iucn_assessment_id": 248950875,
+    "iucn_name": "Psittirostra psittacea",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Pycnandra micrantha",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 8030973), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2019 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Pycnandra micrantha",
@@ -1632,31 +2157,17 @@
     "country": "New Caledonia",
     "last": 1865,
     "rl_2026": "EX",
-    "gbif_usage_key": 8030973,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Pycnandra micrantha (Beauvis.) Munzinger & Swenson",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 8030973), checked 2026-11-27"
+    "iucn_sis_id": "158037164",
+    "iucn_assessment_id": 158050426,
+    "iucn_name": "Pycnandra micrantha",
+    "iucn_year": 2019,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2019 assessment), checked 2026-12-24"
    }
   },
   {
-   "sp": "Rhantus papuanus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5791520), checked 2026-11-27",
-   "class": "IUCN lists it Extinct or Extinct in the Wild",
-   "evidence": {
-    "sp": "Rhantus papuanus",
-    "group": "Insect",
-    "country": "Papua New Guinea",
-    "last": 1919,
-    "rl_2026": "EX",
-    "gbif_usage_key": 5791520,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Rhantus papuanus J. Balfour-Browne, 1939",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5791520), checked 2026-11-27"
-   }
+   "sp": "Rhamdioglanis transfasciatus",
+   "why": "The list's last record is from 1908. It was found again in 1976 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2343581",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Rhipsalis mesembryanthemoides",
@@ -1666,7 +2177,7 @@
   },
   {
    "sp": "Rhyacophila amabilis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5052966), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (1996 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Rhyacophila amabilis",
@@ -1674,17 +2185,26 @@
     "country": "United States",
     "last": null,
     "rl_2026": "EX",
-    "gbif_usage_key": 5052966,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Rhyacophila amabilis Denning, 1965",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5052966), checked 2026-11-27"
+    "iucn_sis_id": "19695",
+    "iucn_assessment_id": 9003951,
+    "iucn_name": "Rhyacophila amabilis",
+    "iucn_year": 1996,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (1996 assessment), checked 2026-12-24"
    }
   },
   {
+   "sp": "Rineloricaria kronei",
+   "why": "The list's last record is from 1911. It was found again in 1987 and has been recorded since with no ten-year gap, most recently in 2025; source: https://www.gbif.org/species/2339046",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Rineloricaria phoxocephala",
+   "why": "The list's last record is from 1889. It was found again in 1957 and has been recorded since with no ten-year gap, most recently in 2026; source: https://www.gbif.org/species/2339051",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Sanicula kauaiensis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3034849), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Sanicula kauaiensis",
@@ -1692,12 +2212,11 @@
     "country": "United States (Hawaii)",
     "last": 1950,
     "rl_2026": "EX",
-    "gbif_usage_key": 3034849,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Sanicula kauaiensis H.St.John",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3034849), checked 2026-11-27"
+    "iucn_sis_id": "97908360",
+    "iucn_assessment_id": 97908365,
+    "iucn_name": "Sanicula kauaiensis",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1707,7 +2226,7 @@
   },
   {
    "sp": "Schiedea amplexicaulis",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5384415), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Schiedea amplexicaulis",
@@ -1715,12 +2234,11 @@
     "country": "United States (Hawaii)",
     "last": 1855,
     "rl_2026": "EX",
-    "gbif_usage_key": 5384415,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Schiedea amplexicaulis H.Mann",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5384415), checked 2026-11-27"
+    "iucn_sis_id": "97909097",
+    "iucn_assessment_id": 97909122,
+    "iucn_name": "Schiedea amplexicaulis",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1729,13 +2247,45 @@
    "class": "the same species twice, under two names"
   },
   {
+   "sp": "Scleronema minutum",
+   "why": "The list's last record is from 1891. It was found again in 1982 and has been recorded since with no ten-year gap, most recently in 2024; source: https://www.gbif.org/species/5202912",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Sicyos villosus",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Sicyos villosus",
+    "group": "Plant - Flowering plant (misc)",
+    "country": "Ecuador",
+    "last": 1835,
+    "rl_2026": "EX",
+    "iucn_sis_id": "61503076",
+    "iucn_assessment_id": 61503079,
+    "iucn_name": "Sicyos villosus",
+    "iucn_year": 2014,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2014 assessment), checked 2026-12-24"
+   }
+  },
+  {
    "sp": "Silphium laciniatum",
    "why": "compass plant, 13,519 GBIF records, observed 2026, not in the IUCN index",
    "class": "recorded alive since the list called it lost"
   },
   {
+   "sp": "Sphenomorphus sananus",
+   "why": "= Sphenomorphus sanana, also on this list; IUCN sis_id 104776211 (Tytthoscincus sanana)",
+   "class": "the same species twice, under two names"
+  },
+  {
+   "sp": "Squaliforma annae",
+   "why": "The list's last record is from 1881. It was found again in 1990 and has been recorded since with no ten-year gap, most recently in 2023; source: https://www.gbif.org/species/2339593",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Sympetrum dilatatum",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 1428208), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2021 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Sympetrum dilatatum",
@@ -1743,17 +2293,16 @@
     "country": "Saint Helena",
     "last": 1963,
     "rl_2026": "EX",
-    "gbif_usage_key": 1428208,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Sympetrum dilatatum (Calvert, 1892)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 1428208), checked 2026-11-27"
+    "iucn_sis_id": "21226",
+    "iucn_assessment_id": 193512121,
+    "iucn_name": "Sympetrum dilatatum",
+    "iucn_year": 2021,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2021 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Syzygium balfourii",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3182284), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Syzygium balfourii",
@@ -1761,17 +2310,33 @@
     "country": "Mauritius",
     "last": 1874,
     "rl_2026": "EX",
-    "gbif_usage_key": 3182284,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Syzygium balfourii (Baker) J.Guého & A.J.Scott",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 3182284), checked 2026-11-27"
+    "iucn_sis_id": "149622651",
+    "iucn_assessment_id": 149822201,
+    "iucn_name": "Syzygium balfourii",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Tadorna cristata",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Tadorna cristata",
+    "group": "Bird",
+    "country": "China, Japan, South Korea, Russia",
+    "last": 1916,
+    "rl_2026": "EX",
+    "iucn_sis_id": "22680021",
+    "iucn_assessment_id": 285811234,
+    "iucn_name": "Tadorna cristata",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
    }
   },
   {
    "sp": "Taudactylus acutirostris",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2424611), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Taudactylus acutirostris",
@@ -1779,13 +2344,17 @@
     "country": "Australia",
     "last": 1997,
     "rl_2026": "EX",
-    "gbif_usage_key": 2424611,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Taudactylus acutirostris (Andersson, 1916)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2424611), checked 2026-11-27"
+    "iucn_sis_id": "21529",
+    "iucn_assessment_id": 78447380,
+    "iucn_name": "Taudactylus acutirostris",
+    "iucn_year": 2022,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2022 assessment), checked 2026-12-24"
    }
+  },
+  {
+   "sp": "Tetranematichthys quadrifilis",
+   "why": "The list's last record is from 1858. It was found again in 1959 and has been recorded since with no ten-year gap, most recently in 2023; source: https://www.gbif.org/species/2344590",
+   "class": "found again before 2000, and recorded since"
   },
   {
    "sp": "Thelypodium paniculatum",
@@ -1794,8 +2363,38 @@
    "evidence": "United States preserved specimen KSP https://ngpherbaria.org/portal/collections/individual/index.php?occid=30486708"
   },
   {
+   "sp": "Thoropa taophora",
+   "why": "The list's last record is from 1923. It was found again in 1987 and has been recorded since with no ten-year gap, most recently in 2026; source: https://www.gbif.org/species/2424406",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Trichomycterus brasiliensis",
+   "why": "The list's last record is from 1874. It was found again in 1983 and has been recorded since with no ten-year gap, most recently in 2023; source: https://www.gbif.org/species/2343113",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Trichomycterus iheringi",
+   "why": "The list's last record is from 1917. It was found again in 1983 and has been recorded since with no ten-year gap, most recently in 2022; source: https://www.gbif.org/species/2343177",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Trichomycterus immaculatus",
+   "why": "The list's last record is from 1889. It was found again in 1988 and has been recorded since with no ten-year gap, most recently in 2022; source: https://www.gbif.org/species/2343068",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Trichomycterus stawiarski",
+   "why": "The list's last record is from 1968. It was found again in 1995 and has been recorded since with no ten-year gap, most recently in 2024; source: https://www.gbif.org/species/2342997",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
+   "sp": "Trigonectes balzanii",
+   "why": "The list's last record is from 1891. It was found again in 1972 and has been recorded since with no ten-year gap, most recently in 2026; source: https://www.gbif.org/species/2349256",
+   "class": "found again before 2000, and recorded since"
+  },
+  {
    "sp": "Urolophus javanicus",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2419395), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2023 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Urolophus javanicus",
@@ -1803,12 +2402,28 @@
     "country": "Indonesia",
     "last": 1850,
     "rl_2026": "EX",
-    "gbif_usage_key": 2419395,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Urolophus javanicus (Martens, 1864)",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 2419395), checked 2026-11-27"
+    "iucn_sis_id": "60095",
+    "iucn_assessment_id": 229337053,
+    "iucn_name": "Urolophus javanicus",
+    "iucn_year": 2023,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2023 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Vanellus macropterus",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Vanellus macropterus",
+    "group": "Bird",
+    "country": "Indonesia",
+    "last": 1939,
+    "rl_2026": "EX",
+    "iucn_sis_id": "22693962",
+    "iucn_assessment_id": 285261245,
+    "iucn_name": "Vanellus macropterus",
+    "iucn_year": 2026,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2026 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1818,7 +2433,7 @@
   },
   {
    "sp": "Wikstroemia hanalei",
-   "why": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5420861), checked 2026-11-27",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24",
    "class": "IUCN lists it Extinct or Extinct in the Wild",
    "evidence": {
     "sp": "Wikstroemia hanalei",
@@ -1826,12 +2441,28 @@
     "country": "United States (Hawaii)",
     "last": 1976,
     "rl_2026": "EX",
-    "gbif_usage_key": 5420861,
-    "gbif_match": "EXACT",
-    "gbif_status": "ACCEPTED",
-    "gbif_iucn_category": "EXTINCT",
-    "iucn_name": "Wikstroemia hanalei Wawra",
-    "reason": "IUCN Red List lists it Extinct; GBIF's Red List mirror returns EXTINCT for the exact name match (usage 5420861), checked 2026-11-27"
+    "iucn_sis_id": "97910096",
+    "iucn_assessment_id": 97910101,
+    "iucn_name": "Wikstroemia hanalei",
+    "iucn_year": 2016,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2016 assessment), checked 2026-12-24"
+   }
+  },
+  {
+   "sp": "Zosterops albogularis",
+   "why": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24",
+   "class": "IUCN lists it Extinct or Extinct in the Wild",
+   "evidence": {
+    "sp": "Zosterops albogularis",
+    "group": "Bird",
+    "country": "Australia (Norfolk Island)",
+    "last": 1913,
+    "rl_2026": "EX",
+    "iucn_sis_id": "22714229",
+    "iucn_assessment_id": 250085125,
+    "iucn_name": "Zosterops albogularis",
+    "iucn_year": 2024,
+    "reason": "IUCN Red List v2026-2 lists it Extinct (2024 assessment), checked 2026-12-24"
    }
   },
   {
@@ -1841,8 +2472,8 @@
   }
  ],
  "meta": {
-  "n": 142,
-  "iucn_extinct_checked": "2026-11-27",
+  "n": 249,
+  "iucn_extinct_checked": "2026-12-24",
   "note": "Species removed from the Lost Species page, each with its reason. The upstream list is unchanged. Country resolution only."
  }
 }

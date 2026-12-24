@@ -12904,50 +12904,49 @@
 ]
 ],
 "meta": {
-"total": 3299,
-"placed": 3299,
+"total": 3267,
+"placed": 3267,
 "by_class": {
-"reptile": 1729,
-"amphibian": 1048,
-"bird": 13,
-"mammal": 509
+"reptile": 1701,
+"amphibian": 1055,
+"bird": 3,
+"mammal": 508
 },
 "unplaced": 0,
-"places": 124,
-"species": 3163,
-"species_placed": 3163,
+"places": 123,
+"species": 3131,
+"species_placed": 3131,
 "species_unplaced": 0,
 "species_placed_by": {
 "|2015": 73,
-"|2016": 96,
-"|2017": 142,
-"|2018": 183,
-"|2019": 219,
-"|2020": 369,
-"|2021": 354,
-"|2022": 390,
-"|2023": 324,
-"|2024": 361,
-"|2025": 387,
-"|2026": 265,
-"amphibian|": 1048,
+"|2016": 95,
+"|2017": 137,
+"|2018": 181,
+"|2019": 217,
+"|2020": 356,
+"|2021": 351,
+"|2022": 386,
+"|2023": 320,
+"|2024": 358,
+"|2025": 380,
+"|2026": 277,
+"amphibian|": 1055,
 "amphibian|2015": 2,
-"amphibian|2016": 5,
+"amphibian|2016": 4,
 "amphibian|2017": 31,
-"amphibian|2018": 44,
-"amphibian|2019": 50,
-"amphibian|2020": 98,
-"amphibian|2021": 123,
+"amphibian|2018": 42,
+"amphibian|2019": 49,
+"amphibian|2020": 97,
+"amphibian|2021": 121,
 "amphibian|2022": 158,
-"amphibian|2023": 124,
-"amphibian|2024": 114,
+"amphibian|2023": 127,
+"amphibian|2024": 113,
 "amphibian|2025": 147,
-"amphibian|2026": 152,
-"bird|": 13,
+"amphibian|2026": 164,
+"bird|": 3,
 "bird|2017": 1,
-"bird|2020": 11,
-"bird|2024": 1,
-"mammal|": 373,
+"bird|2020": 2,
+"mammal|": 372,
 "mammal|2015": 10,
 "mammal|2016": 18,
 "mammal|2017": 21,
@@ -12956,22 +12955,22 @@
 "mammal|2020": 41,
 "mammal|2021": 40,
 "mammal|2022": 37,
-"mammal|2023": 36,
+"mammal|2023": 35,
 "mammal|2024": 39,
 "mammal|2025": 56,
 "mammal|2026": 27,
-"reptile|": 1729,
+"reptile|": 1701,
 "reptile|2015": 61,
 "reptile|2016": 73,
-"reptile|2017": 89,
+"reptile|2017": 84,
 "reptile|2018": 119,
-"reptile|2019": 141,
-"reptile|2020": 219,
-"reptile|2021": 191,
-"reptile|2022": 195,
-"reptile|2023": 164,
-"reptile|2024": 207,
-"reptile|2025": 184,
+"reptile|2019": 140,
+"reptile|2020": 216,
+"reptile|2021": 190,
+"reptile|2022": 191,
+"reptile|2023": 158,
+"reptile|2024": 206,
+"reptile|2025": 177,
 "reptile|2026": 86
 },
 "rows_note": "total, placed and unplaced count rows: a mammal listed from several countries is one row per country"
@@ -12981,24 +12980,24 @@
 "place": "China",
 "lat": 34.541,
 "lon": 108.924,
-"n": 481,
+"n": 478,
 "grp": {
 "Megophryidae": 115,
 "Ranidae": 46,
 "Gekkonidae": 41,
 "Agamidae": 35,
-"Colubridae": 27
+"Rhacophoridae": 27
 },
 "cls": {
 "amphibian": 235,
-"reptile": 166,
+"reptile": 163,
 "mammal": 80
 },
 "yr": {
 "reptile": {
 "2020": 20,
 "2026": 26,
-"2025": 34,
+"2025": 31,
 "2022": 17,
 "2019": 4,
 "2023": 19,
@@ -13040,17 +13039,17 @@
 "place": "India",
 "lat": 22.351,
 "lon": 78.668,
-"n": 261,
+"n": 266,
 "grp": {
 "Gekkonidae": 133,
 "Colubridae": 21,
 "Ranidae": 12,
-"Uropeltidae": 11,
-"Dicroglossidae": 11
+"Megophryidae": 12,
+"Uropeltidae": 11
 },
 "cls": {
 "reptile": 204,
-"amphibian": 48,
+"amphibian": 53,
 "mammal": 9
 },
 "yr": {
@@ -13065,7 +13064,7 @@
 "2021": 33
 },
 "amphibian": {
-"2026": 12,
+"2026": 17,
 "2025": 7,
 "2024": 4,
 "2023": 6,
@@ -13092,7 +13091,7 @@
 "place": "Brazil",
 "lat": -10.333,
 "lon": -53.2,
-"n": 226,
+"n": 228,
 "grp": {
 "Colubridae": 28,
 "Cricetidae": 26,
@@ -13102,7 +13101,7 @@
 },
 "cls": {
 "reptile": 96,
-"amphibian": 88,
+"amphibian": 90,
 "mammal": 42
 },
 "yr": {
@@ -13121,7 +13120,7 @@
 "2025": 4
 },
 "amphibian": {
-"2026": 13,
+"2026": 15,
 "2025": 16,
 "2024": 13,
 "2023": 12,
@@ -13154,7 +13153,7 @@
 "place": "Peru",
 "lat": -6.87,
 "lon": -75.046,
-"n": 196,
+"n": 188,
 "grp": {
 "Strabomantidae": 48,
 "Gymnophthalmidae": 25,
@@ -13165,8 +13164,7 @@
 "cls": {
 "reptile": 74,
 "amphibian": 73,
-"mammal": 41,
-"bird": 8
+"mammal": 41
 },
 "yr": {
 "reptile": {
@@ -13196,9 +13194,6 @@
 "2017": 7,
 "2016": 1
 },
-"bird": {
-"2020": 8
-},
 "mammal": {
 "2026": 1,
 "2025": 6,
@@ -13221,10 +13216,62 @@
 "cc": "Peru"
 },
 {
+"place": "Madagascar",
+"lat": -18.925,
+"lon": 46.442,
+"n": 171,
+"grp": {
+"Mantellidae": 88,
+"Gekkonidae": 36,
+"Microhylidae": 20,
+"Chamaeleonidae": 13,
+"Scincidae": 9
+},
+"cls": {
+"amphibian": 108,
+"reptile": 61,
+"mammal": 2
+},
+"yr": {
+"reptile": {
+"2021": 2,
+"2020": 5,
+"2019": 4,
+"2017": 5,
+"2022": 8,
+"2025": 10,
+"2024": 4,
+"2026": 3,
+"2018": 9,
+"2016": 6,
+"2015": 3,
+"2023": 2
+},
+"amphibian": {
+"2026": 17,
+"2025": 6,
+"2024": 15,
+"2023": 16,
+"2022": 26,
+"2021": 3,
+"2020": 7,
+"2019": 6,
+"2018": 8,
+"2017": 4
+},
+"mammal": {
+"2019": 1,
+"2016": 1
+}
+},
+"newest": 2026,
+"cc": "Madagascar"
+},
+{
 "place": "Ecuador",
 "lat": -1.34,
 "lon": -79.367,
-"n": 170,
+"n": 171,
 "grp": {
 "Strabomantidae": 65,
 "Cricetidae": 25,
@@ -13233,7 +13280,7 @@
 "Gymnophthalmidae": 8
 },
 "cls": {
-"amphibian": 92,
+"amphibian": 93,
 "reptile": 41,
 "mammal": 37
 },
@@ -13250,7 +13297,7 @@
 "2015": 3
 },
 "amphibian": {
-"2026": 20,
+"2026": 21,
 "2025": 18,
 "2024": 8,
 "2023": 9,
@@ -13276,77 +13323,25 @@
 "cc": "Ecuador"
 },
 {
-"place": "Madagascar",
-"lat": -18.925,
-"lon": 46.442,
-"n": 167,
-"grp": {
-"Mantellidae": 84,
-"Gekkonidae": 36,
-"Microhylidae": 20,
-"Chamaeleonidae": 13,
-"Scincidae": 9
-},
-"cls": {
-"amphibian": 104,
-"reptile": 61,
-"mammal": 2
-},
-"yr": {
-"reptile": {
-"2021": 2,
-"2020": 5,
-"2019": 4,
-"2017": 5,
-"2022": 8,
-"2025": 10,
-"2024": 4,
-"2026": 3,
-"2018": 9,
-"2016": 6,
-"2015": 3,
-"2023": 2
-},
-"amphibian": {
-"2026": 17,
-"2025": 6,
-"2024": 15,
-"2023": 12,
-"2022": 26,
-"2021": 3,
-"2020": 7,
-"2019": 6,
-"2018": 8,
-"2017": 4
-},
-"mammal": {
-"2019": 1,
-"2016": 1
-}
-},
-"newest": 2026,
-"cc": "Madagascar"
-},
-{
 "place": "Vietnam",
 "lat": 15.927,
 "lon": 107.965,
-"n": 160,
+"n": 158,
 "grp": {
 "Gekkonidae": 35,
 "Colubridae": 22,
 "Scincidae": 19,
-"Megophryidae": 16,
+"Megophryidae": 17,
 "Microhylidae": 12
 },
 "cls": {
-"reptile": 102,
+"reptile": 101,
 "amphibian": 49,
-"mammal": 9
+"mammal": 8
 },
 "yr": {
 "reptile": {
-"2019": 14,
+"2019": 13,
 "2026": 9,
 "2022": 7,
 "2023": 11,
@@ -13360,10 +13355,10 @@
 "2015": 1
 },
 "amphibian": {
-"2026": 9,
+"2026": 10,
 "2025": 8,
 "2024": 6,
-"2023": 5,
+"2023": 4,
 "2022": 3,
 "2021": 9,
 "2020": 6,
@@ -13373,7 +13368,7 @@
 "mammal": {
 "2025": 1,
 "2024": 1,
-"2023": 2,
+"2023": 1,
 "2018": 1,
 "2017": 2,
 "2016": 1,
@@ -13387,7 +13382,7 @@
 "place": "Colombia",
 "lat": 4.1,
 "lon": -72.909,
-"n": 110,
+"n": 109,
 "grp": {
 "Strabomantidae": 21,
 "Colubridae": 13,
@@ -13399,8 +13394,7 @@
 "cls": {
 "amphibian": 54,
 "reptile": 38,
-"mammal": 17,
-"bird": 1
+"mammal": 17
 },
 "yr": {
 "reptile": {
@@ -13428,9 +13422,6 @@
 "2018": 4,
 "2016": 1
 },
-"bird": {
-"2020": 1
-},
 "mammal": {
 "2025": 1,
 "2023": 2,
@@ -13453,17 +13444,17 @@
 "place": "Australia",
 "lat": -24.776,
 "lon": 134.755,
-"n": 104,
+"n": 100,
 "grp": {
 "Gekkonidae": 24,
 "Agamidae": 19,
 "Diplodactylidae": 13,
 "Scincidae": 11,
-"Hylidae": 9
+"Varanidae": 5
 },
 "cls": {
 "reptile": 88,
-"amphibian": 14,
+"amphibian": 10,
 "mammal": 2
 },
 "yr": {
@@ -13485,9 +13476,7 @@
 "2024": 1,
 "2023": 2,
 "2022": 1,
-"2021": 3,
-"2020": 1,
-"2016": 1
+"2021": 1
 },
 "mammal": {
 "2026": 1,
@@ -13496,109 +13485,6 @@
 },
 "newest": 2026,
 "cc": "Australia"
-},
-{
-"place": "Papua New Guinea",
-"lat": -5.682,
-"lon": 144.249,
-"n": 98,
-"grp": {
-"Gekkonidae": 31,
-"Hylidae": 20,
-"Scincidae": 15,
-"Elapidae": 11,
-"Gerrhopilidae": 10
-},
-"cls": {
-"reptile": 75,
-"amphibian": 22,
-"mammal": 1
-},
-"yr": {
-"reptile": {
-"2015": 1,
-"2020": 18,
-"2025": 6,
-"2019": 3,
-"2016": 3,
-"2021": 11,
-"2017": 10,
-"2018": 2,
-"2023": 9,
-"2024": 7,
-"2022": 5
-},
-"amphibian": {
-"2025": 3,
-"2024": 4,
-"2023": 8,
-"2022": 1,
-"2020": 2,
-"2019": 2,
-"2018": 2
-},
-"mammal": {
-"2024": 1
-}
-},
-"newest": 2025,
-"cc": "Papua New Guinea"
-},
-{
-"place": "Indonesia",
-"lat": -2.483,
-"lon": 117.89,
-"n": 94,
-"grp": {
-"Gekkonidae": 13,
-"Rhacophoridae": 9,
-"Megophryidae": 7,
-"Microhylidae": 6,
-"Bufonidae": 6
-},
-"cls": {
-"amphibian": 42,
-"reptile": 34,
-"mammal": 14,
-"bird": 4
-},
-"yr": {
-"reptile": {
-"2020": 3,
-"2023": 5,
-"2024": 3,
-"2022": 6,
-"2025": 6,
-"2021": 6,
-"2019": 4,
-"2017": 1
-},
-"amphibian": {
-"2026": 3,
-"2025": 5,
-"2024": 3,
-"2023": 4,
-"2021": 6,
-"2020": 4,
-"2019": 6,
-"2018": 7,
-"2017": 4
-},
-"bird": {
-"2024": 1,
-"2020": 2,
-"2017": 1
-},
-"mammal": {
-"2026": 1,
-"2025": 2,
-"2024": 4,
-"2023": 5,
-"2015": 2
-}
-},
-"newest": 2026,
-"cc": "Indonesia"
 },
 {
 "place": "Mexico",
@@ -13660,6 +13546,61 @@
 "cc": "Mexico"
 },
 {
+"place": "Indonesia",
+"lat": -2.483,
+"lon": 117.89,
+"n": 91,
+"grp": {
+"Gekkonidae": 13,
+"Rhacophoridae": 10,
+"Megophryidae": 7,
+"Microhylidae": 6,
+"Bufonidae": 6
+},
+"cls": {
+"amphibian": 42,
+"reptile": 32,
+"mammal": 14,
+"bird": 3
+},
+"yr": {
+"reptile": {
+"2023": 4,
+"2024": 3,
+"2020": 2,
+"2022": 6,
+"2025": 6,
+"2021": 6,
+"2019": 4,
+"2017": 1
+},
+"amphibian": {
+"2026": 4,
+"2025": 5,
+"2024": 3,
+"2023": 4,
+"2021": 6,
+"2020": 4,
+"2019": 5,
+"2018": 7,
+"2017": 4
+},
+"bird": {
+"2020": 2,
+"2017": 1
+},
+"mammal": {
+"2026": 1,
+"2025": 2,
+"2024": 4,
+"2023": 5,
+"2015": 2
+}
+},
+"newest": 2026,
+"cc": "Indonesia"
+},
+{
 "place": "Thailand",
 "lat": 14.897,
 "lon": 100.833,
@@ -13707,6 +13648,53 @@
 },
 "newest": 2026,
 "cc": "Thailand"
+},
+{
+"place": "Papua New Guinea",
+"lat": -5.682,
+"lon": 144.249,
+"n": 83,
+"grp": {
+"Gekkonidae": 31,
+"Hylidae": 17,
+"Scincidae": 15,
+"Elapidae": 6,
+"Gerrhopilidae": 3
+},
+"cls": {
+"reptile": 62,
+"amphibian": 20,
+"mammal": 1
+},
+"yr": {
+"reptile": {
+"2015": 1,
+"2020": 17,
+"2025": 5,
+"2019": 3,
+"2016": 3,
+"2021": 11,
+"2017": 6,
+"2018": 2,
+"2023": 5,
+"2024": 7,
+"2022": 2
+},
+"amphibian": {
+"2026": 1,
+"2025": 3,
+"2024": 3,
+"2023": 8,
+"2022": 1,
+"2020": 2,
+"2019": 2
+},
+"mammal": {
+"2024": 1
+}
+},
+"newest": 2026,
+"cc": "Papua New Guinea"
 },
 {
 "place": "Argentina",
@@ -13958,7 +13946,7 @@
 "place": "Lao People's Democratic Republic",
 "lat": 19.9,
 "lon": 102.5,
-"n": 32,
+"n": 31,
 "grp": {
 "Gekkonidae": 13,
 "Colubridae": 4,
@@ -13967,7 +13955,7 @@
 "Vespertilionidae": 2
 },
 "cls": {
-"reptile": 22,
+"reptile": 21,
 "amphibian": 6,
 "mammal": 4
 },
@@ -13980,7 +13968,7 @@
 "2024": 1,
 "2025": 3,
 "2023": 2,
-"2022": 2,
+"2022": 1,
 "2026": 1,
 "2015": 1
 },
@@ -14002,60 +13990,20 @@
 "cc": "Laos"
 },
 {
-"place": "Cambodia",
-"lat": 12.543,
-"lon": 104.814,
-"n": 29,
-"grp": {
-"Gekkonidae": 17,
-"Scincidae": 2,
-"Microhylidae": 2,
-"Megophryidae": 2,
-"Vespertilionidae": 2
-},
-"cls": {
-"reptile": 21,
-"amphibian": 6,
-"mammal": 2
-},
-"yr": {
-"reptile": {
-"2019": 7,
-"2025": 4,
-"2020": 2,
-"2024": 4,
-"2026": 1,
-"2021": 2,
-"2018": 1
-},
-"amphibian": {
-"2024": 2,
-"2020": 3,
-"2018": 1
-},
-"mammal": {
-"2022": 1,
-"2017": 1
-}
-},
-"newest": 2026,
-"cc": "Cambodia"
-},
-{
 "place": "Ethiopia",
 "lat": 10.212,
 "lon": 38.652,
-"n": 28,
+"n": 27,
 "grp": {
 "Ptychadenidae": 9,
-"Gekkonidae": 3,
 "Arthroleptidae": 3,
 "Soricidae": 3,
+"Gekkonidae": 2,
 "Scincidae": 2
 },
 "cls": {
 "amphibian": 13,
-"reptile": 8,
+"reptile": 7,
 "mammal": 7
 },
 "yr": {
@@ -14063,7 +14011,7 @@
 "2021": 1,
 "2016": 1,
 "2015": 1,
-"2020": 4,
+"2020": 3,
 "2025": 1
 },
 "amphibian": {
@@ -14158,6 +14106,46 @@
 },
 "newest": 2026,
 "cc": "Sri Lanka"
+},
+{
+"place": "Cambodia",
+"lat": 12.543,
+"lon": 104.814,
+"n": 26,
+"grp": {
+"Gekkonidae": 14,
+"Scincidae": 2,
+"Microhylidae": 2,
+"Megophryidae": 2,
+"Vespertilionidae": 2
+},
+"cls": {
+"reptile": 18,
+"amphibian": 6,
+"mammal": 2
+},
+"yr": {
+"reptile": {
+"2019": 7,
+"2020": 2,
+"2024": 4,
+"2026": 1,
+"2025": 1,
+"2021": 2,
+"2018": 1
+},
+"amphibian": {
+"2024": 2,
+"2020": 3,
+"2018": 1
+},
+"mammal": {
+"2022": 1,
+"2017": 1
+}
+},
+"newest": 2026,
+"cc": "Cambodia"
 },
 {
 "place": "Philippines",
@@ -14427,6 +14415,40 @@
 "cc": "Chile"
 },
 {
+"place": "United States",
+"lat": 39.784,
+"lon": -100.446,
+"n": 19,
+"grp": {
+"Plethodontidae": 15,
+"Phrynosomatidae": 1,
+"Dicamptodontidae": 1,
+"Sirenidae": 1,
+"Soricidae": 1
+},
+"cls": {
+"amphibian": 17,
+"reptile": 1,
+"mammal": 1
+},
+"yr": {
+"reptile": {
+"2020": 1
+},
+"amphibian": {
+"2026": 1,
+"2023": 8,
+"2022": 7,
+"2021": 1
+},
+"mammal": {
+"2020": 1
+}
+},
+"newest": 2026,
+"cc": "United States of America"
+},
+{
 "place": "United Republic of Tanzania",
 "lat": -6.4,
 "lon": 34.9,
@@ -14501,38 +14523,6 @@
 "cc": "Costa Rica"
 },
 {
-"place": "United States",
-"lat": 39.784,
-"lon": -100.446,
-"n": 18,
-"grp": {
-"Plethodontidae": 15,
-"Phrynosomatidae": 1,
-"Sirenidae": 1,
-"Soricidae": 1
-},
-"cls": {
-"amphibian": 16,
-"reptile": 1,
-"mammal": 1
-},
-"yr": {
-"reptile": {
-"2020": 1
-},
-"amphibian": {
-"2023": 8,
-"2022": 7,
-"2021": 1
-},
-"mammal": {
-"2020": 1
-}
-},
-"newest": 2023,
-"cc": "United States of America"
-},
-{
 "place": "Kenya",
 "lat": 1.442,
 "lon": 38.431,
@@ -14576,22 +14566,20 @@
 "place": "Dominican Republic",
 "lat": 19.097,
 "lon": -70.303,
-"n": 16,
+"n": 15,
 "grp": {
 "Anolidae": 10,
 "Diploglossidae": 3,
-"Boidae": 1,
 "Leiocephalidae": 1,
 "Tropidophiidae": 1
 },
 "cls": {
-"reptile": 16
+"reptile": 15
 },
 "yr": {
 "reptile": {
 "2016": 7,
 "2019": 4,
-"2021": 1,
 "2023": 1,
 "2022": 1,
 "2024": 2
@@ -15093,37 +15081,6 @@
 "cc": "Suriname"
 },
 {
-"place": "Cameroon",
-"lat": 4.613,
-"lon": 13.154,
-"n": 7,
-"grp": {
-"Phrynobatrachidae": 3,
-"Vespertilionidae": 3,
-"Gekkonidae": 1
-},
-"cls": {
-"amphibian": 3,
-"mammal": 3,
-"reptile": 1
-},
-"yr": {
-"reptile": {
-"2024": 1
-},
-"amphibian": {
-"2021": 1,
-"2020": 2
-},
-"mammal": {
-"2026": 2,
-"2023": 1
-}
-},
-"newest": 2026,
-"cc": "Cameroon"
-},
-{
 "place": "C\u00f4te d'Ivoire",
 "lat": 7.99,
 "lon": -5.568,
@@ -15207,6 +15164,32 @@
 },
 "newest": 2026,
 "cc": "Somalia"
+},
+{
+"place": "Cameroon",
+"lat": 4.613,
+"lon": 13.154,
+"n": 6,
+"grp": {
+"Phrynobatrachidae": 3,
+"Vespertilionidae": 3
+},
+"cls": {
+"amphibian": 3,
+"mammal": 3
+},
+"yr": {
+"amphibian": {
+"2021": 1,
+"2020": 2
+},
+"mammal": {
+"2026": 2,
+"2023": 1
+}
+},
+"newest": 2026,
+"cc": "Cameroon"
 },
 {
 "place": "Trinidad and Tobago",
@@ -15862,30 +15845,6 @@
 "cc": "Israel"
 },
 {
-"place": "Uruguay",
-"lat": -32.876,
-"lon": -56.02,
-"n": 2,
-"grp": {
-"Liolaemidae": 1,
-"Vespertilionidae": 1
-},
-"cls": {
-"reptile": 1,
-"mammal": 1
-},
-"yr": {
-"reptile": {
-"2017": 1
-},
-"mammal": {
-"2021": 1
-}
-},
-"newest": 2021,
-"cc": "Uruguay"
-},
-{
 "place": "Central African Republic",
 "lat": 7.032,
 "lon": 19.998,
@@ -16181,25 +16140,6 @@
 },
 "newest": 2019,
 "cc": "Morocco"
-},
-{
-"place": "Uzbekistan",
-"lat": 41.324,
-"lon": 63.953,
-"n": 1,
-"grp": {
-"Gekkonidae": 1
-},
-"cls": {
-"reptile": 1
-},
-"yr": {
-"reptile": {
-"2023": 1
-}
-},
-"newest": 2023,
-"cc": "Uzbekistan"
 },
 {
 "place": "Eritrea",
@@ -16561,6 +16501,25 @@
 },
 "newest": 2021,
 "cc": "Ghana"
+},
+{
+"place": "Uruguay",
+"lat": -32.876,
+"lon": -56.02,
+"n": 1,
+"grp": {
+"Vespertilionidae": 1
+},
+"cls": {
+"mammal": 1
+},
+"yr": {
+"mammal": {
+"2021": 1
+}
+},
+"newest": 2021,
+"cc": "Uruguay"
 },
 {
 "place": "Malawi",
