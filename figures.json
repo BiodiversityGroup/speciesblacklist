@@ -197,8 +197,8 @@
    "src": "rediscoveries.json: oldest card date"
   },
   "feed_recent_share": {
-   "t": "65%",
-   "v": 64.91228070175438,
+   "t": "64%",
+   "v": 64.19213973799127,
    "src": "rediscoveries.json: share of cards dated in the two most recent years"
   },
   "feed_recent_y1": {
