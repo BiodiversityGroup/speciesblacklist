@@ -1,28 +1,49 @@
 {
-"built": "2026-12-25",
+"built": "2026-12-26",
 "counts": {
 "stories": 229,
-"raw_items": 614,
+"raw_items": 616,
 "with_species": 136,
 "distinct_species": 273,
-"distinct_species_firm": 56,
+"distinct_species_firm": 55,
 "multi_species_cards": 58,
-"with_image": 217,
-"syndicated": 94,
+"with_image": 218,
+"syndicated": 95,
 "on_tbg_list": 36,
 "on_list_breakdown": {
 "on our lost-species list": 27,
 "on the Black List": 9
 },
 "undated": 0,
-"newest": "Thu, 17 Dec 2026",
+"newest": "Sat, 26 Dec 2026",
 "tracked_names": 7993,
-"image_local": 212,
+"image_local": 213,
 "archived": 148,
 "expected_finds": 0,
 "expected_species": []
 },
 "cards": [
+{
+"title": "Lost for a decade or even 6,000 years: Remarkable animals rediscovered in 2026",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "AS USA",
+"date": "Sat, 26 Dec 2026",
+"ts": 1798292620,
+"first_seen": "2026-12-26",
+"link": "https://en.as.com/latest_news/lost-for-a-decade-or-even-6000-years-remarkable-animals-rediscovered-in-2026-f202612-n/",
+"image": "/rd-img/b6384fd15d509078.jpg",
+"wayback": "",
+"desc": "More than a dozen creatures that had been lost to science or thought extinct were rediscovered this year around the world.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
 {
 "title": "There's no way to 'de\u2011extinct' lost species\u2014and it distracts from the urgency of saving living ones",
 "species": [],
@@ -1051,13 +1072,18 @@
 "first_seen": "2026-08-19",
 "link": "https://citizen.digital/article/kenyan-birders-rediscover-rare-red-weaver-bird-in-boni-forest-after-12-years-n387839",
 "image": "/rd-img/83e1d6a31dc0f355.jpg",
-"wayback": "",
+"wayback": "http://web.archive.org/web/20260807130710/https://www.tuko.co.ke/kenya/635489-rare-red-weaver-bird-rescovered-kenya-12-years-absence/",
 "desc": "Two Kenyan birders, James Apolloh Omenya and Simon Odhiambo, have gained global acclaim after their recent sighting of the elusive Red Weaver Bird in the Boni-Dodori Forest in Lamu County last month.",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
+"outlets": 2,
+"also": [
+{
+"publisher": "Tuko.co.ke - Kenya news.",
+"link": "https://www.tuko.co.ke/kenya/635489-rare-red-weaver-bird-rescovered-kenya-12-years-absence/"
+}
+],
 "top100": 0
 },
 {
@@ -2123,6 +2149,38 @@
 {
 "publisher": "news.uct.ac.za",
 "link": "https://www.news.uct.ac.za/article/-2019-11-15-extinct-plant-rediscovered-after-200-years"
+}
+],
+"top100": 0
+},
+{
+"title": "Thought Extinct for 6,000 Years, These Tiny Marsupials Have Just Been Rediscovered - A-Z Animals",
+"species": [
+"Phyllodactylus maresi"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "A-Z Animals",
+"date": "Wed, 11 Mar 2026",
+"ts": 1773212400,
+"first_seen": "2026-08-10",
+"link": "https://a-z-animals.com/articles/thought-extinct-for-6000-years-these-tiny-marsupials-have-just-been-rediscovered/",
+"image": "/rd-img/5ec8aa4e190d4811.jpg",
+"wayback": "http://web.archive.org/web/20260311185049/https://a-z-animals.com/articles/thought-extinct-for-6000-years-these-tiny-marsupials-have-just-been-rediscovered/",
+"desc": "In 2026, two tiny marsupials that were long written off as extinct were found alive in one of Earth's most remote and biodiverse regions.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 3,
+"also": [
+{
+"publisher": "Good News Network",
+"link": "https://www.goodnewsnetwork.org/tiny-gecko-species-once-thought-extinct-made-a-comeback-in-galapagos/"
+},
+{
+"publisher": "Island Conservation",
+"link": "https://www.islandconservation.org/rare-gecko-species-rediscovered-in-galapagos-following-island-restoration-success/"
 }
 ],
 "top100": 0
@@ -3498,24 +3556,26 @@
 "species": [
 "Afroedura rondavelica"
 ],
-"species_firm": [
-"Afroedura rondavelica"
-],
+"species_firm": [],
 "on_list": "Lost Species",
 "detail": "Reptile, rediscovered, last seen 1991",
 "publisher": "The Independent",
 "date": "Fri, 01 Aug 2025",
 "ts": 1754031600,
-"first_seen": "2026-08-10",
+"first_seen": "2026-08-31",
 "link": "https://www.independent.co.uk/bulletin/news/extinct-species-rediscovered-jellyfish-scotland-b2800480.html",
-"image": "/rd-img/286e73d16ad525f8.jpg",
-"wayback": "http://web.archive.org/web/20251010172605/https://iol.co.za/sunday-tribune/news/2025-05-15-lost-gecko-species-rediscovered-after-more-than-30-years/",
-"desc": "The species was first discovered by Dr Niels Jacobsen in December 1991, when he collected two males.",
+"image": "/rd-img/7f5c2fd921dcbdf6.jpg",
+"wayback": "http://web.archive.org/web/20260819183224/https://www.independent.co.uk/bulletin/news/extinct-species-rediscovered-jellyfish-scotland-b2800480.html",
+"desc": "A rare gecko species last seen more than three decades ago has been rediscovered at a remote site in the Blyde River",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 17,
 "also": [
+{
+"publisher": "Good Things Guy",
+"link": "https://www.goodthingsguy.com/rare-gecko-last-seen-30-years-ago-rediscovered/"
+},
 {
 "publisher": "IOL",
 "link": "https://iol.co.za/sunday-tribune/news/2025-05-15-lost-gecko-species-rediscovered-after-more-than-30-years/"
@@ -3527,10 +3587,6 @@
 {
 "publisher": "Sunday Independent",
 "link": "https://sundayindependent.co.za/sunday-tribune/news/2025-05-15-lost-gecko-species-rediscovered-after-more-than-30-years/"
-},
-{
-"publisher": "IOL",
-"link": "https://iol.co.za/mercury/2025-05-14-lost-blyde-river-flat-gecko-rediscovered-after-33-years/"
 }
 ],
 "top100": 0
@@ -3596,34 +3652,6 @@
 {
 "publisher": "IFLScience",
 "link": "https://www.iflscience.com/the-worlds-tiniest-snake-was-lost-to-science-for-20-years-now-its-back-and-we-have-photos-80112"
-}
-],
-"top100": 0
-},
-{
-"title": "Rare Gecko Species Rediscovered in Galapagos Following Island Restoration Success",
-"species": [
-"Phyllodactylus maresi"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Island Conservation",
-"date": "Tue, 22 Jul 2025",
-"ts": 1753167600,
-"first_seen": "2026-08-10",
-"link": "https://www.islandconservation.org/rare-gecko-species-rediscovered-in-galapagos-following-island-restoration-success/",
-"image": "/rd-img/30aa50b69f4ffe5b.jpg",
-"wayback": "http://web.archive.org/web/20260812041457/https://www.islandconservation.org/rare-gecko-species-rediscovered-in-galapagos-following-island-restoration-success/",
-"desc": "A species once thought extinct just made its comeback. The Leaf-toed Gecko has been rediscovered on R\u00e1bida Island in the Gal\u00e1pagos, and a study just published in PLOS ONE confirms what our team has witnessed firsthand: island restoration works.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Good News Network",
-"link": "https://www.goodnewsnetwork.org/tiny-gecko-species-once-thought-extinct-made-a-comeback-in-galapagos/"
 }
 ],
 "top100": 0
@@ -4281,27 +4309,6 @@
 "top100": 0
 },
 {
-"title": "6 rediscovered species that were once lost to science",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "World Economic Forum",
-"date": "Thu, 06 Jun 2024",
-"ts": 1717657200,
-"first_seen": "2026-10-20",
-"link": "https://www.weforum.org/stories/2024/06/rediscovered-species-biodiversity/",
-"image": "",
-"wayback": "",
-"desc": "",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
 "title": "A tale of two frogs: The tough uphill battle for rediscovered species - news",
 "species": [
 "Atelopus guanujo",
@@ -4395,7 +4402,7 @@
 "first_seen": "2026-08-25",
 "link": "https://www.discoverwildlife.com/animal-facts/animals-once-presumed-extinct",
 "image": "/rd-img/a6b07a2a35d89f3f.jpg",
-"wayback": "http://web.archive.org/web/20260311185049/https://a-z-animals.com/articles/thought-extinct-for-6000-years-these-tiny-marsupials-have-just-been-rediscovered/",
+"wayback": "",
 "desc": "Feel-good stories are rare in animal conservation, but these \u2018back from the dead\u2019 species are a cause for celebration.",
 "citation": "",
 "kind": "",
@@ -4403,8 +4410,8 @@
 "outlets": 3,
 "also": [
 {
-"publisher": "A-Z Animals",
-"link": "https://a-z-animals.com/articles/thought-extinct-for-6000-years-these-tiny-marsupials-have-just-been-rediscovered/"
+"publisher": "World Economic Forum",
+"link": "https://www.weforum.org/stories/2024/06/rediscovered-species-biodiversity/"
 },
 {
 "publisher": "The Times of India",
