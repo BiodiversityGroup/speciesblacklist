@@ -1,10 +1,10 @@
 {
-"built": "2026-12-26",
+"built": "2026-12-27",
 "counts": {
 "stories": 229,
-"raw_items": 616,
+"raw_items": 617,
 "with_species": 136,
-"distinct_species": 273,
+"distinct_species": 275,
 "distinct_species_firm": 55,
 "multi_species_cards": 58,
 "with_image": 218,
@@ -1846,16 +1846,20 @@
 "publisher": "SciTechDaily",
 "date": "Sat, 25 Apr 2026",
 "ts": 1777100400,
-"first_seen": "2026-11-19",
+"first_seen": "2026-08-10",
 "link": "https://scitechdaily.com/scientists-stunned-after-finding-plant-thought-extinct-for-60-years/",
-"image": "/rd-img/0f6dc7eabd03d1df.jpg",
-"wayback": "http://web.archive.org/web/20260928093206/https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html",
-"desc": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+"image": "/rd-img/378fe96dccb976db.jpg",
+"wayback": "http://web.archive.org/web/20260209175711/https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years",
+"desc": "\u2018Extinct\u2019 Queensland plant rediscovered after 58 years A plant species presumed extinct in the wild has been rediscovered in northern Queensland\u2014thanks to a sharp-eyed observer, a smartpho",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 10,
 "also": [
+{
+"publisher": "scimex.org",
+"link": "https://www.scimex.org/newsfeed/extinct-queensland-plant-rediscovered-after-58-years"
+},
 {
 "publisher": "The Independent",
 "link": "https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html"
@@ -1867,10 +1871,6 @@
 {
 "publisher": "InDaily South Australia",
 "link": "https://www.indailysa.com.au/news/just-in/2026/01/19/photo-leads-to-rediscovery-of-extinct-aussie-plant"
-},
-{
-"publisher": "Yahoo News Australia",
-"link": "https://au.news.yahoo.com/photo-leads-to-rediscovery-of-aussie-plant-species-almost-60-years-after-extinction-130150844.html"
 }
 ],
 "top100": 0
@@ -4588,7 +4588,11 @@
 "species": [
 "Cryptochloris wintoni",
 "Cryptochloris zyli",
-"Eremitalpa granti"
+"Eremitalpa granti",
+"Chrysochloris asiatica",
+"Zaglossus attenboroughi",
+"Megachile pluto",
+"Nepenthes mollis"
 ],
 "species_firm": [
 "Cryptochloris wintoni"
@@ -4606,7 +4610,7 @@
 "citation": "",
 "kind": "",
 "note": "GBIF also holds specimens of this species dated 1938, 1949 and 1969, which look like sightings long after the 1937 our lost list carries. They are not. Two of those years are museum registration numbers rather than collection dates, and identification in this genus is unreliable enough that the rediscovery needed DNA to settle it, so a specimen labeled Cryptochloris wintoni in 1969 records that somebody applied the name. The 2021 material sample in GBIF is from the rediscovery work itself.",
-"outlets": 8,
+"outlets": 9,
 "also": [
 {
 "publisher": "Metro",
@@ -4617,12 +4621,12 @@
 "link": "https://theconversation.com/golden-mole-that-swims-through-sand-is-rediscovered-in-south-africa-after-86-years-219022"
 },
 {
-"publisher": "Boing Boing",
-"link": "https://boingboing.net/2023/12/12/lost-species-de-wintons-golden-mole-found-after-86-years.html"
+"publisher": "Inquirer.net",
+"link": "https://pop.inquirer.net/354458/thought-to-be-extinct-golden-mole-species-rediscovered-in-south-africa-after-86-years"
 },
 {
-"publisher": "euronews",
-"link": "https://www.euronews.com/2023/11/29/more-precious-than-gold-how-a-long-lost-mole-was-rediscovered-with-the-help-of-a-border-co"
+"publisher": "Boing Boing",
+"link": "https://boingboing.net/2023/12/12/lost-species-de-wintons-golden-mole-found-after-86-years.html"
 }
 ],
 "top100": 0
@@ -6333,6 +6337,7 @@
 "Chelonoidis phantasticus": "Fernandina Giant Tortoise",
 "Chenorhamphus grayi": "Broad-billed Fairywren",
 "Chlorochrysa nitidissima": "Multicolored Tanager",
+"Chrysochloris asiatica": "Cape Golden Mole",
 "Clermontia pyrularia": "Pear Clermontia",
 "Coffea arabica": "Arabica Coffee",
 "Coffea canephora": "Robusta Coffee",
