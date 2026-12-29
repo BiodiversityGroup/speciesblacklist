@@ -1,5 +1,5 @@
 {
-"built_from": "lost_map.json sha256:2e212c9ac2a8; 1985 species",
+"built_from": "lost_map.json sha256:aca4649d5d2f; 1985 species",
 "notes": {
 "rule": "A species counts in every country of its range. Territories with their own ISO code (Puerto Rico, Reunion, Guadeloupe...) are keyed under that code only; Hawaii is under USA and the Azores under PRT.",
 "groups": "groups[] counts long-lost, lost and undated rows; rediscovered rows are listed but not counted there.",
@@ -9253,9 +9253,9 @@
 "group": "Gastropod molluscs (snails and slugs)",
 "group_label": "Snails and slugs",
 "cls": "lost",
-"last": 1985,
-"prec": "decade",
-"last_text": "1980s",
+"last": 2014,
+"prec": "year",
+"last_text": "2014",
 "page": "dianella-schlickumi"
 },
 {
@@ -22801,7 +22801,7 @@
 "TZA": {
 "name": "Tanzania",
 "long_lost_n": 26,
-"lost_n": 55,
+"lost_n": 56,
 "undated_n": 0,
 "rediscovered_n": 12,
 "species": [
@@ -23827,6 +23827,17 @@
 "prec": "year",
 "last_text": "1991",
 "page": "uvaria-decidua"
+},
+{
+"sp": "Zingis radiolata",
+"name": "",
+"group": "Gastropod molluscs (snails and slugs)",
+"group_label": "Snails and slugs",
+"cls": "lost",
+"last": 1995,
+"prec": "year",
+"last_text": "1995",
+"page": "zingis-radiolata"
 }
 ],
 "groups": [
@@ -23861,6 +23872,10 @@
 {
 "group": "Ferns",
 "n": 2
+},
+{
+"group": "Snails and slugs",
+"n": 1
 }
 ]
 },

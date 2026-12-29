@@ -12961,9 +12961,9 @@
 "n_dated": 1779,
 "n_1800s": 189,
 "by_date_precision": {
-"year": 1700,
+"year": 1701,
 "none": 181,
-"decade": 79,
+"decade": 78,
 "century": 21,
 "never": 4
 }
@@ -13122,7 +13122,7 @@
 "place": "Tanzania",
 "lat": -6.525,
 "lon": 35.788,
-"n": 93,
+"n": 94,
 "grp": {
 "Fish": 44,
 "Insect": 17,
@@ -13131,12 +13131,12 @@
 "Plant - Trees & Shrubs": 4
 },
 "cls": {
-"lost": 58,
+"lost": 59,
 "long-lost": 31,
 "rediscovered": 4
 },
 "rl": {
-"CR(PE)": 75,
+"CR(PE)": 76,
 "DD": 8,
 "VU": 4,
 "EN": 3,
@@ -17968,12 +17968,12 @@
 "range": "Tanzania"
 },
 {
-"sp": "Carelia cumingiana",
-"common": "Amastrid land snail",
-"descriptor": "Snail from United States (Hawaii)",
+"sp": "Marstonia ozarkensis",
+"common": "Ozark Pyrg",
+"descriptor": "American snail",
 "group": "Snails & slugs",
-"last": 1995,
-"range": "United States (Hawaii)"
+"last": 1997,
+"range": "United States"
 },
 {
 "sp": "Toxostoma guttatum",
@@ -20786,7 +20786,7 @@
 "also": []
 },
 "Tanzania": {
-"n": 93,
+"n": 94,
 "grp": {
 "Insect": 17,
 "Orchids": 9,
@@ -20795,12 +20795,13 @@
 "Plant - Ferns": 2,
 "Fish": 44,
 "Reptile": 9,
-"Flowering plants": 4
+"Flowering plants": 4,
+"Snails & slugs": 1
 },
 "cls": {
 "rediscovered": 12,
 "long-lost": 26,
-"lost": 55
+"lost": 56
 },
 "also": []
 },

@@ -9413,8 +9413,8 @@
 "rl": "CR",
 "cty": "Greece",
 "reg": "Europe",
-"last": 1985,
-"prec": "decade",
+"last": 2014,
+"prec": "year",
 "page": "dianella-schlickumi"
 },
 {
@@ -29949,14 +29949,15 @@
 },
 {
 "cc": [
-"KEN"
+"KEN",
+"TZA"
 ],
 "sp": "Zingis radiolata",
 "v": "",
 "grp": "Gastropod molluscs (snails and slugs)",
 "cls": "lost",
 "rl": "CR(PE)",
-"cty": "Kenya",
+"cty": "Kenya, Tanzania",
 "reg": "Africa",
 "last": 1995,
 "prec": "year",
