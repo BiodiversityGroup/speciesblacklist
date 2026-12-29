@@ -19,8 +19,10 @@
 "tracked_names": 7993,
 "image_local": 214,
 "archived": 143,
-"expected_finds": 0,
-"expected_species": []
+"expected_finds": 1,
+"expected_species": [
+"Nilopegamys plumbeus"
+]
 },
 "cards": [
 {
@@ -370,7 +372,7 @@
 "note": "",
 "outlets": 1,
 "also": [],
-"top100": 0
+"top100": 81
 },
 {
 "title": "A moth collected by Alfred Russel Wallace nearly 170 years ago was rediscovered in a museum drawer and he",
