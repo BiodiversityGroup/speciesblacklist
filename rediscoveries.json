@@ -1,24 +1,24 @@
 {
 "built": "2026-12-29",
 "counts": {
-"stories": 229,
+"stories": 238,
 "raw_items": 618,
-"with_species": 136,
+"with_species": 141,
 "distinct_species": 275,
-"distinct_species_firm": 55,
-"multi_species_cards": 58,
+"distinct_species_firm": 61,
+"multi_species_cards": 57,
 "with_image": 218,
-"syndicated": 95,
-"on_tbg_list": 36,
+"syndicated": 74,
+"on_tbg_list": 34,
 "on_list_breakdown": {
-"on our lost-species list": 27,
-"on the Black List": 9
+"on our lost-species list": 26,
+"on the Black List": 8
 },
 "undated": 0,
 "newest": "Sat, 26 Dec 2026",
 "tracked_names": 7993,
-"image_local": 213,
-"archived": 148,
+"image_local": 214,
+"archived": 143,
 "expected_finds": 0,
 "expected_species": []
 },
@@ -63,6 +63,36 @@
 "note": "",
 "outlets": 1,
 "also": [],
+"top100": 0
+},
+{
+"title": "One of the world's rarest sharks rediscovered on YouTube after a 100\u2011year mystery",
+"species": [
+"Carcharhinus leiodon"
+],
+"species_firm": [
+"Carcharhinus leiodon"
+],
+"on_list": "",
+"detail": "",
+"publisher": "Phys.org",
+"date": "Thu, 17 Dec 2026",
+"ts": 1797519600,
+"first_seen": "2026-08-25",
+"link": "https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html",
+"image": "/rd-img/41685c90568d0751.jpg",
+"wayback": "",
+"desc": "Many\u2014perhaps most\u2014people can name a few shark species. Great white. Tiger. Whale shark. So who's heard of the smoothtooth blacktip shark? Not many\u2014and there's a good reason for that. For around 100 years, this species (Carcharhinus leiodon) was known to scienc",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 2,
+"also": [
+{
+"publisher": "Conservation news",
+"link": "https://news.mongabay.com/2014/01/the-smoothtooth-blacktip-shark-and-four-other-species-rediscovered-in-markets/"
+}
+],
 "top100": 0
 },
 {
@@ -118,38 +148,6 @@
 "top100": 0
 },
 {
-"title": "A Himalayan frog last seen in 1985 makes an unexpected reappearance",
-"species": [
-"Amolops chakrataensis"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Conservation news",
-"date": "Sun, 13 Dec 2026",
-"ts": 1797195480,
-"first_seen": "2026-12-14",
-"link": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
-"image": "/rd-img/62ff84c05d4e0d72.jpg",
-"wayback": "http://web.archive.org/web/20261214192235/https://timesofindia.indiatimes.com/city/dehradun/critically-endangered-chakrata-torrent-frog-rediscovered-after-40-years-in-uttarkashi/articleshow/134876207.cms",
-"desc": "Rediscovered in Uttarakhand, the rare Himalayan frog faces growing threats.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 3,
-"also": [
-{
-"publisher": "Frontline",
-"link": "https://frontline.thehindu.com/environment/chakrata-torrent-frog-rediscovered-uttarakhand/article71750060.ece"
-},
-{
-"publisher": "The Times of India",
-"link": "https://timesofindia.indiatimes.com/city/dehradun/critically-endangered-chakrata-torrent-frog-rediscovered-after-40-years-in-uttarkashi/articleshow/134876207.cms"
-}
-],
-"top100": 0
-},
-{
 "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
 "species": [],
 "species_firm": [],
@@ -192,35 +190,64 @@
 "top100": 0
 },
 {
-"title": "Keralam researchers rediscover two dragonfly species in Western Ghats",
+"title": "Rediscovery of the enigmatic dragonflies Idionyx nadganiensis Fraser, 1924 and I. periyashola Fraser, 1939 (Odonata: Anisoptera: Idionychidae) with first descriptions of their males from the Western Ghats, India",
 "species": [
 "Idionyx nadganiensis",
-"Idionyx periyashola",
-"Lepidagathis clavata"
+"Idionyx periyashola"
 ],
 "species_firm": [
-"Lepidagathis clavata"
+"Idionyx nadganiensis"
 ],
 "on_list": "",
 "detail": "",
-"publisher": "The New Indian Express",
-"date": "Mon, 07 Dec 2026",
-"ts": 1796607070,
-"first_seen": "2026-12-07",
-"link": "https://www.newindianexpress.com/states/kerala/2026/Dec/07/keralam-researchers-rediscover-two-dragonfly-species-in-western-ghats",
-"image": "/rd-img/51ad20ec432e2c6a.jpg",
+"publisher": "Zootaxa",
+"date": "Fri, 04 Dec 2026",
+"ts": 1796295600,
+"first_seen": "2026-12-04",
+"link": "https://www.mapress.com/zt/article/view/zootaxa.5911.4.3",
+"image": "/rd-img/c481154344486398.jpg",
 "wayback": "http://web.archive.org/web/20261207014457/https://www.newindianexpress.com/states/kerala/2026/Dec/07/keralam-researchers-rediscover-two-dragonfly-species-in-western-ghats",
-"desc": "KOCHI: A team of researchers from Keralam has made a significant rediscovery of two species of dragonflies endemic to the Western Ghats nearly a century after t",
+"desc": "Idionyx nadganiensis Fraser, 1924 and I. periyashola Fraser, 1939 (Idionychidae) are poorly known, endemic dragonflies of the Western Ghats, southwestern India, previously known only from their original descriptions based on limited numbers of females, and lac",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
+"outlets": 3,
 "also": [
 {
-"publisher": "The Times of India",
-"link": "https://timesofindia.indiatimes.com/city/goa/endangered-herb-lepidagathis-clavata-rediscovered-after-166-years-in-western-ghats/articleshow/126470153.cms"
+"publisher": "The New Indian Express",
+"link": "https://www.newindianexpress.com/states/kerala/2026/Dec/07/keralam-researchers-rediscover-two-dragonfly-species-in-western-ghats"
+},
+{
+"publisher": "The Cool Down",
+"link": "https://www.thecooldown.com/green-tech/rare-dragonfly-species-rediscovered-western-ghats/"
 }
 ],
+"top100": 0
+},
+{
+"title": "Ten new species and a century-old rediscovery: Taxonomic and conservation updates for Hawaiian leaf-roller moths (Lepidoptera: Tortricidae)",
+"species": [
+"Spheterista pleonectes",
+"Pararrhaptica capucina",
+"Pararrhaptica longiplicatus",
+"Pararrhaptica punctiferanus"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Zootaxa",
+"date": "Thu, 03 Dec 2026",
+"ts": 1796209200,
+"first_seen": "2026-12-03",
+"link": "https://www.mapress.com/zt/article/view/zootaxa.5911.3.1",
+"image": "/rd-img/ddf47c8fab8de3f2.jpg",
+"wayback": "",
+"desc": "Ten new species of Tortricidae are described from the Hawaiian Islands: Eccoptocera lehu , sp. nov. (Maui, Moloka\u02bbi), Macraesthetica makolelau , sp. nov. (Moloka\u02bbi), Pararrhaptica puapoo , sp. nov. (Hawai\u02bbi), Pararrhaptica ninio , sp. nov. (Maui), Pararrhaptic",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -265,6 +292,40 @@
 "note": "",
 "outlets": 1,
 "also": [],
+"top100": 0
+},
+{
+"title": "Rare Chakrata Torrent Frog Rediscovered After 41 Years",
+"species": [
+"Amolops chakrataensis"
+],
+"species_firm": [
+"Amolops chakrataensis"
+],
+"on_list": "",
+"detail": "",
+"publisher": "Frontline",
+"date": "Sat, 28 Nov 2026",
+"ts": 1795852800,
+"first_seen": "2026-12-14",
+"link": "https://frontline.thehindu.com/environment/chakrata-torrent-frog-rediscovered-uttarakhand/article71750060.ece",
+"image": "/rd-img/62ff84c05d4e0d72.jpg",
+"wayback": "http://web.archive.org/web/20261214130528/https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
+"desc": "Rediscovered in Uttarakhand, the rare Himalayan frog faces growing threats.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 3,
+"also": [
+{
+"publisher": "Conservation news",
+"link": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/"
+},
+{
+"publisher": "The Times of India",
+"link": "https://timesofindia.indiatimes.com/city/dehradun/critically-endangered-chakrata-torrent-frog-rediscovered-after-40-years-in-uttarkashi/articleshow/134876207.cms"
+}
+],
 "top100": 0
 },
 {
@@ -396,48 +457,6 @@
 "top100": 0
 },
 {
-"title": "A Species Thought to Be Lost for 40 Years Has Been Rediscovered in a Delaware Meadow",
-"species": [
-"Pyractomena similis",
-"Photuris mysticalampas",
-"Photinus pyralis"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Men's Journal",
-"date": "Sat, 24 Oct 2026",
-"ts": 1792861928,
-"first_seen": "2026-10-24",
-"link": "https://www.mensjournal.com/news/a-species-thought-to-be-lost-for-40-years-has-been-rediscovered-in-a-delaware-meadow",
-"image": "/rd-img/415cdfcf4d44e4db.jpg",
-"wayback": "",
-"desc": "A scientist stumbled upon a bug species that was presumed extinct.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 9,
-"also": [
-{
-"publisher": "Yahoo",
-"link": "https://www.yahoo.com/news/science/articles/species-thought-lost-40-years-171208740.html"
-},
-{
-"publisher": "IFLScience",
-"link": "https://www.iflscience.com/long-lost-firefly-rediscovered-after-43-years-when-scientists-spotted-its-telltale-flashes-in-a-delaware-meadow-85519"
-},
-{
-"publisher": "Re:wild",
-"link": "https://www.rewild.org/press/similar-firefly-rediscovered"
-},
-{
-"publisher": "Conservation news",
-"link": "https://news.mongabay.com/2026/11/a-lost-firefly-species-flashes-back-into-view-in-the-us/"
-}
-],
-"top100": 0
-},
-{
 "title": "Assam records botanical rediscovery after 204 yrs",
 "species": [
 "Ardisia colorata"
@@ -461,6 +480,10 @@
 "outlets": 9,
 "also": [
 {
+"publisher": "G Plus News",
+"link": "https://www.guwahatiplus.com/two-new-underground-fish-species-discovered-in-assam-shrub-rediscovered-after-204-years"
+},
+{
 "publisher": "Social News XYZ",
 "link": "https://www.socialnews.xyz/2026/10/22/assam-records-botanical-rediscovery-after-204-years-two-new-fish-species-found/"
 },
@@ -471,75 +494,77 @@
 {
 "publisher": "The Sentinel - of this Land, for its People",
 "link": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-records-botanical-rediscovery-after-204-years-two-new-fish-species-found"
-},
-{
-"publisher": "Eastern Mirror",
-"link": "https://www.easternmirrornagaland.com/assam-records-botanical-rediscovery-after-204-years-two-new-fish-species-found"
 }
 ],
 "top100": 0
 },
 {
-"title": "A Heart That Still Beats: The Rediscovery of Mindoro\u2019s Rarest Bird",
-"species": [],
-"species_firm": [],
+"title": "FOUND: Firefly lost to science for more than 40 years rediscovered in a nature preserve in Delaware",
+"species": [
+"Pyractomena similis",
+"Photuris mysticalampas",
+"Photinus pyralis"
+],
+"species_firm": [
+"Pyractomena similis"
+],
 "on_list": "",
 "detail": "",
-"publisher": "Rainforest Trust",
+"publisher": "Re:wild",
 "date": "Thu, 22 Oct 2026",
-"ts": 1792627200,
-"first_seen": "2026-11-04",
-"link": "https://www.rainforesttrust.org/our-impact/rainforest-news/a-heart-that-still-beats-the-rediscovery-of-mindoros-rarest-bird/",
-"image": "/rd-img/a461a19283f35ff5.jpg",
+"ts": 1792654380,
+"first_seen": "2026-10-24",
+"link": "https://www.rewild.org/press/similar-firefly-rediscovered",
+"image": "/rd-img/90e2c8a2f08dd678.jpg",
 "wayback": "",
-"desc": "Authors: Jennica Paula Masigan, John Lister Bibar, Joshua Manila, and Neil Aldrin Mallari of the Center for Conservation Innovation Ph Inc. (CCIPH). CCIPH is our partner in the Philippines, where we are supporting two Indigenous communities in securing title t",
+"desc": "The similar firefly was lost to science for 40+ years. Scientists rediscovered it in a Delaware nature preserve, one of Re:wild\u2019s most wanted lost species.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 9,
+"also": [
+{
+"publisher": "Conservation news",
+"link": "https://news.mongabay.com/2026/11/a-lost-firefly-species-flashes-back-into-view-in-the-us/"
+},
+{
+"publisher": "People.com",
+"link": "https://people.com/firefly-lost-to-science-rediscovered-in-nature-preserve-in-delaware-12190438"
+},
+{
+"publisher": "The Animal Rescue Site",
+"link": "https://theanimalrescuesite.com/blogs/news/cw-lost-firefly-species-in-north-america"
+},
+{
+"publisher": "Gizmodo",
+"link": "https://gizmodo.com/a-firefly-lost-for-43-years-is-back-and-its-far-from-the-only-one-missing-2000833227"
+}
+],
+"top100": 0
+},
+{
+"title": "Scientific Report: Blind Shrimp Rediscovered in Benghazi Caves After a Century, Warnings Issued Over Its Habitat",
+"species": [
+"Typhlocaris lethaea"
+],
+"species_firm": [
+"Typhlocaris lethaea"
+],
+"on_list": "",
+"detail": "",
+"publisher": "Libya Update News",
+"date": "Thu, 22 Oct 2026",
+"ts": 1792652400,
+"first_seen": "2026-12-18",
+"link": "https://libyaupdate.com/scientific-report-blind-shrimp-rediscovered-in-benghazi-caves-after-a-century-warnings-issued-over-its-habitat/",
+"image": "/rd-img/bb616e66811e5fb7.jpg",
+"wayback": "",
+"desc": "Benghazi \u2013 A scientific report published by the British website \"Bio Engineering\" announced the rediscovery of a rare blind cave shrimp, Typhlocaris lethaea, in",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 1,
 "also": [],
-"top100": 0
-},
-{
-"title": "Feared extinct, Bangka slow loris primate rediscovered in Indonesia",
-"species": [
-"Nycticebus bancanus"
-],
-"species_firm": [
-"Nycticebus bancanus"
-],
-"on_list": "Lost Species",
-"detail": "Mammal, rediscovered, last seen 1937",
-"publisher": "Reuters",
-"date": "Tue, 20 Oct 2026",
-"ts": 1792522975,
-"first_seen": "2026-10-20",
-"link": "https://www.reuters.com/business/environment/feared-extinct-bangka-slow-loris-primate-rediscovered-indonesia-2026-10-20/",
-"image": "/rd-img/d87840b567505bf6.jpg",
-"wayback": "http://web.archive.org/web/20261106004647/https://www.ndtv.com/science/worlds-only-venomous-primate-rediscovered-after-89-years-in-indonesia-12241521",
-"desc": "Lost for nearly a century, the venomous Bangka slow loris has been quietly surviving in Indonesia\u2014a new study confirms it\u2019s not extinct.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 5,
-"also": [
-{
-"publisher": "Re:wild",
-"link": "https://www.rewild.org/press/bangka-slow-loris-rediscovered"
-},
-{
-"publisher": "Conservation news",
-"link": "https://news.mongabay.com/short-article/2026/11/venomous-indonesian-primate-feared-extinct-still-clings-on-but-threats-persist/"
-},
-{
-"publisher": "NDTV",
-"link": "https://www.ndtv.com/science/worlds-only-venomous-primate-rediscovered-after-89-years-in-indonesia-12241521"
-},
-{
-"publisher": "Indonesia Expat",
-"link": "https://indonesiaexpat.id/news/bangka-slow-loris-rediscovered-on-bangka-island-despite-being-near-extinction/"
-}
-],
 "top100": 0
 },
 {
@@ -565,6 +590,48 @@
 "note": "",
 "outlets": 1,
 "also": [],
+"top100": 0
+},
+{
+"title": "Venomous primate lost to science for nearly a century turns up in gardens and on roads, where local rescuers have found it for a decade",
+"species": [
+"Nycticebus bancanus"
+],
+"species_firm": [
+"Nycticebus bancanus"
+],
+"on_list": "Lost Species",
+"detail": "Mammal, rediscovered, last seen 1937",
+"publisher": "Re:wild",
+"date": "Tue, 20 Oct 2026",
+"ts": 1792479420,
+"first_seen": "2026-10-20",
+"link": "https://www.rewild.org/press/bangka-slow-loris-rediscovered",
+"image": "/rd-img/d87840b567505bf6.jpg",
+"wayback": "http://web.archive.org/web/20261106004647/https://www.ndtv.com/science/worlds-only-venomous-primate-rediscovered-after-89-years-in-indonesia-12241521",
+"desc": "Lost for nearly a century, the venomous Bangka slow loris has been quietly surviving in Indonesia\u2014a new study confirms it\u2019s not extinct.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 5,
+"also": [
+{
+"publisher": "Conservation news",
+"link": "https://news.mongabay.com/short-article/2026/11/venomous-indonesian-primate-feared-extinct-still-clings-on-but-threats-persist/"
+},
+{
+"publisher": "Reuters",
+"link": "https://www.reuters.com/business/environment/feared-extinct-bangka-slow-loris-primate-rediscovered-indonesia-2026-10-20/"
+},
+{
+"publisher": "Indonesia Expat",
+"link": "https://indonesiaexpat.id/news/bangka-slow-loris-rediscovered-on-bangka-island-despite-being-near-extinction/"
+},
+{
+"publisher": "NDTV",
+"link": "https://www.ndtv.com/science/worlds-only-venomous-primate-rediscovered-after-89-years-in-indonesia-12241521"
+}
+],
 "top100": 0
 },
 {
@@ -623,9 +690,7 @@
 {
 "title": "Why rediscovering extinct species can actually be a bad thing",
 "species": [
-"Psoralea cataracta",
-"Polhillia ignota",
-"Aspalathus cordicarpa"
+"Psoralea cataracta"
 ],
 "species_firm": [],
 "on_list": "",
@@ -636,18 +701,13 @@
 "first_seen": "2026-10-08",
 "link": "https://www.newscientist.com/article/2590861-why-rediscovering-extinct-species-can-actually-be-a-bad-thing/",
 "image": "/rd-img/25e43637f5b271a5.jpg",
-"wayback": "http://web.archive.org/web/20251018175425/https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/",
+"wayback": "",
 "desc": "Finding that long-lost plants and animals are still alive often isn\u2019t an unmitigated cause for celebration, says evolutionary biologist Aelys Humphreys. To get to grips with the true scale of species loss, we need to completely change how we think about extinc",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "SciTechDaily",
-"link": "https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -677,7 +737,9 @@
 "Tragulus versicolor",
 "Tragulus kanchil"
 ],
-"species_firm": [],
+"species_firm": [
+"Tragulus versicolor"
+],
 "on_list": "Black List (Data Deficient)",
 "detail": "tier 1",
 "publisher": "Re:wild",
@@ -686,28 +748,28 @@
 "first_seen": "2026-10-08",
 "link": "https://www.rewild.org/blog/silver-backed-chevrotain-rediscovery",
 "image": "/rd-img/bee12cc5d837a9bb.jpg",
-"wayback": "http://web.archive.org/web/20260414060414/https://www.aucklandzoo.co.nz/news/rediscovering-a-species-lost-to-science-for-30-years",
+"wayback": "http://web.archive.org/web/20260812041739/https://news.mongabay.com/2019/11/rabbit-sized-deer-like-species-of-fanged-ungulate-rediscovered-in-vietnam/",
 "desc": "Lost to science for nearly 30 years, the Silver-backed Chevrotain still needs help. Researcher Quy T\u1ea5n L\u00ea explains why.",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 12,
+"outlets": 10,
 "also": [
 {
-"publisher": "Auckland Zoo",
-"link": "https://www.aucklandzoo.co.nz/news/rediscovering-a-species-lost-to-science-for-30-years"
+"publisher": "Conservation news",
+"link": "https://news.mongabay.com/2019/11/rabbit-sized-deer-like-species-of-fanged-ungulate-rediscovered-in-vietnam/"
 },
 {
-"publisher": "The Washington Post",
-"link": "https://www.washingtonpost.com/kidspost/2022/02/14/most-wanted-lost-species/"
+"publisher": "the Guardian",
+"link": "https://www.theguardian.com/environment/2019/nov/11/mouse-deer-not-seen-nearly-30-years-found-alive-vietnam"
 },
 {
-"publisher": "cnn.com",
-"link": "https://www.cnn.com/2021/08/27/world/gallery/rewild-search-for-lost-species-c2e-spc-intl"
+"publisher": "CBC",
+"link": "https://www.cbc.ca/news/science/chevrotain-rediscovered-1.5356202"
 },
 {
-"publisher": "Yale E360",
-"link": "https://e360.yale.edu/digest/spinach-pipefish-rediscovered"
+"publisher": "CTVNews",
+"link": "https://www.ctvnews.ca/sci-tech/article/lost-species-of-fanged-mouse-deer-spotted-for-first-time-in-30-years/"
 }
 ],
 "top100": 0
@@ -781,12 +843,8 @@
 },
 {
 "title": "Integrative taxonomy of Parastrachia nagaensis Distant (Hemiptera: Heteroptera: Parastrachiidae) from Nagaland, India",
-"species": [
-"Idionyx nadganiensis"
-],
-"species_firm": [
-"Idionyx nadganiensis"
-],
+"species": [],
+"species_firm": [],
 "on_list": "",
 "detail": "",
 "publisher": "Zootaxa",
@@ -800,13 +858,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Zootaxa",
-"link": "https://www.mapress.com/zt/article/view/zootaxa.5911.4.3"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -879,6 +932,59 @@
 "top100": 0
 },
 {
+"title": "Rediscovery and taxonomic reassessment of Rana montivaga Smith, 1921 (Anura: Ranidae) with transfer to the genus Odorrana Fei, Ye & Huang, 1990, based on morphology and molecular data",
+"species": [
+"Hylarana montivaga"
+],
+"species_firm": [
+"Hylarana montivaga"
+],
+"on_list": "",
+"detail": "",
+"publisher": "Zootaxa",
+"date": "Mon, 07 Sep 2026",
+"ts": 1788696000,
+"first_seen": "2026-09-07",
+"link": "https://www.mapress.com/zt/article/view/zootaxa.5875.4.4",
+"image": "/rd-img/b5219f166159e0c3.jpg",
+"wayback": "",
+"desc": "Rana montivaga Smith, 1921, is a poorly known ranid frog originally described from the Langbian Plateau in southern Vietnam, whose taxonomic status and generic placement have long remained unresolved due to the absence of molecular data and limited examination",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "Rediscovery raises habitat concerns",
+"species": [
+"Gallicolumba platenae"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Daily Tribune",
+"date": "Sat, 05 Sep 2026",
+"ts": 1788622324,
+"first_seen": "2026-09-06",
+"link": "https://tribune.net.ph/2026/09/05/rediscovery-raises-habitat-concerns",
+"image": "/rd-img/008722d061c8b47e.jpg",
+"wayback": "",
+"desc": "The rediscovery of the critically endangered Mindoro bleeding-heart above 900 meters highlights concerns over habitat loss and fragmentation in Mindoro\u2019s lowland forests, while Indigenous-led conservation efforts continue to protect the rare species.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 2,
+"also": [
+{
+"publisher": "Rainforest Trust",
+"link": "https://www.rainforesttrust.org/our-impact/rainforest-news/a-heart-that-still-beats-the-rediscovery-of-mindoros-rarest-bird/"
+}
+],
+"top100": 0
+},
+{
 "title": "Rare rattan species rediscovered",
 "species": [
 "Calamus vinosus"
@@ -928,45 +1034,43 @@
 "top100": 0
 },
 {
-"title": "In 1985, a fish on Australia\u2019s doorstep was 'lost'; now it\u2019s been rediscovered by woman fishing for prawns",
+"title": "Local knowledge guides rediscovery of spinach pipefish, not seen in four decades - news",
 "species": [
 "Microphis spinachioides"
 ],
-"species_firm": [],
+"species_firm": [
+"Microphis spinachioides"
+],
 "on_list": "Lost Species",
 "detail": "Fish, lost, last seen 1982",
-"publisher": "Yahoo News Australia",
-"date": "Tue, 25 Aug 2026",
-"ts": 1787618220,
+"publisher": "Conservation news",
+"date": "Mon, 24 Aug 2026",
+"ts": 1787593018,
 "first_seen": "2026-08-25",
-"link": "https://au.news.yahoo.com/in-1985-a-fish-on-australias-doorstep-was-lost-now-its-been-rediscovered-by-woman-fishing-for-prawns-003715342.html",
-"image": "/rd-img/f4abb82289f19aca.jpg",
+"link": "https://news.mongabay.com/2026/08/local-knowledge-guides-rediscovery-of-spinach-pipefish-not-seen-in-four-decades/",
+"image": "/rd-img/6964e7cc9b0f586f.jpg",
 "wayback": "",
-"desc": "The fish was caught in a net and delivered to scientists for study.",
+"desc": "By mid-June, Jerrica Agebigo was staring at disappointment. Her nearly two-week-long, exhausting search for a mysterious fish that hasn\u2019t been seen by scientists for nearly four decades was drawing to a close. Her team of researchers had braved Papua New Guine",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
+"outlets": 3,
 "also": [
 {
-"publisher": "Conservation news",
-"link": "https://news.mongabay.com/2026/08/local-knowledge-guides-rediscovery-of-spinach-pipefish-not-seen-in-four-decades/"
+"publisher": "Yale E360",
+"link": "https://e360.yale.edu/digest/spinach-pipefish-rediscovered"
+},
+{
+"publisher": "Yahoo News Australia",
+"link": "https://au.news.yahoo.com/in-1985-a-fish-on-australias-doorstep-was-lost-now-its-been-rediscovered-by-woman-fishing-for-prawns-003715342.html"
 }
 ],
 "top100": 0
 },
 {
 "title": "Rediscovery of Ypthima albipuncta Lee, 1985 (Lepidoptera, Nymphalidae, Satyrinae), with revision of its taxonomic status",
-"species": [
-"Hylarana montivaga",
-"Spheterista pleonectes",
-"Pararrhaptica capucina",
-"Pararrhaptica longiplicatus",
-"Pararrhaptica punctiferanus"
-],
-"species_firm": [
-"Hylarana montivaga"
-],
+"species": [],
+"species_firm": [],
 "on_list": "",
 "detail": "",
 "publisher": "Zootaxa",
@@ -980,17 +1084,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 3,
-"also": [
-{
-"publisher": "Zootaxa",
-"link": "https://www.mapress.com/zt/article/view/zootaxa.5875.4.4"
-},
-{
-"publisher": "Zootaxa",
-"link": "https://www.mapress.com/zt/article/view/zootaxa.5911.3.1"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -1108,27 +1203,6 @@
 "top100": 0
 },
 {
-"title": "A Camera Trap Rediscovered a Bird Lost to Science for 140 Years",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Fstoppers",
-"date": "Mon, 03 Aug 2026",
-"ts": 1785764227,
-"first_seen": "2026-08-23",
-"link": "https://fstoppers.com/animal/camera-trap-rediscovered-bird-lost-science-140-years-903809",
-"image": "/rd-img/35a6e7a6983d9b38.jpg",
-"wayback": "http://web.archive.org/web/20260804102725/https://fstoppers.com/animal/camera-trap-rediscovered-bird-lost-science-140-years-903809",
-"desc": "Motion-activated cameras captured the first confirmed images of a black-naped pheasant-pigeon since 1882 on Fergusson Island. The rediscovery shows how informed camera placement combined with local knowledge outweighs equipment specs in wildlife research.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
 "title": "A new and interesting earthworm species from Madagascar (Crassiclitellata, Kynotidae) with an updated key to the Kynotus Michelsen, 1891 species",
 "species": [
 "Kynotus darwinii"
@@ -1222,9 +1296,9 @@
 "ts": 1784840340,
 "first_seen": "2026-08-10",
 "link": "https://news.mongabay.com/short-article/2026/07/rare-alpine-herb-confirmed-in-india-after-158-years/",
-"image": "/rd-img/be6b128782730557.jpg",
-"wayback": "http://web.archive.org/web/20260811152917/https://www.indulgexpress.com/north-east/2026/Jul/09/rare-himalayan-blue-bellflower-rediscovered-in-arunachal-pradesh-after-158-years",
-"desc": "After 158 years, the rare Himalayan flowering plant Cyananthus hookeri, locally known as pema, has been rediscovered in India. Scientists from the Botanical Sur",
+"image": "/rd-img/a73ad2fa717c6b18.jpg",
+"wayback": "http://web.archive.org/web/20260812042922/https://news.mongabay.com/short-article/2026/07/rare-alpine-herb-confirmed-in-india-after-158-years/",
+"desc": "In the rugged, high-altitude meadows of the Eastern Himalayas in India, researchers have confirmed the presence of a tiny plant with purple-blue flowers, last documented in the country more than 150 years ago. The plant, Cyananthus hookeri, was previously reco",
 "citation": "",
 "kind": "",
 "note": "",
@@ -1295,13 +1369,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "University of Hawai\u02bbi System News",
-"link": "https://www.hawaii.edu/news/2021/12/07/blue-tailed-lizard-rediscovered/"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -1332,41 +1401,22 @@
 "Hemipilia basifoliata",
 "Geum macrosepalum"
 ],
-"species_firm": [
-"Vaccinium piliferum"
-],
+"species_firm": [],
 "on_list": "",
 "detail": "",
 "publisher": "MyGov Blogs",
 "date": "Thu, 02 Jul 2026",
 "ts": 1782975600,
-"first_seen": "2026-08-31",
+"first_seen": "2026-08-19",
 "link": "https://blog.mygov.in/the-rediscovery-of-lost-species-in-arunachal-pradesh-a-frontier-of-scientific-discovery/",
-"image": "/rd-img/40bd328b64d04b39.jpg",
-"wayback": "http://web.archive.org/web/20260812123330/https://theprint.in/india/rare-blueberry-species-rediscovered-in-arunachal-after-188-years/2942194/",
-"desc": "Researchers rediscover an endangered blueberry relative, 'Vaccinium piliferum', in Arunachal Pradesh after 188 years, enriching India's biodiversity.",
+"image": "/rd-img/aca6e325eebff010.jpg",
+"wayback": "",
+"desc": "Arunachal Pradesh is celebrated for its breathtaking landscapes, vibrant indigenous cultures and exceptional natural heritage. Nestled within the Eastern Himalayas,...",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 9,
-"also": [
-{
-"publisher": "The Hindu",
-"link": "https://www.thehindu.com/news/national/arunachal-pradesh/rare-blueberry-species-rediscovered-in-arunachal-after-188-years/article71025804.ece"
-},
-{
-"publisher": "ThePrint",
-"link": "https://theprint.in/india/rare-blueberry-species-rediscovered-in-arunachal-after-188-years/2942194/"
-},
-{
-"publisher": "GK Today",
-"link": "https://www.gktoday.in/rare-blueberry-species-rediscovered-in-arunachal-pradesh/"
-},
-{
-"publisher": "India Today NE",
-"link": "https://www.indiatodayne.in/arunachal-pradesh/story/rare-wild-blueberry-relative-rediscovered-in-arunachal-after-188-years-1398132-2026-05-26"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -1455,6 +1505,27 @@
 "link": "https://noticiasambientales.com/animals/rediscovery-of-the-cozumel-pygmy-fox-a-second-chance-for-the-conservation-of-this-species-in-mexico/"
 }
 ],
+"top100": 0
+},
+{
+"title": "Rediscovered in 2014, This Salamander\u2019s Habitat Was Almost Lost to Coffee - A-Z Animals",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "A-Z Animals",
+"date": "Sun, 21 Jun 2026",
+"ts": 1782025200,
+"first_seen": "2026-08-10",
+"link": "https://a-z-animals.com/articles/rediscovered-in-2014-this-salamanders-habitat-was-almost-lost-to-coffee/",
+"image": "/rd-img/d3da12c76c03bc1f.jpg",
+"wayback": "http://web.archive.org/web/20260812035237/https://a-z-animals.com/articles/rediscovered-in-2014-this-salamanders-habitat-was-almost-lost-to-coffee/",
+"desc": "The nimble long-limbed salamander is still a mystery to the scientific community, given its small habitat range and population size.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -1550,9 +1621,7 @@
 "Neurothemis fulvia",
 "Orthetrum glaucum",
 "Aristocypha spuria",
-"Neurobasis chinensis",
-"Idionyx nadganiensis",
-"Idionyx periyashola"
+"Neurobasis chinensis"
 ],
 "species_firm": [
 "Gynacantha khasiaca"
@@ -1570,7 +1639,7 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 4,
+"outlets": 3,
 "also": [
 {
 "publisher": "Northeast Today - Rare Dragonfly Rediscovered In Arunachal Pradesh After 110 Years",
@@ -1579,10 +1648,48 @@
 {
 "publisher": "ETV Bharat News",
 "link": "https://www.etvbharat.com/en/state/rare-dragonfly-rediscovered-in-arunachal-pradesh-after-110-years-enn26052705904"
+}
+],
+"top100": 0
 },
 {
-"publisher": "The Cool Down",
-"link": "https://www.thecooldown.com/green-tech/rare-dragonfly-species-rediscovered-western-ghats/"
+"title": "Rare blueberry species rediscovered in Arunachal after 188 years",
+"species": [
+"Vaccinium piliferum"
+],
+"species_firm": [
+"Vaccinium piliferum"
+],
+"on_list": "",
+"detail": "",
+"publisher": "The Hindu",
+"date": "Tue, 26 May 2026",
+"ts": 1779778800,
+"first_seen": "2026-08-31",
+"link": "https://www.thehindu.com/news/national/arunachal-pradesh/rare-blueberry-species-rediscovered-in-arunachal-after-188-years/article71025804.ece",
+"image": "/rd-img/40bd328b64d04b39.jpg",
+"wayback": "http://web.archive.org/web/20260812123330/https://theprint.in/india/rare-blueberry-species-rediscovered-in-arunachal-after-188-years/2942194/",
+"desc": "Researchers rediscover an endangered blueberry relative, 'Vaccinium piliferum', in Arunachal Pradesh after 188 years, enriching India's biodiversity.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 8,
+"also": [
+{
+"publisher": "ThePrint",
+"link": "https://theprint.in/india/rare-blueberry-species-rediscovered-in-arunachal-after-188-years/2942194/"
+},
+{
+"publisher": "GK Today",
+"link": "https://www.gktoday.in/rare-blueberry-species-rediscovered-in-arunachal-pradesh/"
+},
+{
+"publisher": "India Today NE",
+"link": "https://www.indiatodayne.in/arunachal-pradesh/story/rare-wild-blueberry-relative-rediscovered-in-arunachal-after-188-years-1398132-2026-05-26"
+},
+{
+"publisher": "Northeast Live",
+"link": "https://northeastlivetv.com/topnews/rare-blueberry-species-rediscovered-in-arunachal-forest-after-188-years/"
 }
 ],
 "top100": 0
@@ -1636,9 +1743,12 @@
 "title": "Plant believed extinct for 60 years suddenly reappears",
 "species": [
 "Ptilotus senarius",
-"Thismia kobensis"
+"Thismia kobensis",
+"Erica cunoniensis"
 ],
-"species_firm": [],
+"species_firm": [
+"Ptilotus senarius"
+],
 "on_list": "",
 "detail": "",
 "publisher": "ScienceDaily",
@@ -1652,11 +1762,23 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
+"outlets": 14,
 "also": [
 {
-"publisher": "UA.NEWS",
-"link": "https://ua.news/en/world/u-dikii-prirodi-avstraliyi-znovu-znaishli-roslinu-iaku-vvazhali-vimerloiu"
+"publisher": "Phys.org",
+"link": "https://phys.org/news/2026-01-rare-thought-extinct-rediscovered-citizen.html"
+},
+{
+"publisher": "The Independent",
+"link": "https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html"
+},
+{
+"publisher": "The Independent",
+"link": "https://www.independent.co.uk/news/science/plant-species-extinct-rediscovery-australia-b2902923.html"
+},
+{
+"publisher": "Newsweek",
+"link": "https://www.newsweek.com/botany-plant-believed-extinct-half-century-found-queensland-australia-11373400"
 }
 ],
 "top100": 0
@@ -1760,13 +1882,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "News24",
-"link": "https://www.news24.com/business/climate-future/environment/see-six-sa-animal-species-discovered-and-rediscovered-in-2025-20251230-1208"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -1780,16 +1897,20 @@
 "publisher": "Conservation news",
 "date": "Wed, 29 Apr 2026",
 "ts": 1777446000,
-"first_seen": "2026-08-10",
+"first_seen": "2026-09-05",
 "link": "https://news.mongabay.com/short-article/species-thought-extinct-for-thousands-of-years-rediscovered-thanks-to-indigenous-knowledge/",
-"image": "/rd-img/1ce1ebee6aaf36d7.jpg",
-"wayback": "http://web.archive.org/web/20260811153403/https://news.mongabay.com/2026/04/rediscovered-species-in-papua-spotlights-importance-of-indigenous-knowledge/",
-"desc": "Founder\u2019s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. On a remote peninsula in Indonesian Papua, a species long thought extinct by scientists has been confirmed to survive. The evide",
+"image": "/rd-img/876aa4e780a685b2.jpg",
+"wayback": "http://web.archive.org/web/20260308021446/https://www.popularmechanics.com/science/animals/a46441480/lost-species-rediscovery/",
+"desc": "Although rediscovering a lost species is a small bit of good news, the number of disappearing specimens is only growing.",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 10,
 "also": [
+{
+"publisher": "Popular Mechanics",
+"link": "https://www.popularmechanics.com/science/animals/a46441480/lost-species-rediscovery/"
+},
 {
 "publisher": "Conservation news",
 "link": "https://news.mongabay.com/2026/04/rediscovered-species-in-papua-spotlights-importance-of-indigenous-knowledge/"
@@ -1801,10 +1922,6 @@
 {
 "publisher": "Nature",
 "link": "https://www.nature.com/articles/s44185-025-00086-6"
-},
-{
-"publisher": "Australian Broadcasting Corporation",
-"link": "https://www.abc.net.au/news/2023-11-13/attenboroughs-long-beaked-echidna-rediscovered/103100456"
 }
 ],
 "top100": 0
@@ -1832,47 +1949,6 @@
 "note": "",
 "outlets": 1,
 "also": [],
-"top100": 0
-},
-{
-"title": "Scientists Stunned After Finding Plant Thought Extinct for 60 Years",
-"species": [
-"Ptilotus senarius",
-"Erica cunoniensis"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "SciTechDaily",
-"date": "Sat, 25 Apr 2026",
-"ts": 1777100400,
-"first_seen": "2026-11-19",
-"link": "https://scitechdaily.com/scientists-stunned-after-finding-plant-thought-extinct-for-60-years/",
-"image": "/rd-img/0f6dc7eabd03d1df.jpg",
-"wayback": "http://web.archive.org/web/20260928093206/https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html",
-"desc": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 10,
-"also": [
-{
-"publisher": "The Independent",
-"link": "https://www.independent.co.uk/bulletin/news/ptilotus-senarius-australia-shrub-queensland-b2903113.html"
-},
-{
-"publisher": "The Independent",
-"link": "https://www.independent.co.uk/news/science/plant-species-extinct-rediscovery-australia-b2902923.html"
-},
-{
-"publisher": "InDaily South Australia",
-"link": "https://www.indailysa.com.au/news/just-in/2026/01/19/photo-leads-to-rediscovery-of-extinct-aussie-plant"
-},
-{
-"publisher": "Yahoo News Australia",
-"link": "https://au.news.yahoo.com/photo-leads-to-rediscovery-of-aussie-plant-species-almost-60-years-after-extinction-130150844.html"
-}
-],
 "top100": 0
 },
 {
@@ -1957,8 +2033,8 @@
 "link": "https://www.goodgoodgood.co/articles/missing-bird-species-rediscovered"
 },
 {
-"publisher": "ZME Science",
-"link": "https://www.zmescience.com/science/news-science/lost-bird-species-found-2025/"
+"publisher": "Charlotte Observer",
+"link": "https://www.charlotteobserver.com/living/article315343921.html"
 }
 ],
 "top100": 0
@@ -2052,27 +2128,6 @@
 "top100": 0
 },
 {
-"title": "Birdwatchers and Scientists Rediscover Five Species Not Seen for Over a Decade in 2025",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Charlotte Observer",
-"date": "Wed, 08 Apr 2026",
-"ts": 1775631600,
-"first_seen": "2026-08-10",
-"link": "https://www.charlotteobserver.com/living/article315343921.html",
-"image": "https://www.miamiherald.com/public/latest-news/3orpc2/picture315344688/alternates/LANDSCAPE_1200/GettyImages-2227722203.jpg",
-"wayback": "http://web.archive.org/web/20260812034954/https://www.charlotteobserver.com/living/article315343921.html",
-"desc": "Five bird species thought to be missing for years were rediscovered in 2025 \u2014 proving they weren\u2019t gone after all.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
 "title": "How Do You Rediscover A \u201cLost\u201d Species? The Fagidle's Trapdoor Spider Was Lost For 92 Years. Not Anymore",
 "species": [
 "Nemesia berlandi"
@@ -2083,27 +2138,23 @@
 "publisher": "IFLScience",
 "date": "Thu, 19 Mar 2026",
 "ts": 1773903600,
-"first_seen": "2026-08-12",
+"first_seen": "2026-08-10",
 "link": "https://www.iflscience.com/how-do-you-rediscover-a-lost-species-we-spoke-to-the-experts-who-found-a-spider-lost-for-92-years-82907",
-"image": "/rd-img/6162925d21d31459.jpg",
-"wayback": "http://web.archive.org/web/20260305211944/https://www.weforum.org/stories/2024/06/rediscovered-species-biodiversity/",
-"desc": "There are more than 2,200 lost species across 160 countries \u2013 and scientists are searching for them. Here are some of the species that have been \u2018refound\u2019.",
+"image": "/rd-img/4ae4bdb37a4cd466.jpg",
+"wayback": "http://web.archive.org/web/20260812035040/https://www.iflscience.com/how-do-you-rediscover-a-lost-species-we-spoke-to-the-experts-who-found-a-spider-lost-for-92-years-82907",
+"desc": "When a 10-year search comes down to a single rock.",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 4,
+"outlets": 3,
 "also": [
 {
-"publisher": "The World Economic Forum",
-"link": "https://www.weforum.org/stories/2024/06/rediscovered-species-biodiversity/"
+"publisher": "IFLScience",
+"link": "https://www.iflscience.com/iflscience-we-have-questions-how-do-you-rediscover-a-lost-species-78530"
 },
 {
 "publisher": "IFLScience",
 "link": "https://www.iflscience.com/tap-dancing-spider-lost-to-science-for-92-years-rediscovered-in-portugal-72009"
-},
-{
-"publisher": "IFLScience",
-"link": "https://www.iflscience.com/iflscience-we-have-questions-how-do-you-rediscover-a-lost-species-78530"
 }
 ],
 "top100": 0
@@ -2111,10 +2162,7 @@
 {
 "title": "Rare plant species rediscovered in Arunachal after 189 years",
 "species": [
-"Henckelia monophylla",
-"Psoralea cataracta",
-"Polhillia ignota",
-"Aspalathus cordicarpa"
+"Henckelia monophylla"
 ],
 "species_firm": [
 "Henckelia monophylla"
@@ -2132,7 +2180,7 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 9,
+"outlets": 8,
 "also": [
 {
 "publisher": "mint",
@@ -2147,40 +2195,8 @@
 "link": "https://themeghalayanexpress.com/rare-plant-species-rediscovered-in-arunachal-after-189-years/"
 },
 {
-"publisher": "news.uct.ac.za",
-"link": "https://www.news.uct.ac.za/article/-2019-11-15-extinct-plant-rediscovered-after-200-years"
-}
-],
-"top100": 0
-},
-{
-"title": "Thought Extinct for 6,000 Years, These Tiny Marsupials Have Just Been Rediscovered - A-Z Animals",
-"species": [
-"Phyllodactylus maresi"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "A-Z Animals",
-"date": "Wed, 11 Mar 2026",
-"ts": 1773212400,
-"first_seen": "2026-08-10",
-"link": "https://a-z-animals.com/articles/thought-extinct-for-6000-years-these-tiny-marsupials-have-just-been-rediscovered/",
-"image": "/rd-img/5ec8aa4e190d4811.jpg",
-"wayback": "http://web.archive.org/web/20260311185049/https://a-z-animals.com/articles/thought-extinct-for-6000-years-these-tiny-marsupials-have-just-been-rediscovered/",
-"desc": "In 2026, two tiny marsupials that were long written off as extinct were found alive in one of Earth's most remote and biodiverse regions.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 3,
-"also": [
-{
-"publisher": "Good News Network",
-"link": "https://www.goodnewsnetwork.org/tiny-gecko-species-once-thought-extinct-made-a-comeback-in-galapagos/"
-},
-{
-"publisher": "Island Conservation",
-"link": "https://www.islandconservation.org/rare-gecko-species-rediscovered-in-galapagos-following-island-restoration-success/"
+"publisher": "Nagaland Post - Nagaland Post delivers the latest breaking Nagaland news, politics, business, sports, culture, and local updates from Nagaland and the Northeast.",
+"link": "https://nagalandpost.com/rare-plant-species-rediscovered-in-arunachal-after-189-years/"
 }
 ],
 "top100": 0
@@ -2212,27 +2228,6 @@
 "top100": 0
 },
 {
-"title": "Two \"Lazarus\" Creatures Discovered Alive Thousands Of Years After They Were Thought To Have Gone Extinct",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "IFLScience",
-"date": "Fri, 06 Mar 2026",
-"ts": 1772784000,
-"first_seen": "2026-11-23",
-"link": "https://www.iflscience.com/two-tiny-marsupials-thought-extinct-for-6000-years-discovered-alive-and-well-in-new-guinea-82771",
-"image": "/rd-img/bc6617e44458cc21.jpg",
-"wayback": "http://web.archive.org/web/20260722053621/https://www.iflscience.com/two-tiny-marsupials-thought-extinct-for-6000-years-discovered-alive-and-well-in-new-guinea-82771",
-"desc": "Note to self: don\u2019t ever play hide and seek with these guys.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
 "title": "Tiny possum and glider thought extinct for 6,000 years found in remote West Papua",
 "species": [],
 "species_firm": [],
@@ -2249,7 +2244,7 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 9,
+"outlets": 11,
 "also": [
 {
 "publisher": "The Independent",
@@ -2331,9 +2326,7 @@
 "Silverstoneia nubicola",
 "Ecnomiohyla veraguensis",
 "Batrachochytrium dendrobatidis",
-"Colostethus pratti",
-"Ranoidea booroolongensis",
-"Ranoidea piperata"
+"Colostethus pratti"
 ],
 "species_firm": [],
 "on_list": "Lost Species",
@@ -2344,7 +2337,7 @@
 "first_seen": "2026-08-10",
 "link": "https://www.smithsonianmag.com/blogs/national-zoo-conservation-biology-institute/2026/02/10/hope-returns-to-panamas-forests-with-the-rediscovery-of-four-missing-frog-species/",
 "image": "/rd-img/9bc6dda860c0aa10.jpg",
-"wayback": "http://web.archive.org/web/20260510142042/https://australian.museum/blog/amri-news/frog-rediscovered-booroolong/",
+"wayback": "http://web.archive.org/web/20260420193648/https://www.thecooldown.com/outdoors/frog-species-rediscovery-in-panama-forests/",
 "desc": "Smithsonian researcher Brian Gratwicke and colleagues describe how acoustic technology aided the remarkable rediscovery of four amphibian populations thought to have vanished from Panama\u2019s mountain forests.",
 "citation": "",
 "kind": "",
@@ -2352,8 +2345,8 @@
 "outlets": 2,
 "also": [
 {
-"publisher": "The Australian Museum",
-"link": "https://australian.museum/blog/amri-news/frog-rediscovered-booroolong/"
+"publisher": "The Cool Down",
+"link": "https://www.thecooldown.com/outdoors/frog-species-rediscovery-in-panama-forests/"
 }
 ],
 "top100": 0
@@ -2407,10 +2400,7 @@
 "species": [
 "Melitta tricincta",
 "Bombus hypnorum",
-"Bombus vestalis",
-"Epeoloides pilosulus",
-"Lysimachia ciliata",
-"Macropis nuda"
+"Bombus vestalis"
 ],
 "species_firm": [],
 "on_list": "",
@@ -2423,36 +2413,6 @@
 "image": "/rd-img/b9e5502c6d053f67.jpg",
 "wayback": "http://web.archive.org/web/20260308185956/https://www.yourweather.co.uk/news/science/would-you-bee-lieve-it-researchers-rediscovery-rare-bee-species-in-cornwall.html",
 "desc": "Amidst climate change and the worrying decline of bee populations in the UK, hope remains, with the rediscovery of a nationally scarce species of bee.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 3,
-"also": [
-{
-"publisher": "Government of Saskatchewan",
-"link": "https://www.saskatchewan.ca/government/news-and-media/2023/september/27/saskatchewan-scientists-rediscover-bee-species-last-seen-in-1955"
-},
-{
-"publisher": "DiscoverWeyburn",
-"link": "https://discoverweyburn.com/articles/long-lost-bee-southern-saskatchewans-rare-rediscovery"
-}
-],
-"top100": 0
-},
-{
-"title": "How an app helped rediscover an \u2018extinct\u2019 plant",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "The Cairns Post",
-"date": "Tue, 20 Jan 2026",
-"ts": 1768896000,
-"first_seen": "2026-08-25",
-"link": "https://www.cairnspost.com.au/news/cairns/plant-presumed-extinct-for-nearly-60-years-rediscovered-in-north-queensland/news-story/3b659a5450968449b50831e300ddf9cb",
-"image": "",
-"wayback": "",
-"desc": "",
 "citation": "",
 "kind": "",
 "note": "",
@@ -2556,76 +2516,56 @@
 "top100": 0
 },
 {
-"title": "Rare plant thought extinct rediscovered by citizen scientist in remote Australia",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Phys.org",
-"date": "Mon, 19 Jan 2026",
-"ts": 1768809600,
-"first_seen": "2026-08-10",
-"link": "https://phys.org/news/2026-01-rare-thought-extinct-rediscovered-citizen.html",
-"image": "/rd-img/3ae73219dfe35eb4.jpg",
-"wayback": "http://web.archive.org/web/20260221100940/https://phys.org/news/2026-01-rare-thought-extinct-rediscovered-citizen.html",
-"desc": "Citizen science platforms, including iNaturalist, are leading to major new discoveries and are becoming crucial to the work of scientists. How do we make them even better?",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "Near-extinct species rediscovered for first time in 200 years: \u2018Nature surprises us'",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "The Cool Down",
-"date": "Tue, 13 Jan 2026",
-"ts": 1768291200,
-"first_seen": "2026-08-31",
-"link": "https://www.thecooldown.com/outdoors/pernambuco-holly-brazil-peru/",
-"image": "/rd-img/e5b4a7322932a376.jpg",
-"wayback": "http://web.archive.org/web/20260315204525/https://www.thecooldown.com/outdoors/pernambuco-holly-brazil-peru/",
-"desc": "The Pernambuco holly was the ninth most wanted lost species \u2014 a list that comprises over 2,000 species across 160 countries.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "University of Memphis researchers find lost species through free app",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "The Commercial Appeal",
-"date": "Wed, 07 Jan 2026",
-"ts": 1767772800,
-"first_seen": "2026-08-10",
-"link": "https://www.commercialappeal.com/story/news/local/2026/01/07/memphis-researchers-rediscovered-extinct-chestnut-weevil/87922313007/",
-"image": "https://www.commercialappeal.com/gcdn/authoring/authoring-images/2026/01/02/PMCA/87992157007-michael-charles.jpeg",
-"wayback": "http://web.archive.org/web/20251209191904/https://www.fox13memphis.com/news/university-of-memphis-researchers-rediscover-insect-believed-to-have-gone-extinct/article_79bc6861-f3ff-4393-b7e6-915dcbd21bcd.html",
-"desc": "Researchers at the University of Memphis used a free app to rediscover a species of beetle that was thought to be extinct.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "FOX13 Memphis",
-"link": "https://www.fox13memphis.com/news/university-of-memphis-researchers-rediscover-insect-believed-to-have-gone-extinct/article_79bc6861-f3ff-4393-b7e6-915dcbd21bcd.html"
-}
+"title": "Endangered herb lepidagathis clavata rediscovered after 166 years in Western Ghats",
+"species": [
+"Lepidagathis clavata"
 ],
+"species_firm": [
+"Lepidagathis clavata"
+],
+"on_list": "",
+"detail": "",
+"publisher": "The Times of India",
+"date": "Mon, 12 Jan 2026",
+"ts": 1768204800,
+"first_seen": "2026-08-10",
+"link": "https://timesofindia.indiatimes.com/city/goa/endangered-herb-lepidagathis-clavata-rediscovered-after-166-years-in-western-ghats/articleshow/126470153.cms",
+"image": "/rd-img/3a222708ae62e7ca.jpg",
+"wayback": "http://web.archive.org/web/20260222001318/https://timesofindia.indiatimes.com/city/goa/endangered-herb-lepidagathis-clavata-rediscovered-after-166-years-in-western-ghats/articleshow/126470153.cms",
+"desc": "A team of researchers has rediscovered the critically endangered herb Lepidagathis clavata in the Western Ghats after 166 years, revealing its unique flowering cycle and conservation needs.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "SEE | Six SA animal species discovered \u2014 and rediscovered \u2014 in 2025",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "News24",
+"date": "Wed, 31 Dec 2025",
+"ts": 1767168000,
+"first_seen": "2026-08-10",
+"link": "https://www.news24.com/business/climate-future/environment/see-six-sa-animal-species-discovered-and-rediscovered-in-2025-20251230-1208",
+"image": "/rd-img/68928444547b8524.jpg",
+"wayback": "http://web.archive.org/web/20251231043612/https://www.news24.com/business/climate-future/environment/see-six-sa-animal-species-discovered-and-rediscovered-in-2025-20251230-1208",
+"desc": "South African wildlife and conservation groups rediscovered or recovered several animal species this year. Here are some of the most notable.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
 "title": "Elusive wild cat feared extinct rediscovered in Thailand",
-"species": [],
+"species": [
+"Prionailurus planiceps"
+],
 "species_firm": [],
 "on_list": "",
 "detail": "",
@@ -2640,8 +2580,12 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 7,
+"outlets": 9,
 "also": [
+{
+"publisher": "The News International",
+"link": "https://www.thenews.com.pk/latest/1386222-worlds-rarest-flat-headed-cats-rediscovered-in-thailand-after-30-years"
+},
 {
 "publisher": "Moneycontrol",
 "link": "https://www.moneycontrol.com/science/a-rare-flat-headed-cat-rediscovered-in-thailand-after-nearly-30-years-article-13744154.html"
@@ -2653,75 +2597,6 @@
 {
 "publisher": "ScienceAlert",
 "link": "https://www.sciencealert.com/flat-headed-wild-cat-not-seen-in-30-years-caught-on-camera-in-thailand"
-},
-{
-"publisher": "The Straits Times",
-"link": "https://www.straitstimes.com/asia/se-asia/elusive-wild-cat-feared-extinct-last-seen-in-1995-rediscovered-in-thailand"
-}
-],
-"top100": 0
-},
-{
-"title": "World's rarest flat-headed cats rediscovered in Thailand after 30 years",
-"species": [
-"Prionailurus planiceps"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "The News International",
-"date": "Fri, 26 Dec 2025",
-"ts": 1766736000,
-"first_seen": "2026-08-10",
-"link": "https://www.thenews.com.pk/latest/1386222-worlds-rarest-flat-headed-cats-rediscovered-in-thailand-after-30-years",
-"image": "/rd-img/849a672bd7975f0c.jpg",
-"wayback": "http://web.archive.org/web/20260811152631/https://www.thenews.com.pk/latest/1386222-worlds-rarest-flat-headed-cats-rediscovered-in-thailand-after-30-years",
-"desc": "In a recent unique discovery, researchers have photographed the world",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Why Evolution Is True",
-"link": "https://whyevolutionistrue.com/2026/01/03/caturday-felid-trifecta-species-of-cat-thought-extinct-is-rediscovered-amsterdam-builds-tiny-staircases-to-help-fallen-cats-get-out-of-canals-why-do-cats-sleep-on-their-left-sides-with-a-poll-a/"
-}
-],
-"top100": 0
-},
-{
-"title": "Back from the dead: \u201cExtinct\u201d fish rediscovered in a remote Bolivian pond after 20 years",
-"species": [
-"Aphyolebias claudiae",
-"Moema claudiae",
-"Cynopoecilus melanotaenia"
-],
-"species_firm": [
-"Aphyolebias claudiae",
-"Cynopoecilus melanotaenia"
-],
-"on_list": "Lost Species",
-"detail": "Fish, lost, last seen 2003",
-"publisher": "ScienceDaily",
-"date": "Thu, 25 Dec 2025",
-"ts": 1766649600,
-"first_seen": "2026-08-10",
-"link": "https://www.sciencedaily.com/releases/2025/12/251225080719.htm",
-"image": "/rd-img/f7ccc7dea3a0e574.jpg",
-"wayback": "http://web.archive.org/web/20260627090837/https://www.sciencedaily.com/releases/2025/12/251225080719.htm",
-"desc": "A tiny fish long feared lost has resurfaced in Bolivia, offering a rare conservation success story amid widespread habitat destruction. Moema claudiae, a seasonal killifish unseen for more than 20 years, was rediscovered in a small temporary pond hidden within",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 3,
-"also": [
-{
-"publisher": "Green Matters",
-"link": "https://www.greenmatters.com/pn/killifish-once-presumed-extinct-rediscovered-after-20-years-in-a-remote-pond"
-},
-{
-"publisher": "NDTV",
-"link": "https://www.ndtv.com/science/lost-for-20-years-rare-fish-species-rediscovered-in-small-pond-9656898"
 }
 ],
 "top100": 0
@@ -2773,29 +2648,6 @@
 "top100": 0
 },
 {
-"title": "Scientists rediscover creature thought to be 'possibly extinct' for more than 20 years: 'It is something special'",
-"species": [
-"Moema claudiae"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "The Cool Down",
-"date": "Thu, 18 Dec 2025",
-"ts": 1766044800,
-"first_seen": "2026-08-10",
-"link": "https://www.thecooldown.com/outdoors/moema-claudiae-fish-species-bolivia-rivulida/",
-"image": "/rd-img/7700f8d34f8a20ab.jpg",
-"wayback": "http://web.archive.org/web/20260812123019/https://www.thecooldown.com/outdoors/moema-claudiae-fish-species-bolivia-rivulida/",
-"desc": "A fish species not recorded in the wild for more than 20 years was rediscovered in Bolivia.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
 "title": "Locally extinct plant rediscovered in southern Ontario",
 "species": [],
 "species_firm": [],
@@ -2812,12 +2664,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 4,
+"outlets": 3,
 "also": [
-{
-"publisher": "miamiherald.com",
-"link": "https://www.miamiherald.com/news/nation-world/world/article310726685.html"
-},
 {
 "publisher": "NOW Toronto",
 "link": "https://nowtoronto.com/news/a-plant-that-was-extinct-in-canada-was-rediscovered-in-ontario-thanks-to-everyday-observers/"
@@ -2920,12 +2768,21 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
+"outlets": 3,
+"also": [
+{
+"publisher": "The Commercial Appeal",
+"link": "https://www.commercialappeal.com/story/news/local/2026/01/07/memphis-researchers-rediscovered-extinct-chestnut-weevil/87922313007/"
+},
+{
+"publisher": "FOX13 Memphis",
+"link": "https://www.fox13memphis.com/news/university-of-memphis-researchers-rediscover-insect-believed-to-have-gone-extinct/article_79bc6861-f3ff-4393-b7e6-915dcbd21bcd.html"
+}
+],
 "top100": 0
 },
 {
-"title": "Bamboo shrimp rediscovered in India after 72 years revealing hidden freshwater biodiversity and its habit",
+"title": "Shrimp species rediscovered in Karnataka and Odisha after 72 years",
 "species": [
 "Atyopsis spinipes"
 ],
@@ -2934,11 +2791,11 @@
 ],
 "on_list": "",
 "detail": "",
-"publisher": "The Times of India",
-"date": "Mon, 01 Dec 2025",
-"ts": 1764576000,
+"publisher": "The Indian Express",
+"date": "Sat, 29 Nov 2025",
+"ts": 1764403200,
 "first_seen": "2026-08-10",
-"link": "https://timesofindia.indiatimes.com/etimes/trending/bamboo-shrimp-rediscovered-in-india-after-72-years-revealing-hidden-freshwater-biodiversity-and-its-habitat/articleshow/125669402.cms",
+"link": "https://indianexpress.com/article/cities/bangalore/shrimp-species-rediscovered-karnataka-odisha-72-years-10393444/",
 "image": "/rd-img/f9705a62bcb7b933.jpg",
 "wayback": "http://web.archive.org/web/20260812044109/https://www.deccanherald.com/india/karnataka/bamboo-shrimp-rediscovered-after-7-decades-3822538",
 "desc": "A team of researchers from the Centre for Climate Change Studies in Chennai\u2019s Sathyabama Institute of Science and Technology rediscovered Indian populations of the bamboo shrimp.",
@@ -2947,10 +2804,6 @@
 "note": "",
 "outlets": 5,
 "also": [
-{
-"publisher": "The Indian Express",
-"link": "https://indianexpress.com/article/cities/bangalore/shrimp-species-rediscovered-karnataka-odisha-72-years-10393444/"
-},
 {
 "publisher": "Deccan Herald",
 "link": "https://www.deccanherald.com/india/karnataka/bamboo-shrimp-rediscovered-after-7-decades-3822538"
@@ -2962,8 +2815,39 @@
 {
 "publisher": "Moneycontrol",
 "link": "https://www.moneycontrol.com/science/bamboo-shrimp-rediscovered-in-india-after-72-years-article-13705893.html"
+},
+{
+"publisher": "The Times of India",
+"link": "https://timesofindia.indiatimes.com/etimes/trending/bamboo-shrimp-rediscovered-in-india-after-72-years-revealing-hidden-freshwater-biodiversity-and-its-habitat/articleshow/125669402.cms"
 }
 ],
+"top100": 0
+},
+{
+"title": "Rediscovering lost species in the \u201cheart\u201d of Bolivia\u2019s cloud forest",
+"species": [
+"Oreobates zongoensis",
+"Euptychoides fida",
+"Pearcea hispidissima",
+"Stromanthe angustifolia",
+"Alzatea verticillata"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Conservation International",
+"date": "Fri, 28 Nov 2025",
+"ts": 1764325154,
+"first_seen": "2026-10-20",
+"link": "https://www.conservation.org/research/rediscovering-lost-species-in-the-heart-of-bolivias-cloud-forest",
+"image": "/rd-img/9465bbf099859fe7.jpg",
+"wayback": "",
+"desc": "High in the Andean foothills, an expedition led by Conservation International scientists uncovered 20 new species and rediscovered several species not seen for decades.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -2988,45 +2872,47 @@
 "top100": 0
 },
 {
-"title": "Rediscovery of Lost Fish Species Offers New Hope for Conservation Efforts",
+"title": "Rediscovery of lost fish species provides a second chance for conservation",
 "species": [
 "Aphyolebias claudiae",
 "Moema claudiae",
+"Cynopoecilus melanotaenia",
 "Bombyx mori"
 ],
 "species_firm": [
-"Aphyolebias claudiae"
+"Aphyolebias claudiae",
+"Cynopoecilus melanotaenia"
 ],
 "on_list": "Lost Species",
 "detail": "Fish, lost, last seen 2003",
-"publisher": "BIOENGINEER.ORG",
-"date": "Sat, 15 Nov 2025",
-"ts": 1763193600,
+"publisher": "Phys.org",
+"date": "Fri, 14 Nov 2025",
+"ts": 1763107200,
 "first_seen": "2026-08-10",
-"link": "https://bioengineer.org/rediscovery-of-lost-fish-species-offers-new-hope-for-conservation-efforts/",
+"link": "https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html",
 "image": "/rd-img/b73e2fd705e4740e.jpg",
 "wayback": "http://web.archive.org/web/20260111170137/https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html",
 "desc": "Researchers have announced the rediscovery of Moema claudiae, a species of seasonal killifish in Bolivia that was previously thought to be possibly extinct. This rediscovery provides new hope for the conservation of this unique fish and the diverse wetland hab",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 6,
+"outlets": 9,
 "also": [
 {
-"publisher": "Phys.org",
-"link": "https://phys.org/news/2025-11-rediscovery-lost-fish-species-chance.html"
+"publisher": "ScienceDaily",
+"link": "https://www.sciencedaily.com/releases/2025/12/251225080719.htm"
 },
 {
 "publisher": "Miami Herald",
 "link": "https://www.miamiherald.com/news/nation-world/world/article312920217.html"
 },
 {
-"publisher": "GK Today",
-"link": "https://www.gktoday.in/rediscovery-of-moema-claudiae-in-bolivia-after-two-decades/"
+"publisher": "Green Matters",
+"link": "https://www.greenmatters.com/pn/killifish-once-presumed-extinct-rediscovered-after-20-years-in-a-remote-pond"
 },
 {
-"publisher": "The Times of India",
-"link": "https://timesofindia.indiatimes.com/etimes/trending/rediscovery-of-moema-claudiae-a-second-chance-for-a-lost-fish-species-and-its-fragile-bolivian-habitat/articleshow/125361048.cms"
+"publisher": "The Cool Down",
+"link": "https://www.thecooldown.com/outdoors/moema-claudiae-fish-species-bolivia-rivulida/"
 }
 ],
 "top100": 0
@@ -3079,9 +2965,7 @@
 {
 "title": "Long-eared species feared extinct for 55 years rediscovered in Turkmenistan",
 "species": [
-"Plecotus turkmenicus",
-"Nyctophilus microdon",
-"Pharotis imogene"
+"Plecotus turkmenicus"
 ],
 "species_firm": [],
 "on_list": "",
@@ -3104,59 +2988,8 @@
 "link": "https://idw-online.de/de/news860765"
 },
 {
-"publisher": "The Conversation",
-"link": "https://theconversation.com/lost-bat-species-rediscovered-after-120-years-in-the-wilderness-26062"
-}
-],
-"top100": 0
-},
-{
-"title": "Bat Species Not Seen In 55 Years Rediscovered And Filmed For First Time \u2013 Just Look At Those Ears",
-"species": [
-"Plecotus turkmenicus"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
 "publisher": "IFLScience",
-"date": "Tue, 04 Nov 2025",
-"ts": 1762243200,
-"first_seen": "2026-08-10",
-"link": "https://www.iflscience.com/bat-species-not-seen-in-55-years-rediscovered-and-photographed-for-first-time-just-look-at-those-ears-81436",
-"image": "/rd-img/ac88643352c156d5.jpg",
-"wayback": "http://web.archive.org/web/20260811153523/https://www.iflscience.com/bat-species-not-seen-in-55-years-rediscovered-and-photographed-for-first-time-just-look-at-those-ears-81436",
-"desc": "All the better to hear you with.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "Experts celebrate rediscovery of rare species 120 years after it went missing: 'I was completely amazed'",
-"species": [
-"Sylvilagus insonus"
-],
-"species_firm": [],
-"on_list": "Lost Species",
-"detail": "Mammal, rediscovered, last seen 1950",
-"publisher": "The Cool Down",
-"date": "Sun, 02 Nov 2025",
-"ts": 1762066800,
-"first_seen": "2026-10-15",
-"link": "https://www.thecooldown.com/outdoors/rediscovery-omiltemi-cottontail-rabbit-elusive-species/",
-"image": "/rd-img/c204b2daf0a413c5.jpg",
-"wayback": "http://web.archive.org/web/20260607052923/https://www.earthtouchnews.com/discoveries/discoveries/mexicos-lost-rabbit-resurfaces-after-more-than-a-century/",
-"desc": "After 120 years, scientists in Mexico have rediscovered the Omiltemi cottontail rabbit, an elusive species thought to be extinct.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Earth Touch News Network",
-"link": "https://www.earthtouchnews.com/discoveries/discoveries/mexicos-lost-rabbit-resurfaces-after-more-than-a-century"
+"link": "https://www.iflscience.com/bat-species-not-seen-in-55-years-rediscovered-and-photographed-for-first-time-just-look-at-those-ears-81436"
 }
 ],
 "top100": 0
@@ -3450,58 +3283,37 @@
 "top100": 0
 },
 {
-"title": "Long-Lost Sailback Houndshark Not Seen Since 1973 Rediscovered In Papua New Guinea",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "IFLScience",
-"date": "Wed, 27 Aug 2025",
-"ts": 1756278000,
-"first_seen": "2026-08-10",
-"link": "https://www.iflscience.com/long-lost-sailback-houndshark-not-seen-since-1973-rediscovered-in-papua-new-guinea-80580",
-"image": "/rd-img/9e3ef6e5e44c5cae.jpg",
-"wayback": "http://web.archive.org/web/20260811153911/https://www.iflscience.com/long-lost-sailback-houndshark-not-seen-since-1973-rediscovered-in-papua-new-guinea-80580",
-"desc": "Welcome back!",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "Rare shark species thought to be extinct rediscovered after decades",
+"title": "Long-lost sailback shark rediscovered after more than 50 years",
 "species": [
 "Gogolia filewoodi"
 ],
 "species_firm": [],
 "on_list": "Black List (Data Deficient)",
 "detail": "tier 2",
-"publisher": "The Independent",
-"date": "Wed, 27 Aug 2025",
-"ts": 1756278000,
+"publisher": "New Scientist",
+"date": "Tue, 26 Aug 2025",
+"ts": 1756191600,
 "first_seen": "2026-08-10",
-"link": "https://www.independent.co.uk/news/science/rare-shark-species-extinct-rediscovery-b2814721.html",
-"image": "/rd-img/b1297799ad51cdc3.jpg",
-"wayback": "http://web.archive.org/web/20260812043215/https://www.independent.co.uk/news/science/rare-shark-species-extinct-rediscovery-b2814721.html",
-"desc": "Species susceptible to population declines from increased fishing, researchers warn",
+"link": "https://www.newscientist.com/article/2493952-long-lost-sailback-shark-rediscovered-after-more-than-50-years/",
+"image": "/rd-img/1ded96deef1f48e6.jpg",
+"wayback": "http://web.archive.org/web/20260812041055/https://www.newscientist.com/article/2493952-long-lost-sailback-shark-rediscovered-after-more-than-50-years/",
+"desc": "The rare sailback houndshark, which has an unusually large dorsal fin, was first described by scientists in 1973. That was the last record of its existence, until now",
 "citation": "",
 "kind": "",
 "note": "",
 "outlets": 4,
 "also": [
 {
+"publisher": "The Independent",
+"link": "https://www.independent.co.uk/news/science/rare-shark-species-extinct-rediscovery-b2814721.html"
+},
+{
 "publisher": "Smithsonian Magazine",
 "link": "https://www.smithsonianmag.com/smart-news/elusive-sailback-houndshark-rediscovered-in-papua-new-guinea-after-50-years-180987260/"
 },
 {
-"publisher": "New Scientist",
-"link": "https://www.newscientist.com/article/2493952-long-lost-sailback-shark-rediscovered-after-more-than-50-years/"
-},
-{
-"publisher": "InsideHook",
-"link": "https://www.insidehook.com/culture/what-its-like-to-rediscover-lost-shark-forrest-galante"
+"publisher": "IFLScience",
+"link": "https://www.iflscience.com/long-lost-sailback-houndshark-not-seen-since-1973-rediscovered-in-papua-new-guinea-80580"
 }
 ],
 "top100": 0
@@ -3553,12 +3365,10 @@
 },
 {
 "title": "Species rediscovered nearly five decades after it was last seen",
-"species": [
-"Afroedura rondavelica"
-],
+"species": [],
 "species_firm": [],
-"on_list": "Lost Species",
-"detail": "Reptile, rediscovered, last seen 1991",
+"on_list": "",
+"detail": "",
 "publisher": "The Independent",
 "date": "Fri, 01 Aug 2025",
 "ts": 1754031600,
@@ -3566,65 +3376,12 @@
 "link": "https://www.independent.co.uk/bulletin/news/extinct-species-rediscovered-jellyfish-scotland-b2800480.html",
 "image": "/rd-img/7f5c2fd921dcbdf6.jpg",
 "wayback": "http://web.archive.org/web/20260819183224/https://www.independent.co.uk/bulletin/news/extinct-species-rediscovered-jellyfish-scotland-b2800480.html",
-"desc": "A rare gecko species last seen more than three decades ago has been rediscovered at a remote site in the Blyde River",
+"desc": "",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 17,
-"also": [
-{
-"publisher": "Good Things Guy",
-"link": "https://www.goodthingsguy.com/rare-gecko-last-seen-30-years-ago-rediscovered/"
-},
-{
-"publisher": "IOL",
-"link": "https://iol.co.za/sunday-tribune/news/2025-05-15-lost-gecko-species-rediscovered-after-more-than-30-years/"
-},
-{
-"publisher": "Sunday Tribune",
-"link": "https://sundaytribune.co.za/news/2025-05-15-lost-gecko-species-rediscovered-after-more-than-30-years/"
-},
-{
-"publisher": "Sunday Independent",
-"link": "https://sundayindependent.co.za/sunday-tribune/news/2025-05-15-lost-gecko-species-rediscovered-after-more-than-30-years/"
-}
-],
-"top100": 0
-},
-{
-"title": "World\u2019s smallest snake rediscovered in Barbados 20 years after last sighting",
-"species": [
-"Tetracheilostoma carlae"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "the Guardian",
-"date": "Thu, 24 Jul 2025",
-"ts": 1753340400,
-"first_seen": "2026-09-04",
-"link": "https://www.theguardian.com/environment/2025/jul/24/worlds-smallest-snake-rediscovered-in-barbados-20-years-after-last-sighting",
-"image": "/rd-img/26ee3fa6da0bb655.jpg",
-"wayback": "http://web.archive.org/web/20260812125459/https://www.techexplorist.com/world-smallest-snake-lost-species-found/100396/",
-"desc": "Conservationists feared 10cm threadsnake as thin as a strand of spaghetti had become extinct",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 4,
-"also": [
-{
-"publisher": "Tech Explorist",
-"link": "https://www.techexplorist.com/world-smallest-snake-lost-species-found/100396/"
-},
-{
-"publisher": "PBS News",
-"link": "https://www.pbs.org/newshour/science/worlds-smallest-known-snake-slithers-its-way-into-rediscovery-in-aha-moment-for-scientists"
-},
-{
-"publisher": "Good News Network",
-"link": "https://www.goodnewsnetwork.org/worlds-smallest-snake-rediscovered-in-barbados-after-20-years/"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -3647,11 +3404,51 @@
 "citation": "",
 "kind": "",
 "note": "",
+"outlets": 6,
+"also": [
+{
+"publisher": "the Guardian",
+"link": "https://www.theguardian.com/environment/2025/jul/24/worlds-smallest-snake-rediscovered-in-barbados-20-years-after-last-sighting"
+},
+{
+"publisher": "Tech Explorist",
+"link": "https://www.techexplorist.com/world-smallest-snake-lost-species-found/100396/"
+},
+{
+"publisher": "PBS News",
+"link": "https://www.pbs.org/newshour/science/worlds-smallest-known-snake-slithers-its-way-into-rediscovery-in-aha-moment-for-scientists"
+},
+{
+"publisher": "Good News Network",
+"link": "https://www.goodnewsnetwork.org/worlds-smallest-snake-rediscovered-in-barbados-after-20-years/"
+}
+],
+"top100": 0
+},
+{
+"title": "Rare Gecko Species Rediscovered in Galapagos Following Island Restoration Success",
+"species": [
+"Phyllodactylus maresi"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Island Conservation",
+"date": "Tue, 22 Jul 2025",
+"ts": 1753167600,
+"first_seen": "2026-08-10",
+"link": "https://www.islandconservation.org/rare-gecko-species-rediscovered-in-galapagos-following-island-restoration-success/",
+"image": "/rd-img/30aa50b69f4ffe5b.jpg",
+"wayback": "http://web.archive.org/web/20260812041457/https://www.islandconservation.org/rare-gecko-species-rediscovered-in-galapagos-following-island-restoration-success/",
+"desc": "A species once thought extinct just made its comeback. The Leaf-toed Gecko has been rediscovered on R\u00e1bida Island in the Gal\u00e1pagos, and a study just published in PLOS ONE confirms what our team has witnessed firsthand: island restoration works.",
+"citation": "",
+"kind": "",
+"note": "",
 "outlets": 2,
 "also": [
 {
-"publisher": "IFLScience",
-"link": "https://www.iflscience.com/the-worlds-tiniest-snake-was-lost-to-science-for-20-years-now-its-back-and-we-have-photos-80112"
+"publisher": "Good News Network",
+"link": "https://www.goodnewsnetwork.org/tiny-gecko-species-once-thought-extinct-made-a-comeback-in-galapagos/"
 }
 ],
 "top100": 0
@@ -3682,8 +3479,31 @@
 "top100": 0
 },
 {
-"title": "Shock kiwi rediscovery delights conservation world: Media release 16 July 2025",
+"title": "Incredible phone footage leads to rediscovery of lost species after 46 years",
 "species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Yahoo News Australia",
+"date": "Wed, 16 Jul 2025",
+"ts": 1752649200,
+"first_seen": "2026-08-11",
+"link": "https://au.news.yahoo.com/incredible-phone-footage-leads-to-rediscovery-of-lost-species-after-46-years-070206070.html",
+"image": "/rd-img/519eb5244cf16d44.jpg",
+"wayback": "http://web.archive.org/web/20260817220547/https://au.news.yahoo.com/incredible-phone-footage-leads-to-rediscovery-of-lost-species-after-46-years-070206070.html",
+"desc": "The flightless bird was thought to be extinct on the mainland and hadn't been seen for almost 50 years. See the video of its unexpected discovery.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "Shock kiwi rediscovery delights conservation world: Media release 16 July 2025",
+"species": [
+"Apteryx owenii"
+],
 "species_firm": [],
 "on_list": "",
 "detail": "",
@@ -3698,36 +3518,38 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "Kiwi pukupuku/little spotted kiwi rediscovered on mainland Aotearoa after 50 years",
-"species": [
-"Apteryx owenii"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Stuff",
-"date": "Tue, 15 Jul 2025",
-"ts": 1752562800,
-"first_seen": "2026-08-10",
-"link": "https://www.stuff.co.nz/nz-news/360759060/kiwi-pukupukulittle-spotted-kiwi-rediscovered-mainland-aotearoa-after-50-years",
-"image": "/rd-img/972fc57f2a56a08b.jpg",
-"wayback": "http://web.archive.org/web/20260812044549/https://www.stuff.co.nz/nz-news/360759060/kiwi-pukupukulittle-spotted-kiwi-rediscovered-mainland-aotearoa-after-50-years",
-"desc": "Rare sighting of little spotted kiwi confirmed in West Coast wilderness, delighting conservationists.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 2,
+"outlets": 3,
 "also": [
+{
+"publisher": "Stuff",
+"link": "https://www.stuff.co.nz/nz-news/360759060/kiwi-pukupukulittle-spotted-kiwi-rediscovered-mainland-aotearoa-after-50-years"
+},
 {
 "publisher": "NZ Nature Fund",
 "link": "https://nznaturefund.org/news/lost-kiwi-species-rediscovered-on-mainland-aotearoa/"
 }
 ],
+"top100": 0
+},
+{
+"title": "\u2018Little\u2019 creature feared locally extinct for decades rediscovered in New Zealand",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "miamiherald.com",
+"date": "Wed, 16 Jul 2025",
+"ts": 1752649200,
+"first_seen": "2026-08-10",
+"link": "https://www.miamiherald.com/news/nation-world/world/article310726685.html",
+"image": "https://www.miamiherald.com/public/news/nation-world/world/rdp626/picture310775435/alternates/LANDSCAPE_1200/sung-jin-cho-fZjFCZ-UegI-unsplash.jpg",
+"wayback": "http://web.archive.org/web/20260812044652/https://www.miamiherald.com/news/nation-world/world/article310726685.html",
+"desc": "Experts call the rediscovery of the iconic species, last seen in the wild in 1978, \u201cshocking.\u201d",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -3863,6 +3685,27 @@
 "top100": 0
 },
 {
+"title": "OPINION | Rediscovering lost species and why it matters",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "News24",
+"date": "Sun, 01 Jun 2025",
+"ts": 1748761200,
+"first_seen": "2026-09-29",
+"link": "https://www.news24.com/business/climate-future/environment/opinion-rediscovering-lost-species-and-why-it-matters-20250601-0864",
+"image": "/rd-img/57c51c1f85afa706.jpg",
+"wayback": "",
+"desc": "The importance of rediscovering lost species should not be overlooked, rediscovering these species is not just about scientific curiosity - it is about ensuring they remain part of our shared natural heritage, writes Oliver Cowan.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
 "title": "Scientists rediscover a Mexican rabbit they hadn\u2019t seen in 120 years - news",
 "species": [
 "Sylvilagus insonus",
@@ -3882,8 +3725,16 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
+"outlets": 4,
 "also": [
+{
+"publisher": "The Cool Down",
+"link": "https://www.thecooldown.com/outdoors/rediscovery-omiltemi-cottontail-rabbit-elusive-species/"
+},
+{
+"publisher": "Earth Touch News Network",
+"link": "https://www.earthtouchnews.com/discoveries/discoveries/mexicos-lost-rabbit-resurfaces-after-more-than-a-century"
+},
 {
 "publisher": "Good News Network",
 "link": "https://www.goodnewsnetwork.org/small-rabbit-with-a-black-tail-not-seen-in-120-years-found-hopping-around-mexican-mountains/"
@@ -3894,12 +3745,13 @@
 {
 "title": "'Lost' gecko species thought to be extinct rediscovered in South Africa after more than 30 years",
 "species": [
-"Tragulus versicolor",
-"Tragulus kanchil"
+"Afroedura rondavelica"
 ],
-"species_firm": [],
-"on_list": "Black List (Data Deficient)",
-"detail": "tier 1",
+"species_firm": [
+"Afroedura rondavelica"
+],
+"on_list": "Lost Species",
+"detail": "Reptile, rediscovered, last seen 1991",
 "publisher": "euronews",
 "date": "Thu, 15 May 2025",
 "ts": 1747292400,
@@ -3911,42 +3763,25 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 4,
+"outlets": 20,
 "also": [
 {
 "publisher": "The Independent",
 "link": "https://www.independent.co.uk/bulletin/news/blyde-rondavel-gecko-rediscovered-b2751737.html"
 },
 {
-"publisher": "Earth Touch News Network",
-"link": "https://www.earthtouchnews.com/discoveries/discoveries/lost-species-of-fanged-mouse-deer-rediscovered-after-almost-three-decades"
+"publisher": "The Independent",
+"link": "https://www.independent.co.uk/news/world/africa/blyde-rondavel-flat-gecko-rediscovered-b2751414.html"
 },
 {
-"publisher": "THE AFRO TIMES",
-"link": "https://theafrotimes.com/news/local_news/0592d3a4-09bf-43bc-9b55-89da35ea6561"
+"publisher": "News24",
+"link": "https://www.news24.com/southafrica/news/sa-scientists-rediscover-gecko-species-33-years-after-first-recorded-20250620-0871"
+},
+{
+"publisher": "IOL",
+"link": "https://iol.co.za/sunday-tribune/news/2025-05-15-lost-gecko-species-rediscovered-after-more-than-30-years/"
 }
 ],
-"top100": 0
-},
-{
-"title": "Tiny lizard thought to be extinct rediscovered after 34 years",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "The Independent",
-"date": "Thu, 15 May 2025",
-"ts": 1747292400,
-"first_seen": "2026-09-04",
-"link": "https://www.independent.co.uk/news/world/africa/blyde-rondavel-flat-gecko-rediscovered-b2751414.html",
-"image": "/rd-img/1162af77aa13616b.jpg",
-"wayback": "http://web.archive.org/web/20251128141150/https://www.independent.co.uk/news/world/africa/blyde-rondavel-flat-gecko-rediscovered-b2751414.html",
-"desc": "The \u2018lost\u2019 species was first located in 1991 but hadn\u2019t been seen since",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
 "top100": 0
 },
 {
@@ -3966,13 +3801,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "WorldAtlas",
-"link": "https://www.worldatlas.com/articles/15-extinct-animals-found-again.html"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -4014,6 +3844,27 @@
 "image": "/rd-img/4655a550f89304a7.jpg",
 "wayback": "http://web.archive.org/web/20260811132842/https://www.thehindu.com/sci-tech/science/atree-researchers-rediscover-long-lost-species-after-111-years/article69442309.ece",
 "desc": "Rediscovery of ancient velvet worm species in India after 111 years sheds light on evolutionary history and biogeographic mysteries.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "Black-lored Waxbill rediscovery offers hope for conservationists",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "BirdGuides",
+"date": "Wed, 02 Apr 2025",
+"ts": 1743577200,
+"first_seen": "2026-08-31",
+"link": "https://www.birdguides.com/news/black-lored-waxbill-rediscovery-offers-hope-for-conservationists/",
+"image": "",
+"wayback": "http://web.archive.org/web/20250417052732/https://www.birdguides.com/news/black-lored-waxbill-rediscovery-offers-hope-for-conservationists/",
+"desc": "",
 "citation": "",
 "kind": "",
 "note": "",
@@ -4073,10 +3924,29 @@
 "top100": 0
 },
 {
+"title": "8 rediscovered animals once thought to be extinct",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "The Times of India",
+"date": "Thu, 06 Mar 2025",
+"ts": 1741248000,
+"first_seen": "2026-08-25",
+"link": "https://timesofindia.indiatimes.com/etimes/trending/8-rediscovered-animals-once-thought-to-be-extinct/articleshow/118741350.cms",
+"image": "/rd-img/c1fc83b63e5777ce.jpg",
+"wayback": "",
+"desc": "Recent conservation efforts have led to the rediscovery of eight species previously thought to be extinct, from Wallace's Giant Bee to Voeltzkow's Cha",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
 "title": "A lace bug, last observed in 1917, rediscovered at S\u2019pore Botanic Gardens",
-"species": [
-"Hebius petersii"
-],
+"species": [],
 "species_firm": [],
 "on_list": "",
 "detail": "",
@@ -4091,13 +3961,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "The Straits Times",
-"link": "https://www.straitstimes.com/singapore/environment/like-i-had-seen-a-ghost-rare-snake-re-discovered-in-spore-after-64-years"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -4111,23 +3976,42 @@
 "ts": 1741075200,
 "first_seen": "2026-08-10",
 "link": "https://www.moneycontrol.com/science/8-incredible-species-rediscovered-after-being-lost-for-years-visual-story-2869904.html",
-"image": "/rd-img/519eb5244cf16d44.jpg",
-"wayback": "http://web.archive.org/web/20260817220547/https://au.news.yahoo.com/incredible-phone-footage-leads-to-rediscovery-of-lost-species-after-46-years-070206070.html",
+"image": "",
+"wayback": "",
 "desc": "* I agree to the updated privacy policy and I warrant that I am above 16 years of age",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 3,
+"outlets": 2,
 "also": [
 {
 "publisher": "Moneycontrol",
 "link": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/science/8-incredible-species-rediscovered-after-being-lost-for-years-visual-story-2869904.html"
-},
-{
-"publisher": "Yahoo News Australia",
-"link": "https://au.news.yahoo.com/incredible-phone-footage-leads-to-rediscovery-of-lost-species-after-46-years-070206070.html"
 }
 ],
+"top100": 0
+},
+{
+"title": "\u2018Like I had seen a ghost\u2019: Rare snake rediscovered in S\u2019pore after 64 years",
+"species": [
+"Hebius petersii"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "The Straits Times",
+"date": "Fri, 29 Nov 2024",
+"ts": 1732867200,
+"first_seen": "2026-09-04",
+"link": "https://www.straitstimes.com/singapore/environment/like-i-had-seen-a-ghost-rare-snake-re-discovered-in-spore-after-64-years",
+"image": "/rd-img/ef74eb26a1f221d9.jpg",
+"wayback": "http://web.archive.org/web/20251113232212/https://www.straitstimes.com/singapore/environment/like-i-had-seen-a-ghost-rare-snake-re-discovered-in-spore-after-64-years",
+"desc": "The Peters\u2019 keelback snake was believed to be extinct here. Read more at straitstimes.com. Read more at straitstimes.com.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -4144,6 +4028,31 @@
 "image": "/rd-img/29732d77ec41fab7.jpg",
 "wayback": "",
 "desc": "The pygmy bluetongue lizard, once thought to be extinct, is the focus of a unique conservation effort in the Mid North of South Australia.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "Rediscovery of Swertia wattii , a micro-endemic species of India, after 138 years",
+"species": [
+"Swertia wattii"
+],
+"species_firm": [
+"Swertia wattii"
+],
+"on_list": "",
+"detail": "",
+"publisher": "Cambridge Core",
+"date": "Thu, 24 Oct 2024",
+"ts": 1729753200,
+"first_seen": "2026-08-25",
+"link": "https://www.cambridge.org/core/journals/oryx/article/rediscovery-of-swertia-wattii-a-microendemic-species-of-india-after-138-years/31F20F2949B71130334C97AE6FB5D2E7",
+"image": "",
+"wayback": "",
+"desc": "Rediscovery of Swertia wattii, a micro-endemic species of India, after 138 years - Volume 58 Issue 4",
 "citation": "",
 "kind": "",
 "note": "",
@@ -4249,11 +4158,15 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 4,
+"outlets": 5,
 "also": [
 {
 "publisher": "Discover Wildlife",
 "link": "https://www.discoverwildlife.com/animal-facts/giant-millipede-lost-for-over-a-century-rediscovered-madagascar"
+},
+{
+"publisher": "Miami Herald",
+"link": "https://www.miamiherald.com/living/article314834589.html"
 },
 {
 "publisher": "Good News Network",
@@ -4309,6 +4222,27 @@
 "top100": 0
 },
 {
+"title": "Lost and found: 6 rediscovered species (including the tap-dancing spider)",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "The World Economic Forum",
+"date": "Thu, 06 Jun 2024",
+"ts": 1717657200,
+"first_seen": "2026-08-12",
+"link": "https://www.weforum.org/stories/2024/06/rediscovered-species-biodiversity/",
+"image": "/rd-img/6162925d21d31459.jpg",
+"wayback": "http://web.archive.org/web/20260305211944/https://www.weforum.org/stories/2024/06/rediscovered-species-biodiversity/",
+"desc": "There are more than 2,200 lost species across 160 countries \u2013 and scientists are searching for them. Here are some of the species that have been \u2018refound\u2019.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
 "title": "A tale of two frogs: The tough uphill battle for rediscovered species - news",
 "species": [
 "Atelopus guanujo",
@@ -4321,15 +4255,9 @@
 "Fregetta maoriana",
 "Tragulus versicolor",
 "Ilex sapiiformis",
-"Atelopus longirostris",
-"Cryptochloris wintoni",
-"Zaglossus attenboroughi",
-"Xanthomixis tenebrosa",
-"Nemesia berlandi"
+"Atelopus longirostris"
 ],
-"species_firm": [
-"Ilex sapiiformis"
-],
+"species_firm": [],
 "on_list": "Lost Species",
 "detail": "Amphibian, lost, last seen 1988",
 "publisher": "Conservation news",
@@ -4343,25 +4271,29 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 7,
-"also": [
-{
-"publisher": "euronews",
-"link": "https://www.euronews.com/2023/09/23/nature-surprises-us-scientists-in-brazil-rediscover-tree-thought-extinct-for-nearly-200-ye"
+"outlets": 1,
+"also": [],
+"top100": 0
 },
 {
-"publisher": "Newsweek",
-"link": "https://www.newsweek.com/tree-extinct-discovered-2-centuries-incredible-find-1828749"
-},
-{
-"publisher": "Earth Touch News Network",
-"link": "https://www.earthtouchnews.com/discoveries/discoveries/from-long-nosed-echidnas-to-trapdoor-spiders-here-are-5-species-rediscovered-in-2023"
-},
-{
-"publisher": "Business Insider",
-"link": "https://www.businessinsider.com/rare-pernambuco-holly-tree-rediscovered-after-186-years-2023-9"
-}
-],
+"title": "Meet 2 \u2018Lost\u2019 Species\u2014A Flightless Bird And Gliding Mammal\u2014Rediscovered 50+ Years Later",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Forbes",
+"date": "Thu, 23 May 2024",
+"ts": 1716447600,
+"first_seen": "2026-08-10",
+"link": "https://www.forbes.com/sites/scotttravers/2024/05/23/meet-2-lost-species-a-flightless-bird-and-gliding-mammal-rediscovered-50-years-later/",
+"image": "/rd-img/41c44207087bf3f6.jpg",
+"wayback": "http://web.archive.org/web/20250726201618/https://www.forbes.com/sites/scotttravers/2024/05/23/meet-2-lost-species-a-flightless-bird-and-gliding-mammal-rediscovered-50-years-later/",
+"desc": "The woolly flying squirrel and South Island takahe are two wondrous animals thought to have been lost to the world, then miraculously rediscovered. Here\u2019s their story.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -4407,17 +4339,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 3,
-"also": [
-{
-"publisher": "World Economic Forum",
-"link": "https://www.weforum.org/stories/2024/06/rediscovered-species-biodiversity/"
-},
-{
-"publisher": "The Times of India",
-"link": "https://timesofindia.indiatimes.com/etimes/trending/8-rediscovered-animals-once-thought-to-be-extinct/articleshow/118741350.cms"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -4455,18 +4378,13 @@
 "first_seen": "2026-08-25",
 "link": "https://www.nationalgeographic.com/animals/article/extinct-western-cicada-rediscovered",
 "image": "/rd-img/603ea0458f25bdbc.jpg",
-"wayback": "http://web.archive.org/web/20250726201618/https://www.forbes.com/sites/scotttravers/2024/05/23/meet-2-lost-species-a-flightless-bird-and-gliding-mammal-rediscovered-50-years-later/",
+"wayback": "",
 "desc": "Billions of cicadas will soon flood the eastern U.S. But their western counterparts are relatively lesser known\u2014with one species described as \"the holy grail of western cicada rediscoveries.\"",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Forbes",
-"link": "https://www.forbes.com/sites/scotttravers/2024/05/23/meet-2-lost-species-a-flightless-bird-and-gliding-mammal-rediscovered-50-years-later/"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -4554,33 +4472,51 @@
 "top100": 0
 },
 {
-"title": "Blind mole with hearing superpowers rediscovered for first time since 1936",
+"title": "From long-nosed echidnas to trapdoor spiders, here are 5 species 'rediscovered' in 2023",
+"species": [
+"Cryptochloris wintoni",
+"Zaglossus attenboroughi",
+"Xanthomixis tenebrosa",
+"Nemesia berlandi",
+"Ilex sapiiformis"
+],
+"species_firm": [],
+"on_list": "Lost Species",
+"detail": "Mammal, rediscovered, last seen 1937",
+"publisher": "Earth Touch News Network",
+"date": "Thu, 28 Dec 2023",
+"ts": 1703750400,
+"first_seen": "2026-11-27",
+"link": "https://www.earthtouchnews.com/discoveries/discoveries/from-long-nosed-echidnas-to-trapdoor-spiders-here-are-5-species-rediscovered-in-2023",
+"image": "/rd-img/89135a33f29614aa.jpg",
+"wayback": "http://web.archive.org/web/20251011130955/https://www.earthtouchnews.com/discoveries/discoveries/from-long-nosed-echidnas-to-trapdoor-spiders-here-are-5-species-rediscovered-in-2023/",
+"desc": "The world is full of fascinating species that for several years have eluded scientists. Here's a look at five species that were 'rediscovered' in 2023.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "These 17 Animals Were Extinct \u2014 and Then Rediscovered",
 "species": [],
 "species_firm": [],
 "on_list": "",
 "detail": "",
-"publisher": "StudyFinds",
-"date": "Fri, 08 Dec 2023",
-"ts": 1702022400,
-"first_seen": "2026-09-21",
-"link": "https://studyfinds.com/blind-mole-rediscovered-1936/",
-"image": "/rd-img/f5dd08a8153a934b.jpg",
-"wayback": "http://web.archive.org/web/20260214132638/https://www.2oceansvibe.com/2023/12/07/blind-mole-with-supersonic-hearing-thought-to-be-extinct-since-1936-found-in-south-africa/",
-"desc": "The De Winton\u2019s golden mole, a native of South Africa, has reappeared for the first time in 9 decades. It's the 11th lost species to be rediscovered since the launch of the Search for Lost Species in 2017.",
+"publisher": "24/7 Wall St.",
+"date": "Thu, 07 Dec 2023",
+"ts": 1701936000,
+"first_seen": "2026-08-25",
+"link": "https://247wallst.com/special-report/2023/12/07/these-17-animals-were-extinct-and-then-rediscovered/",
+"image": "/rd-img/48445919987b1ee2.jpg",
+"wayback": "",
+"desc": "Earth\u2019s living species are currently going extinct at a rate hundreds of times higher than the natural baseline rate, largely due to human activities. Scientists have counted about 881 animal species that have gone extinct since 1500. That number rises to 1,47",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 3,
-"also": [
-{
-"publisher": "2oceansvibe News | South African and international news",
-"link": "https://www.2oceansvibe.com/2023/12/07/blind-mole-with-supersonic-hearing-thought-to-be-extinct-since-1936-found-in-south-africa/"
-},
-{
-"publisher": "FOX Weather",
-"link": "https://www.foxweather.com/earth-space/de-wintons-golden-mole-port-nolloths-beach"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -4610,23 +4546,23 @@
 "citation": "",
 "kind": "",
 "note": "GBIF also holds specimens of this species dated 1938, 1949 and 1969, which look like sightings long after the 1937 our lost list carries. They are not. Two of those years are museum registration numbers rather than collection dates, and identification in this genus is unreliable enough that the rediscovery needed DNA to settle it, so a specimen labeled Cryptochloris wintoni in 1969 records that somebody applied the name. The 2021 material sample in GBIF is from the rediscovery work itself.",
-"outlets": 9,
+"outlets": 12,
 "also": [
+{
+"publisher": "euronews",
+"link": "https://www.euronews.com/2023/11/29/more-precious-than-gold-how-a-long-lost-mole-was-rediscovered-with-the-help-of-a-border-co"
+},
+{
+"publisher": "Mail & Guardian",
+"link": "https://mg.co.za/the-green-guardian/2023-12-27-blind-golden-mole-that-swims-through-the-sand-rediscovered-in-sa/"
+},
+{
+"publisher": "euronews",
+"link": "https://www.euronews.com/green/2023/11/29/more-precious-than-gold-how-a-long-lost-mole-was-rediscovered-with-the-help-of-a-border-"
+},
 {
 "publisher": "Metro",
 "link": "https://metro.co.uk/2023/11/30/golden-mole-missing-80-years-rediscovered-south-africa-19906928/"
-},
-{
-"publisher": "The Conversation",
-"link": "https://theconversation.com/golden-mole-that-swims-through-sand-is-rediscovered-in-south-africa-after-86-years-219022"
-},
-{
-"publisher": "Inquirer.net",
-"link": "https://pop.inquirer.net/354458/thought-to-be-extinct-golden-mole-species-rediscovered-in-south-africa-after-86-years"
-},
-{
-"publisher": "Boing Boing",
-"link": "https://boingboing.net/2023/12/12/lost-species-de-wintons-golden-mole-found-after-86-years.html"
 }
 ],
 "top100": 0
@@ -4668,6 +4604,78 @@
 {
 "publisher": "PetaPixel",
 "link": "https://petapixel.com/2023/11/13/egg-laying-mammal-thought-to-be-extinct-rediscovered-on-trail-camera/"
+}
+],
+"top100": 0
+},
+{
+"title": "Saskatchewan Scientists Rediscover Bee Species Last Seen In 1955",
+"species": [
+"Epeoloides pilosulus",
+"Lysimachia ciliata",
+"Macropis nuda"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Government of Saskatchewan",
+"date": "Wed, 27 Sep 2023",
+"ts": 1695798000,
+"first_seen": "2026-09-30",
+"link": "https://www.saskatchewan.ca/government/news-and-media/2023/september/27/saskatchewan-scientists-rediscover-bee-species-last-seen-in-1955",
+"image": "/rd-img/36b2797686eb740c.jpg",
+"wayback": "http://web.archive.org/web/20240630022204/https://www.discoverweyburn.com/articles/long-lost-bee-southern-saskatchewans-rare-rediscovery",
+"desc": "Researchers at the Royal Saskatchewan Museum (RSM) have uncovered a specimen of a rare bee that was last found in the province more than 65 years ago.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 2,
+"also": [
+{
+"publisher": "DiscoverWeyburn",
+"link": "https://discoverweyburn.com/articles/long-lost-bee-southern-saskatchewans-rare-rediscovery"
+}
+],
+"top100": 0
+},
+{
+"title": "'Lost\u2019 Brazilian tree rediscovered after almost 200 years",
+"species": [
+"Ilex sapiiformis"
+],
+"species_firm": [
+"Ilex sapiiformis"
+],
+"on_list": "",
+"detail": "",
+"publisher": "euronews",
+"date": "Fri, 22 Sep 2023",
+"ts": 1695366000,
+"first_seen": "2026-08-10",
+"link": "https://www.euronews.com/2023/09/23/nature-surprises-us-scientists-in-brazil-rediscover-tree-thought-extinct-for-nearly-200-ye",
+"image": "/rd-img/f2c88e4ca006dcb5.jpg",
+"wayback": "http://web.archive.org/web/20260812135000/https://www.euronews.com/2023/09/23/nature-surprises-us-scientists-in-brazil-rediscover-tree-thought-extinct-for-nearly-200-ye",
+"desc": "A species of small holly tree last seen nearly two centuries ago has been rediscovered in Brazil.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 6,
+"also": [
+{
+"publisher": "Business Insider",
+"link": "https://www.businessinsider.com/rare-pernambuco-holly-tree-rediscovered-after-186-years-2023-9"
+},
+{
+"publisher": "Newsweek",
+"link": "https://www.newsweek.com/tree-extinct-discovered-2-centuries-incredible-find-1828749"
+},
+{
+"publisher": "The Cool Down",
+"link": "https://www.thecooldown.com/outdoors/pernambuco-holly-brazil-peru/"
+},
+{
+"publisher": "Wion",
+"link": "https://www.wionews.com/science/scientists-in-brazil-rediscover-tree-deemed-extinct-for-200-years-639074"
 }
 ],
 "top100": 0
@@ -4719,11 +4727,23 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
+"outlets": 5,
 "also": [
 {
 "publisher": "Natural History Museum",
 "link": "https://www.nhm.ac.uk/discover/news/2023/june/australian-lizard-species-rediscovered-following-extinction-fears.html"
+},
+{
+"publisher": "The Cool Down",
+"link": "https://www.thecooldown.com/outdoors/victorian-grassland-earless-dragons-detection-dogs-australia/"
+},
+{
+"publisher": "The Conversation",
+"link": "https://theconversation.com/victoria-has-rediscovered-a-dragon-how-do-we-secure-its-future-208097"
+},
+{
+"publisher": "The Sydney Morning Herald",
+"link": "https://www.smh.com.au/environment/conservation/earless-dragon-rediscovery-like-finding-the-tasmanian-tiger-20230625-p5dj9o.html"
 }
 ],
 "top100": 0
@@ -4745,13 +4765,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "kidsnews.com.au",
-"link": "https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -4807,49 +4822,12 @@
 "link": "https://www.businessinsider.com/papua-new-guinea-bird-lost-to-science-140-years-rediscovered-2022-11"
 },
 {
-"publisher": "The Sydney Morning Herald",
-"link": "https://www.smh.com.au/environment/conservation/earless-dragon-rediscovery-like-finding-the-tasmanian-tiger-20230625-p5dj9o.html"
+"publisher": "Fstoppers",
+"link": "https://fstoppers.com/animal/camera-trap-rediscovered-bird-lost-science-140-years-903809"
 },
 {
 "publisher": "CNN",
 "link": "https://www.cnn.com/2022/11/19/world/black-naped-pheasant-pigeon-scn-trnd"
-}
-],
-"top100": 0
-},
-{
-"title": "Lost and found: how a single clue led to the rediscovery of a crab not seen for 225 years",
-"species": [
-"Afrithelphusa afzelii",
-"Afrithelphusa leonensis"
-],
-"species_firm": [],
-"on_list": "Lost Species",
-"detail": "Crustacean, long-lost, last seen 1796",
-"publisher": "the Guardian",
-"date": "Fri, 18 Nov 2022",
-"ts": 1668758400,
-"first_seen": "2026-08-10",
-"link": "https://www.theguardian.com/environment/2022/nov/17/afzelius-crab-rediscovery-225-years-sierra-leone-aoe",
-"image": "/rd-img/6f4319ae66dc9465.jpg",
-"wayback": "http://web.archive.org/web/20260811133515/https://news.mongabay.com/2021/07/in-sierra-leone-two-colorful-land-crabs-rediscovered-two-new-species-found/",
-"desc": "On a recent expedition to the remote forests of Sierra Leone, West Africa, researchers found two species of crabs new to science and rediscovered two species not seen in more than half a century. For 23 days, Pierre A. Mvogo Ndongo, a researcher from the Unive",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 4,
-"also": [
-{
-"publisher": "Conservation news",
-"link": "https://news.mongabay.com/2021/07/in-sierra-leone-two-colorful-land-crabs-rediscovered-two-new-species-found/"
-},
-{
-"publisher": "Earth.Org",
-"link": "https://earth.org/sierra-leone-land-crabs-rediscovered/"
-},
-{
-"publisher": "Earth.com",
-"link": "https://www.earth.com/news/lost-crab-species-rediscovered-in-sierra-leone/"
 }
 ],
 "top100": 0
@@ -4973,12 +4951,9 @@
 "Asplenium achalense",
 "Channa amphibeus",
 "Meconopsis florindae",
-"Ursus thibetanus",
-"Swertia wattii"
+"Ursus thibetanus"
 ],
-"species_firm": [
-"Swertia wattii"
-],
+"species_firm": [],
 "on_list": "Lost Species",
 "detail": "Fish, rediscovered, last seen 1975",
 "publisher": "Cambridge Core",
@@ -4986,19 +4961,14 @@
 "ts": 1656399600,
 "first_seen": "2026-08-10",
 "link": "https://www.cambridge.org/core/journals/oryx/article/lost-but-not-forgotten-a-new-nomenclature-to-support-a-call-to-rediscover-and-conserve-lost-species/5A148CDB9F0ECB4B11D04BA0D35864B2",
-"image": "/rd-img/811969328faeb7b2.jpg",
+"image": "",
 "wayback": "http://web.archive.org/web/20260811153957/https://www.cambridge.org/core/journals/oryx/article/lost-but-not-forgotten-a-new-nomenclature-to-support-a-call-to-rediscover-and-conserve-lost-species/5A148CDB9F0ECB4B11D04BA0D35864B2",
 "desc": "Lost but not forgotten: a new nomenclature to support a call to rediscover and conserve lost species - Volume 56 Issue 4",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Cambridge Core",
-"link": "https://www.cambridge.org/core/journals/oryx/article/rediscovery-of-swertia-wattii-a-microendemic-species-of-india-after-138-years/31F20F2949B71130334C97AE6FB5D2E7"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -5013,18 +4983,13 @@
 "first_seen": "2026-08-10",
 "link": "https://earth.org/lost-species/",
 "image": "/rd-img/95bc01620f485114.jpg",
-"wayback": "http://web.archive.org/web/20260812034807/https://www.miamiherald.com/living/article314834589.html",
+"wayback": "",
 "desc": "Is a species truly extinct or would they be better described as \u201clost\u201d? And how would we define a \u201clost species\u201d and go about rediscovering them?",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Miami Herald",
-"link": "https://www.miamiherald.com/living/article314834589.html"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -5120,7 +5085,7 @@
 "ts": 1647586800,
 "first_seen": "2026-08-25",
 "link": "https://www.cambridge.org/core/journals/oryx/article/narrowly-endemic-species-of-begoniaceae-rediscovery-distribution-and-conservation-of-begonia-jocelinoi/36DC6DFD04D4B806FB209B768A7A85E3",
-"image": "/rd-img/811969328faeb7b2.jpg",
+"image": "",
 "wayback": "",
 "desc": "A narrowly endemic species of Begoniaceae: rediscovery, distribution and conservation of Begonia jocelinoi - Volume 56 Issue 6",
 "citation": "",
@@ -5152,6 +5117,48 @@
 "top100": 0
 },
 {
+"title": "\u2018Most Wanted\u2019 list leads to rediscovered species. Conservation group sets its sights on finding 8 more.",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "The Washington Post",
+"date": "Mon, 14 Feb 2022",
+"ts": 1644825600,
+"first_seen": "2026-08-10",
+"link": "https://www.washingtonpost.com/kidspost/2022/02/14/most-wanted-lost-species/",
+"image": "",
+"wayback": "http://web.archive.org/web/20260811154530/https://www.washingtonpost.com/kidspost/2022/02/14/most-wanted-lost-species/",
+"desc": "",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "Azure-tailed lizard species rediscovered on Hawai\u02bbi Island",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "University of Hawai\u02bbi System News",
+"date": "Tue, 07 Dec 2021",
+"ts": 1638864000,
+"first_seen": "2026-10-20",
+"link": "https://www.hawaii.edu/news/2021/12/07/blue-tailed-lizard-rediscovered/",
+"image": "/rd-img/8f44a61d328a0caf.jpg",
+"wayback": "",
+"desc": "William Mautz confirmed a population of the once commonly found lizard exists along the H\u0101m\u0101kua Coast.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
 "title": "Mist netting bias, species accumulation curves, and the rediscovery of two bats on Montserrat (Lesser Antilles)",
 "species": [],
 "species_firm": [],
@@ -5165,6 +5172,27 @@
 "image": "/rd-img/ab1fe27353cdae6f.jpg",
 "wayback": "",
 "desc": "Acta Chiropterologica, published by the Museum and Institute of Zoology, is devoted solely to the study and discussion of bats.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "The \u2018most wanted\u2019 species rediscovered in the wild",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "cnn.com",
+"date": "Fri, 27 Aug 2021",
+"ts": 1630047600,
+"first_seen": "2026-08-10",
+"link": "https://www.cnn.com/2021/08/27/world/gallery/rewild-search-for-lost-species-c2e-spc-intl",
+"image": "/rd-img/60bdcd72db7dea00.jpg",
+"wayback": "http://web.archive.org/web/20260811154743/https://www.cnn.com/2021/08/27/world/gallery/rewild-search-for-lost-species-c2e-spc-intl",
+"desc": "These are some of the species that have been rediscovered on conservation group Re:wild\u2019s top 25 \u2018Most Wanted Lost Species\u2019 list.",
 "citation": "",
 "kind": "",
 "note": "",
@@ -5196,19 +5224,52 @@
 "top100": 0
 },
 {
+"title": "In Sierra Leone, two colorful land crabs rediscovered, two new species found - news",
+"species": [
+"Afrithelphusa afzelii",
+"Afrithelphusa leonensis"
+],
+"species_firm": [],
+"on_list": "Lost Species",
+"detail": "Crustacean, long-lost, last seen 1796",
+"publisher": "Conservation news",
+"date": "Fri, 30 Jul 2021",
+"ts": 1627628400,
+"first_seen": "2026-08-10",
+"link": "https://news.mongabay.com/2021/07/in-sierra-leone-two-colorful-land-crabs-rediscovered-two-new-species-found/",
+"image": "/rd-img/6f4319ae66dc9465.jpg",
+"wayback": "http://web.archive.org/web/20260811133515/https://news.mongabay.com/2021/07/in-sierra-leone-two-colorful-land-crabs-rediscovered-two-new-species-found/",
+"desc": "On a recent expedition to the remote forests of Sierra Leone, West Africa, researchers found two species of crabs new to science and rediscovered two species not seen in more than half a century. For 23 days, Pierre A. Mvogo Ndongo, a researcher from the Unive",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 4,
+"also": [
+{
+"publisher": "the Guardian",
+"link": "https://www.theguardian.com/environment/2022/nov/17/afzelius-crab-rediscovery-225-years-sierra-leone-aoe"
+},
+{
+"publisher": "Earth.Org",
+"link": "https://earth.org/sierra-leone-land-crabs-rediscovered/"
+},
+{
+"publisher": "Earth.com",
+"link": "https://www.earth.com/news/lost-crab-species-rediscovered-in-sierra-leone/"
+}
+],
+"top100": 0
+},
+{
 "title": "\u201cExtinct\u201d for 112 Years: Gal\u00e1pagos Giant Tortoise Rediscovery Confirmed",
 "species": [
-"Chelonoidis phantasticus",
-"Varanus douarrha",
-"Furcifer voeltzkowi",
-"Hylaeus lactiferus",
-"Tragulus versicolor"
+"Chelonoidis phantasticus"
 ],
 "species_firm": [
 "Chelonoidis phantasticus"
 ],
-"on_list": "Black List (Data Deficient)",
-"detail": "tier 1",
+"on_list": "",
+"detail": "",
 "publisher": "Gal\u00e1pagos Conservancy",
 "date": "Tue, 25 May 2021",
 "ts": 1621926000,
@@ -5220,15 +5281,11 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 3,
+"outlets": 2,
 "also": [
 {
 "publisher": "Earth.Org",
 "link": "https://earth.org/galapagos-giant-tortoise-rediscovery-confirmed/"
-},
-{
-"publisher": "Inverse",
-"link": "https://www.inverse.com/science/animals-lost-then-found-by-scientists/amp"
 }
 ],
 "top100": 0
@@ -5277,13 +5334,35 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
+"outlets": 1,
+"also": [],
+"top100": 0
+},
 {
-"publisher": "24/7 Wall St.",
-"link": "https://247wallst.com/special-report/2023/12/07/these-17-animals-were-extinct-and-then-rediscovered/"
-}
+"title": "'Zombie' species: 7 'extinct' animals rediscovered by science",
+"species": [
+"Varanus douarrha",
+"Furcifer voeltzkowi",
+"Hylaeus lactiferus",
+"Chelonoidis phantasticus",
+"Tragulus versicolor"
 ],
+"species_firm": [],
+"on_list": "Black List (Data Deficient)",
+"detail": "tier 1",
+"publisher": "Inverse",
+"date": "Thu, 11 Mar 2021",
+"ts": 1615449600,
+"first_seen": "2026-09-05",
+"link": "https://www.inverse.com/science/animals-lost-then-found-by-scientists/amp",
+"image": "/rd-img/222db3bfe344a179.jpg",
+"wayback": "",
+"desc": "Recent findings of animals that were previously thought extinct have delighted scientists and conservationists.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -5418,6 +5497,48 @@
 "top100": 0
 },
 {
+"title": "Hope from \u2018extinct\u2019 species rediscovered",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "kidsnews.com.au",
+"date": "Tue, 15 Dec 2020",
+"ts": 1608019200,
+"first_seen": "2026-08-10",
+"link": "https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435",
+"image": "",
+"wayback": "http://web.archive.org/web/20231104172858/https://www.kidsnews.com.au/animals/hope-from-extinct-species-rediscovered/news-story/f8b7fbbff0c74077392ad9aee0e45435",
+"desc": "",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "What It Is Like to Rediscover a Lost Species of Shark",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "InsideHook",
+"date": "Mon, 30 Nov 2020",
+"ts": 1606723200,
+"first_seen": "2026-08-10",
+"link": "https://www.insidehook.com/culture/what-its-like-to-rediscover-lost-shark-forrest-galante",
+"image": "/rd-img/7be05e2a1b68709e.jpg",
+"wayback": "http://web.archive.org/web/20260811154628/https://www.insidehook.com/culture/what-its-like-to-rediscover-lost-shark-forrest-galante",
+"desc": "Forrest Galante tells InsideHook about finding the lost flapnosed houndshark",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
 "title": "Lost species of chameleon rediscovered by scientists",
 "species": [
 "Furcifer voeltzkowi"
@@ -5449,7 +5570,9 @@
 },
 {
 "title": "Tiny Elephant Shrew Resurfaces After More Than 50 Years On Lost Species List",
-"species": [],
+"species": [
+"Homo antecessor"
+],
 "species_firm": [],
 "on_list": "",
 "detail": "",
@@ -5464,34 +5587,25 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
+"outlets": 11,
 "also": [
 {
-"publisher": "ScienceAlert",
-"link": "https://www.sciencealert.com/long-lost-elephant-shrew-has-been-rediscovered-in-africa"
-}
-],
-"top100": 0
+"publisher": "bbc.com",
+"link": "https://www.bbc.com/news/science-environment-53820395"
 },
 {
-"title": "Finding an elephant shrew thought extinct is just one of many exciting species rediscoveries",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "The i Paper",
-"date": "Fri, 21 Aug 2020",
-"ts": 1597993200,
-"first_seen": "2026-12-25",
-"link": "https://inews.co.uk/news/environment/finding-elephant-shrew-lost-species-rediscovery-583728",
-"image": "/rd-img/f9f965c69a6330da.jpg",
-"wayback": "http://web.archive.org/web/20210418151659/https://inews.co.uk/news/environment/finding-elephant-shrew-lost-species-rediscovery-583728",
-"desc": "Public euphoric at discovery which provides vital escape from pessimism and claustrophobia of Covid-19",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
+"publisher": "the Guardian",
+"link": "https://www.theguardian.com/environment/2020/aug/18/tiny-elephant-shrew-species-missing-for-50-years-rediscovered"
+},
+{
+"publisher": "Conservation news",
+"link": "https://news.mongabay.com/2020/08/elephant-shrew-lost-to-science-for-52-years-is-rediscovered-in-africa/"
+},
+{
+"publisher": "Duke Today",
+"link": "https://today.duke.edu/2020/08/lost-species-african-mammal-rediscovered-duke-researcher"
+}
+],
 "top100": 0
 },
 {
@@ -5508,109 +5622,6 @@
 "image": "/rd-img/72cab1b400b34489.jpg",
 "wayback": "http://web.archive.org/web/20260811154652/https://www.goodnewsnetwork.org/gwc-charity-has-rediscovered-5-amazing-animals/",
 "desc": "Over two years, the charity Global Wildlife Conservation helped rediscover five species 'lost to science' on their 25 Most Wanted List.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "Scientists Rediscover Long-Lost Species of Mammal: Somali Sengi",
-"species": [
-"Homo antecessor"
-],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Sci.News: Breaking Science News",
-"date": "Thu, 20 Aug 2020",
-"ts": 1597906800,
-"first_seen": "2026-08-12",
-"link": "https://www.sci.news/biology/somali-sengi-08764.html",
-"image": "/rd-img/cd9b6dc6df379280.jpg",
-"wayback": "",
-"desc": "A team of researchers from the United States and the Republic of Djibouti has rediscovered the elusive Somali sengi (\u2018Elephantulus\u2019 revoilii) over 50 years after it was last recorded.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "Tiny Elephant Shrews Have Been Rediscovered In Africa After Being Classed As A \u2018Lost Species\u2019 For The Last 50 Years",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Bored Panda",
-"date": "Thu, 20 Aug 2020",
-"ts": 1597906800,
-"first_seen": "2026-09-04",
-"link": "https://www.boredpanda.com/elephant-shrew-rediscovered-animal-lost-species-africa/",
-"image": "/rd-img/9add278bd2e28868.jpg",
-"wayback": "http://web.archive.org/web/20260124060902/https://www.boredpanda.com/elephant-shrew-rediscovered-animal-lost-species-africa/",
-"desc": "It might sound shocking, but 2020 hasn",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 1,
-"also": [],
-"top100": 0
-},
-{
-"title": "Elephant shrew rediscovered in Africa after 50 years",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "bbc.com",
-"date": "Tue, 18 Aug 2020",
-"ts": 1597734000,
-"first_seen": "2026-08-10",
-"link": "https://www.bbc.com/news/science-environment-53820395",
-"image": "/rd-img/516a1c32c637d13b.jpg",
-"wayback": "http://web.archive.org/web/20260812125638/https://www.bbc.com/news/science-environment-53820395",
-"desc": "The last scientific record of the \"lost species\" of elephant shrew was in the 1970s.",
-"citation": "",
-"kind": "",
-"note": "",
-"outlets": 5,
-"also": [
-{
-"publisher": "the Guardian",
-"link": "https://www.theguardian.com/environment/2020/aug/18/tiny-elephant-shrew-species-missing-for-50-years-rediscovered"
-},
-{
-"publisher": "Conservation news",
-"link": "https://news.mongabay.com/2020/08/elephant-shrew-lost-to-science-for-52-years-is-rediscovered-in-africa/"
-},
-{
-"publisher": "Discover Wildlife",
-"link": "https://www.discoverwildlife.com/news/a-sengi-species-lost-for-half-a-century-has-been-rediscovered-in-a-surprising-location"
-},
-{
-"publisher": "Global News",
-"link": "https://globalnews.ca/news/7285974/somali-sengi-elephant-shrew-lost-species/"
-}
-],
-"top100": 0
-},
-{
-"title": "Lost Species of African Mammal Rediscovered by Duke Researcher",
-"species": [],
-"species_firm": [],
-"on_list": "",
-"detail": "",
-"publisher": "Duke Today",
-"date": "Mon, 17 Aug 2020",
-"ts": 1597647600,
-"first_seen": "2026-08-10",
-"link": "https://today.duke.edu/2020/08/lost-species-african-mammal-rediscovered-duke-researcher",
-"image": "/rd-img/6c6d4a1b880bbdf0.jpg",
-"wayback": "http://web.archive.org/web/20260811154604/https://today.duke.edu/2020/08/lost-species-african-mammal-rediscovered-duke-researcher",
-"desc": "The Somali Sengi, also called the Somali Elephant-shrew, is a mouse-size African mammal with a long and flexible nose that it waggles to and fro. In fact, it is a close relative of other trunk-nosed creatures like aardvarks, elephants, and manatees.",
 "citation": "",
 "kind": "",
 "note": "",
@@ -5743,7 +5754,11 @@
 },
 {
 "title": "Extinct species rediscovered in Winterhoek mountains, South Africa, after 200 years",
-"species": [],
+"species": [
+"Psoralea cataracta",
+"Polhillia ignota",
+"Aspalathus cordicarpa"
+],
 "species_firm": [],
 "on_list": "",
 "detail": "",
@@ -5753,13 +5768,22 @@
 "first_seen": "2026-11-01",
 "link": "https://phys.org/news/2019-11-extinct-species-rediscovered-winterhoek-mountains.html",
 "image": "/rd-img/6f4427f2a0525e62.jpg",
-"wayback": "",
+"wayback": "http://web.archive.org/web/20251018175425/https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/",
 "desc": "One of the first recorded species to have been lost to forestry and agriculture in the Western Cape in the 1800s, a type of fountain bush from the pea family that used to grow next to mountain streams in the Tulbagh region, have been rediscovered.",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 1,
-"also": [],
+"outlets": 3,
+"also": [
+{
+"publisher": "SciTechDaily",
+"link": "https://scitechdaily.com/meet-the-extinct-species-that-was-just-rediscovered-after-200-years/"
+},
+{
+"publisher": "news.uct.ac.za",
+"link": "https://www.news.uct.ac.za/article/-2019-11-15-extinct-plant-rediscovered-after-200-years"
+}
+],
 "top100": 0
 },
 {
@@ -5786,12 +5810,7 @@
 {
 "title": "Rediscovering a \u2018lost\u2019 species",
 "species": [
-"Keyacris scurra",
-"Oreobates zongoensis",
-"Euptychoides fida",
-"Pearcea hispidissima",
-"Stromanthe angustifolia",
-"Alzatea verticillata"
+"Keyacris scurra"
 ],
 "species_firm": [],
 "on_list": "",
@@ -5807,17 +5826,8 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 3,
-"also": [
-{
-"publisher": "News24",
-"link": "https://www.news24.com/business/climate-future/environment/opinion-rediscovering-lost-species-and-why-it-matters-20250601-0864"
-},
-{
-"publisher": "Conservation International",
-"link": "https://www.conservation.org/research/rediscovering-lost-species-in-the-heart-of-bolivias-cloud-forest"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -5872,6 +5882,31 @@
 "top100": 0
 },
 {
+"title": "Missing frog rediscovered on the New England Tablelands of NSW after more than 40 years",
+"species": [
+"Ranoidea booroolongensis",
+"Ranoidea piperata",
+"Batrachochytrium dendrobatidis"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "The Australian Museum",
+"date": "Mon, 07 Jan 2019",
+"ts": 1546848000,
+"first_seen": "2026-09-06",
+"link": "https://australian.museum/blog/amri-news/frog-rediscovered-booroolong/",
+"image": "/rd-img/bfcda9875ea4ab1d.jpg",
+"wayback": "http://web.archive.org/web/20260510142042/https://australian.museum/blog/amri-news/frog-rediscovered-booroolong/",
+"desc": "Surveying for the Peppered Tree Frog, we rediscovered the Endangered Booroolong Frog on the Northern Tablelands of NSW.",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
 "title": "Lost and found: telling the stories of rediscovered species",
 "species": [],
 "species_firm": [],
@@ -5885,6 +5920,27 @@
 "image": "/rd-img/a5b9966572d65cda.jpg",
 "wayback": "",
 "desc": "Reporting on nature is often about extinction, decline and loss. But this isn\u2019t the full picture. The Lost and Found project brings to life tales of rediscovered species once thought gone forever. The determination and passion of conservationists has led them ",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
+"title": "15 Previously Extinct Animals Who Were Rediscovered",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "WorldAtlas",
+"date": "Fri, 18 May 2018",
+"ts": 1526626800,
+"first_seen": "2026-08-25",
+"link": "https://www.worldatlas.com/articles/15-extinct-animals-found-again.html",
+"image": "/rd-img/afe2b65b986a1667.jpg",
+"wayback": "",
+"desc": "The Albany Adder snake joins the list of thought-to-be-extinct species that were rediscovered.",
 "citation": "",
 "kind": "",
 "note": "",
@@ -5955,31 +6011,23 @@
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 4,
+"outlets": 3,
 "also": [
-{
-"publisher": "Live Science",
-"link": "https://www.livescience.com/60826-lost-salamander-rediscovered.html"
-},
-{
-"publisher": "A-Z Animals",
-"link": "https://a-z-animals.com/articles/rediscovered-in-2014-this-salamanders-habitat-was-almost-lost-to-coffee/"
-},
 {
 "publisher": "Animals",
 "link": "https://www.nationalgeographic.com/animals/article/salamanders-extinct-species-rediscovery-guatemala"
+},
+{
+"publisher": "Live Science",
+"link": "https://www.livescience.com/60826-lost-salamander-rediscovered.html"
 }
 ],
 "top100": 0
 },
 {
 "title": "Identification of Genetically Important Individuals of the Rediscovered Floreana Gal\u00e1pagos Giant Tortoise (Chelonoidis elephantopus) Provides Founders for Species Restoration Program | Scientific Reports",
-"species": [
-"Typhlocaris lethaea"
-],
-"species_firm": [
-"Typhlocaris lethaea"
-],
+"species": [],
+"species_firm": [],
 "on_list": "",
 "detail": "",
 "publisher": "Nature",
@@ -5987,19 +6035,14 @@
 "ts": 1505286000,
 "first_seen": "2026-08-25",
 "link": "https://www.nature.com/articles/s41598-017-11516-2",
-"image": "/rd-img/bb616e66811e5fb7.jpg",
+"image": "",
 "wayback": "",
-"desc": "Benghazi \u2013 A scientific report published by the British website \"Bio Engineering\" announced the rediscovery of a rare blind cave shrimp, Typhlocaris lethaea, in",
+"desc": "",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Libya Update News",
-"link": "https://libyaupdate.com/scientific-report-blind-shrimp-rediscovered-in-benghazi-caves-after-a-century-warnings-issued-over-its-habitat/"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -6097,13 +6140,8 @@
 "citation": "Trageser, S.J., Wiscovitch, A. & Foon, J.K. (2018) Discovery of Myxostoma petiverianum Wood, 1828 on Hon Cau, Vietnam. The Festivus 50(2): 110-113.",
 "kind": "citizen science",
 "note": "Found in a photograph, not in the field: identified from an iNaturalist post more than a year after it was taken. Found first, published fourth \u2014 the observation predates every other recent record of the species by two years or more, which is why the paper reads as a locality record rather than a rediscovery.",
-"outlets": 2,
-"also": [
-{
-"publisher": "The West Australian",
-"link": "https://thewest.com.au/technology/science/citizen-science-app-leads-to-rediscovery-of-extinct-species--c-21344775"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -6130,33 +6168,24 @@
 "top100": 0
 },
 {
-"title": "The smoothtooth blacktip shark and four other species rediscovered in markets - news",
-"species": [
-"Carcharhinus leiodon"
-],
-"species_firm": [
-"Carcharhinus leiodon"
-],
+"title": "Thought wiped out by climate change, \u2018extinct\u2019 snail rediscovered in Seychelles - news",
+"species": [],
+"species_firm": [],
 "on_list": "",
 "detail": "",
 "publisher": "Conservation news",
 "date": "Sat, 16 Apr 2016",
-"ts": 1460831863,
-"first_seen": "2026-08-25",
-"link": "https://news.mongabay.com/2014/01/the-smoothtooth-blacktip-shark-and-four-other-species-rediscovered-in-markets/",
-"image": "/rd-img/41685c90568d0751.jpg",
-"wayback": "",
-"desc": "Scientific American magazine recently ran an article on the rediscovery of the smoothtooth blacktip shark (Carcharhinus leiodon) in a Kuwaiti fish market. Believed extinct for over 100 years, the smoothtooth had not been seen since the naturalist Wilhelm Hein ",
+"ts": 1460796961,
+"first_seen": "2026-10-30",
+"link": "https://news.mongabay.com/2014/09/thought-wiped-out-by-climate-change-extinct-snail-rediscovered-in-seychelles/",
+"image": "",
+"wayback": "http://web.archive.org/web/20260307054847/https://news.mongabay.com/2014/09/thought-wiped-out-by-climate-change-extinct-snail-rediscovered-in-seychelles/",
+"desc": "Discovery offers \u2018incredible second chance\u2019 at species protection Once plentiful on a tiny coral atoll in the Indian Ocean, the Aldabra banded snail (Rachistia aldabrae) was declared extinct in 1997 as one of the world\u2019s first recorded direct casualties of cli",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 2,
-"also": [
-{
-"publisher": "Phys.org",
-"link": "https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html"
-}
-],
+"outlets": 1,
+"also": [],
 "top100": 0
 },
 {
@@ -6236,6 +6265,30 @@
 "top100": 0
 },
 {
+"title": "\u2018Lost\u2019 bat species rediscovered after 120 years in the wilderness",
+"species": [
+"Nyctophilus microdon",
+"Pharotis imogene"
+],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "The Conversation",
+"date": "Fri, 30 May 2014",
+"ts": 1401433200,
+"first_seen": "2026-08-25",
+"link": "https://theconversation.com/lost-bat-species-rediscovered-after-120-years-in-the-wilderness-26062",
+"image": "/rd-img/e0ff05d1cfaf990e.jpg",
+"wayback": "",
+"desc": "More than a century after it was \u201clost\u201d, the New Guinea big-eared bat has been discovered by Queensland researchers working in Papua New Guinea\u2019s forests. The critically endangered bat was thought to be\u2026",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 1,
+"also": [],
+"top100": 0
+},
+{
 "title": "Clarion Nightsnake: Herpetologists Rediscover Long-Lost Species",
 "species": [
 "Hypsiglena unaocularus"
@@ -6300,6 +6353,32 @@
 "image": "/rd-img/b00ccf0596843b50.jpg",
 "wayback": "",
 "desc": "Scientists from the IUCN",
+"citation": "",
+"kind": "",
+"note": "",
+"outlets": 2,
+"also": [
+{
+"publisher": "Conservation news",
+"link": "https://news.mongabay.com/2010/09/photos-lost-amphibian-search-makes-good-three-extinct-species-rediscovered/"
+}
+],
+"top100": 0
+},
+{
+"title": "Photo: Lemur species rediscovered after 100 years - news",
+"species": [],
+"species_firm": [],
+"on_list": "",
+"detail": "",
+"publisher": "Conservation news",
+"date": "Fri, 09 Apr 2010",
+"ts": 1270796400,
+"first_seen": "2026-10-24",
+"link": "https://news.mongabay.com/2010/04/photo-lemur-species-rediscovered-after-100-years/",
+"image": "",
+"wayback": "http://web.archive.org/web/20260124112442/https://news.mongabay.com/2010/04/photo-lemur-species-rediscovered-after-100-years/",
+"desc": "A species of lemur has been rediscovered more than a century after it was last spotted, report researchers from McGill University, the German Primate Centre in G\u00f6ttingen Germany, the University of Antananarivo in Madagascar, and the University of Massachusetts",
 "citation": "",
 "kind": "",
 "note": "",
