@@ -1,5 +1,5 @@
 {
-"built_from": "lost_map.json sha256:84c63ab08532; 1985 species",
+"built_from": "lost_map.json sha256:2e212c9ac2a8; 1985 species",
 "notes": {
 "rule": "A species counts in every country of its range. Territories with their own ISO code (Puerto Rico, Reunion, Guadeloupe...) are keyed under that code only; Hawaii is under USA and the Azores under PRT.",
 "groups": "groups[] counts long-lost, lost and undated rows; rediscovered rows are listed but not counted there.",
@@ -1244,9 +1244,9 @@
 "BOL": {
 "name": "Bolivia",
 "long_lost_n": 3,
-"lost_n": 6,
+"lost_n": 5,
 "undated_n": 0,
-"rediscovered_n": 1,
+"rediscovered_n": 2,
 "species": [
 {
 "sp": "Allobates mcdiarmidi",
@@ -1264,7 +1264,7 @@
 "name": "",
 "group": "Fish",
 "group_label": "Fish",
-"cls": "lost",
+"cls": "rediscovered",
 "last": 2003,
 "prec": "year",
 "last_text": "2003",
@@ -1367,10 +1367,6 @@
 {
 "group": "Reptiles",
 "n": 2
-},
-{
-"group": "Fish",
-"n": 1
 }
 ]
 },
@@ -12658,8 +12654,8 @@
 },
 "KEN": {
 "name": "Kenya",
-"long_lost_n": 6,
-"lost_n": 14,
+"long_lost_n": 5,
+"lost_n": 15,
 "undated_n": 1,
 "rediscovered_n": 2,
 "species": [
@@ -12910,10 +12906,10 @@
 "name": "",
 "group": "Gastropod molluscs (snails and slugs)",
 "group_label": "Snails and slugs",
-"cls": "long-lost",
-"last": 1915,
+"cls": "lost",
+"last": 1995,
 "prec": "year",
-"last_text": "1915",
+"last_text": "1995",
 "page": "zingis-radiolata"
 }
 ],
@@ -19209,9 +19205,9 @@
 "PNG": {
 "name": "Papua New Guinea",
 "long_lost_n": 18,
-"lost_n": 16,
+"lost_n": 15,
 "undated_n": 1,
-"rediscovered_n": 1,
+"rediscovered_n": 2,
 "species": [
 {
 "sp": "Biroella rammei",
@@ -19317,7 +19313,7 @@
 "name": "Spinach River Pipefish",
 "group": "Fish",
 "group_label": "Fish",
-"cls": "lost",
+"cls": "rediscovered",
 "last": 1982,
 "prec": "year",
 "last_text": "1982",
@@ -19621,7 +19617,7 @@
 },
 {
 "group": "Fish",
-"n": 3
+"n": 2
 },
 {
 "group": "Mammals",
@@ -21326,17 +21322,17 @@
 },
 "SLE": {
 "name": "Sierra Leone",
-"long_lost_n": 3,
+"long_lost_n": 1,
 "lost_n": 0,
 "undated_n": 0,
-"rediscovered_n": 0,
+"rediscovered_n": 2,
 "species": [
 {
 "sp": "Afrithelphusa afzelii",
 "name": "Afzeli's Crab",
 "group": "Crustacean",
 "group_label": "Crustaceans",
-"cls": "long-lost",
+"cls": "rediscovered",
 "last": 1796,
 "prec": "year",
 "last_text": "1796",
@@ -21347,7 +21343,7 @@
 "name": "Sierra Leone Crab",
 "group": "Crustacean",
 "group_label": "Crustaceans",
-"cls": "long-lost",
+"cls": "rediscovered",
 "last": 1955,
 "prec": "year",
 "last_text": "1955",
@@ -21366,10 +21362,6 @@
 }
 ],
 "groups": [
-{
-"group": "Crustaceans",
-"n": 2
-},
 {
 "group": "Reptiles",
 "n": 1
@@ -22130,10 +22122,10 @@
 },
 "THA": {
 "name": "Thailand",
-"long_lost_n": 4,
-"lost_n": 6,
+"long_lost_n": 3,
+"lost_n": 5,
 "undated_n": 5,
-"rediscovered_n": 7,
+"rediscovered_n": 9,
 "species": [
 {
 "sp": "Ambastaia sidthimunki",
@@ -22206,7 +22198,7 @@
 "name": "Alfred's Blind Skink",
 "group": "Reptile",
 "group_label": "Reptiles",
-"cls": "long-lost",
+"cls": "rediscovered",
 "last": 1961,
 "prec": "year",
 "last_text": "1961",
@@ -22217,7 +22209,7 @@
 "name": "Somsak’s Dibamid Lizard",
 "group": "Reptile",
 "group_label": "Reptiles",
-"cls": "lost",
+"cls": "rediscovered",
 "last": 1995,
 "prec": "year",
 "last_text": "1995",
@@ -22381,7 +22373,7 @@
 "groups": [
 {
 "group": "Reptiles",
-"n": 9
+"n": 7
 },
 {
 "group": "Amphibians",

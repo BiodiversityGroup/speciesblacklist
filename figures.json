@@ -527,18 +527,18 @@
    "src": "lost-species.json: rows not marked found again, floored to hundreds"
   },
   "lost_still_invert_and_plant": {
-   "t": "670",
-   "v": 670,
+   "t": "668",
+   "v": 668,
    "src": "lost-species.json: invertebrates and plants not marked found again"
   },
   "lost_still_n": {
-   "t": "1,695",
-   "v": 1695,
+   "t": "1,689",
+   "v": 1689,
    "src": "lost-species.json: rows not marked found again"
   },
   "lost_still_not_flagged_pe": {
-   "t": "1,007",
-   "v": 1007,
+   "t": "1,003",
+   "v": 1003,
    "src": "lost-species.json: rows not marked found again whose Red List category is not CR(PE), CR(PEW), EX or EW"
   },
   "lost_total": {
