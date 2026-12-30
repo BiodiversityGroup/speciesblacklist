@@ -1,5 +1,5 @@
 {
-"built": "2026-12-29",
+"built": "2026-12-30",
 "counts": {
 "stories": 238,
 "raw_items": 618,
@@ -917,7 +917,7 @@
 "Dibamus somsaki"
 ],
 "on_list": "Lost Species",
-"detail": "Reptile, long-lost, last seen 1961",
+"detail": "Reptile, rediscovered, last seen 1961",
 "publisher": "Zootaxa",
 "date": "Mon, 07 Sep 2026",
 "ts": 1788696000,
@@ -1044,7 +1044,7 @@
 "Microphis spinachioides"
 ],
 "on_list": "Lost Species",
-"detail": "Fish, lost, last seen 1982",
+"detail": "Fish, rediscovered, last seen 1982",
 "publisher": "Conservation news",
 "date": "Mon, 24 Aug 2026",
 "ts": 1787593018,
@@ -2886,7 +2886,7 @@
 "Cynopoecilus melanotaenia"
 ],
 "on_list": "Lost Species",
-"detail": "Fish, lost, last seen 2003",
+"detail": "Fish, rediscovered, last seen 2003",
 "publisher": "Phys.org",
 "date": "Fri, 14 Nov 2025",
 "ts": 1763107200,
@@ -5233,7 +5233,7 @@
 ],
 "species_firm": [],
 "on_list": "Lost Species",
-"detail": "Crustacean, long-lost, last seen 1796",
+"detail": "Crustacean, rediscovered, last seen 1796",
 "publisher": "Conservation news",
 "date": "Fri, 30 Jul 2021",
 "ts": 1627628400,
