@@ -1,8 +1,8 @@
 {
-"built": "2026-12-30",
+"built": "2026-12-31",
 "counts": {
 "stories": 238,
-"raw_items": 618,
+"raw_items": 619,
 "with_species": 141,
 "distinct_species": 275,
 "distinct_species_firm": 61,
@@ -18,7 +18,7 @@
 "newest": "Sat, 26 Dec 2026",
 "tracked_names": 7993,
 "image_local": 214,
-"archived": 143,
+"archived": 144,
 "expected_finds": 1,
 "expected_species": [
 "Nilopegamys plumbeus"
@@ -5472,12 +5472,12 @@
 "first_seen": "2026-08-16",
 "link": "https://www.kolotv.com/2020/12/28/20-new-species-found-and-long-lost-species-rediscovered-in-bolivian-andes/",
 "image": "/rd-img/ecb9aa0ea44cabaa.jpg",
-"wayback": "",
+"wayback": "http://web.archive.org/web/20201228174203/https://www.wdtv.com/2020/12/28/20-new-species-found-and-long-lost-species-rediscovered-in-bolivian-andes/",
 "desc": "Among the discoveries: new butterfly and orchid species, the mountain fer-de-lance viper, Bolivian flag snake and Lilliputian frog, which is just 1 centimeter long.",
 "citation": "",
 "kind": "",
 "note": "",
-"outlets": 5,
+"outlets": 6,
 "also": [
 {
 "publisher": "https://www.wymt.com",
@@ -5492,8 +5492,8 @@
 "link": "https://www.kwtx.com/2020/12/28/20-new-species-found-and-long-lost-species-rediscovered-in-bolivian-andes/"
 },
 {
-"publisher": "The World Economic Forum",
-"link": "https://www.weforum.org/stories/nature-and-biodiversity/scientists-biodviersity-new-rediscovered-andes/"
+"publisher": "https://www.wdtv.com",
+"link": "https://www.wdtv.com/2020/12/28/20-new-species-found-and-long-lost-species-rediscovered-in-bolivian-andes/"
 }
 ],
 "top100": 0
