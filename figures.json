@@ -38,7 +38,7 @@
   },
   "cnc_mammal_fish_x": {
    "t": "7x",
-   "v": 6.627985,
+   "v": 6.628526,
    "src": "C&C figures.json bc_mammal_fish_x: named money per mammal species over per ray-finned fish species, the default year"
   },
   "cnc_named_by_orgs": {
@@ -943,7 +943,7 @@
   },
   "red_list_cents_per_100usd": {
    "t": "3",
-   "v": 3.3301144005742205,
+   "v": 3.3276037859377356,
    "src": "Red List budget $5M a year (literature, the tile beside it) / C&C figures.json us_revenue_2022_usd_b, per $100, in cents"
   },
   "redlist_accessed_nb": {
@@ -1133,17 +1133,17 @@
   },
   "us_conservation_revenue_2022_busd": {
    "t": "15",
-   "v": 15.014499199,
+   "v": 15.025827357,
    "src": "C&C figures.json us_revenue_2022_usd_b (CnC_root_long.csv, 2022 Revenue rows with an EIN, summed)"
   },
   "us_gifts_2022_busd": {
    "t": "8",
-   "v": 8.393498919696633,
+   "v": 8.398877863885819,
    "src": "C&C figures.json us_gifts_2022_usd_b2 (2022 revenue x each organization's Form 990 private-contributions share)"
   },
   "us_giving_share_2022_pct": {
    "t": "1.7%",
-   "v": 1.680952,
+   "v": 1.682029,
    "src": "C&C figures.json us_giving_share_2022_pct (us_gifts_2022 / all US giving in 2022, Giving USA 2023 edition)"
   },
   "validation_fisher_p": {
